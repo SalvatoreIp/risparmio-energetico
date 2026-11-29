@@ -44,6 +44,13 @@
   gtag('config', 'G-Y61B1XFD66');
 </script>
 
+<!-- 29/11/2026 contatore delle VISITE (stesso server, nessun cookie, nessun dato personale): pagina e provenienza
+     (google, bing, facebook, chatgpt...), per sapere quante persone arrivano davvero; Google Analytics conta solo chi accetta i cookie. -->
+<script>
+(function(){try{var r=document.referrer,d='diretto';if(r){var h=new URL(r).hostname.replace(/^www\./,'');d=h.indexOf('guida-energia.com')>-1?'interno':h}
+ var u=new URLSearchParams(location.search).get('utm_source');if(u)d=u;
+ navigator.sendBeacon('https://vai.guida-energia.com/visita',JSON.stringify({s:'energia',p:location.pathname,da:d.slice(0,40)}))}catch(x){}})();
+</script>
 <!-- 24/10/2026 contatore dei clic verso Amazon (account affiliato chiuso: misuriamo i clic prima di ricandidarci).
      Nessun cookie: manda solo sito, pagina e link a vai.guida-energia.com (server della VPS, ~/contaclic). -->
 <script>
