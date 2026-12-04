@@ -17,7 +17,7 @@ cover:
 <strong>In breve (aggiornato a ottobre 2026)</strong>
 <ul>
 <li><strong>Costo:</strong> scaldasonno singolo 35-80 €, matrimoniale 70-200 € secondo materiale e zone di calore separate.</li>
-<li><strong>Consumo:</strong> 0,05-0,20 € a notte (60-70 W matrimoniale, 30-40 W singolo), contro 0,16 €/kWh di calore prodotto dal metano.</li>
+<li><strong>Consumo:</strong> 0,05-0,20 € a notte ai livelli bassi e medi (60 W per lato nei modelli base, fino a 150 W per lato negli Imetec Adapto al massimo), contro 0,16 €/kWh di calore prodotto dal metano.</li>
 <li><strong>Risparmio:</strong> stimato 70-120 € a stagione se sostituisce il riscaldamento notturno della camera, non l'intero impianto.</li>
 <li><strong>Per chi conviene:</strong> chi dorme con la finestra aperta o tiene la camera fredda; poco utile se il riscaldamento è già spento la notte.</li>
 </ul>
@@ -33,8 +33,8 @@ La potenza dichiarata non è quasi mai quella consumata per tutta la notte: un t
 
 | Modello | Taglia | Potenza | Prezzo indicativo | Punti di forza |
 | --- | --- | --- | --- | --- |
-| [Imetec Adapto Singolo lana/merino](https://www.imetec.com) | Singolo 150x80 cm | 30 W max | circa 70-80 € | Riscaldamento rapido, 6 temperature, tessuto lavabile, spegnimento automatico |
-| [Imetec Adapto Recreo Matrimoniale](https://www.imetec.com) | Matrimoniale 150x160 cm | 2x30 W | circa 130-150 € | Due zone di calore separate (ognuno regola il proprio lato), tessuto ipoallergenico in fibra riciclata |
+| [Imetec Adapto Singolo](https://www.imetec.com/products/scaldasonno-imetec-adapto-cotone-singolo-16630) | Singolo 150x80 cm | 150 W max | circa 70-80 € | Riscaldamento rapido, 6 temperature, tessuto lavabile, spegnimento automatico |
+| [Imetec Adapto Recreo Matrimoniale](https://www.imetec.com) | Matrimoniale 150x160 cm | fino a 2x150 W | circa 130-150 € | Due zone di calore separate (ognuno regola il proprio lato), tessuto ipoallergenico in fibra riciclata |
 | [Bimar SCL11A Singolo](https://www.bimar.it) | Singolo 150x80 cm | 20/30/60 W | circa 35-45 € | Opzione economica, 3 livelli di temperatura, protezione da surriscaldamento |
 
 Per un letto matrimoniale condiviso, i modelli con due zone separate (come l'Adapto Recreo) evitano la lite classica su chi vuole più calore: ogni lato ha il proprio regolatore e consuma solo quello che serve davvero a chi lo usa, invece di scaldare tutto il materasso alla stessa intensità.
