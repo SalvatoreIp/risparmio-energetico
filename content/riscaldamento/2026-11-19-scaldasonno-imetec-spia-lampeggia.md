@@ -90,4 +90,6 @@ Non esistono incentivi per scaldasonno e piccoli elettrodomestici di riscaldamen
 
 Spia blu che lampeggia: prima si controllano connettore e spina, che sono la causa più frequente. Se continua, o se lampeggia il LED della temperatura, lo scaldasonno non va più usato fino al controllo in assistenza. Per la sicurezza in generale vedi [lo scaldasonno fa male alla salute?](/riscaldamento/scaldasonno-fa-male-alla-salute/); se va sostituito, [miglior scaldasonno matrimoniale](/riscaldamento/miglior-scaldasonno-matrimoniale/).
 
+Se invece il comando non lampeggia ma si spegne da solo dopo un'ora o non scalda, vedi [il comando dello scaldasonno Imetec non funziona](/riscaldamento/comando-scaldasonno-imetec-non-funziona/); per montarlo nel modo giusto, [come si mette lo scaldasonno](/riscaldamento/come-si-mette-lo-scaldasonno/).
+
 <p class="fonti">*Fonti: manuale d'uso Imetec Scaldasonno Adapto M 6T (sezione problemi e soluzioni), manuale d'uso Imetec scaldaletto H5605/H5607 (problemi e soluzioni, avvertenze), consultati su ManualsLib a novembre 2026; prezzi da comparatori online (Qualescegliere, Trovaprezzi), novembre 2026. Prezzo dell'energia 0,32 €/kWh, prezzo medio tutto compreso settembre 2026.*</p>
