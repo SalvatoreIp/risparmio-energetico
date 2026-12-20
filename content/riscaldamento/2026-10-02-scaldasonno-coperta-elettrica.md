@@ -65,7 +65,7 @@ Per scaldasonno e coperte elettriche **non esiste alcuna detrazione fiscale**. N
 
 Lo scaldasonno non è un trucco per scaldare gratis: è un modo per scaldare solo quello che serve, il corpo sotto le lenzuola, invece di tutta l'aria di una camera. Il risparmio è reale solo se sostituisce davvero ore di riscaldamento notturno in camera, non se si aggiunge a un impianto già spento di notte. Per un acquisto consapevole conta più la sicurezza (marcatura CE, protezione da surriscaldamento, chiarezza su quante ore si può lasciare acceso) che la potenza massima dichiarata in scheda: un modello economico con le certificazioni giuste scalda allo stesso modo di uno costoso, cambia solo la qualità del tessuto e la durata nel tempo.
 
-**Domande frequenti:** [scaldasonno sopra o sotto il coprimaterasso](/riscaldamento/scaldasonno-sopra-o-sotto-coprimaterasso/) · [lo scaldasonno fa male alla salute?](/riscaldamento/scaldasonno-fa-male-alla-salute/) · [la spia dello scaldasonno Imetec lampeggia](/riscaldamento/scaldasonno-imetec-spia-lampeggia/) · [miglior scaldasonno matrimoniale](/riscaldamento/miglior-scaldasonno-matrimoniale/)
+**Domande frequenti:** [termocoperta: come funziona e quanto consuma](/riscaldamento/termocoperta-come-funziona-consumi/) · [scaldasonno sopra o sotto il coprimaterasso](/riscaldamento/scaldasonno-sopra-o-sotto-coprimaterasso/) · [lo scaldasonno fa male alla salute?](/riscaldamento/scaldasonno-fa-male-alla-salute/) · [la spia dello scaldasonno Imetec lampeggia](/riscaldamento/scaldasonno-imetec-spia-lampeggia/) · [miglior scaldasonno matrimoniale](/riscaldamento/miglior-scaldasonno-matrimoniale/)
 
 ---
 
