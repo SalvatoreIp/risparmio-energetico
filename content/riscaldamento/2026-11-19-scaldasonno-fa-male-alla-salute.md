@@ -2,6 +2,7 @@
 title: "Lo scaldasonno fa male alla salute? Campi elettromagnetici, ustioni e chi deve evitarlo"
 slug: "scaldasonno-fa-male-alla-salute"
 date: 2026-11-19T09:40:00+01:00
+lastmod: 2026-12-20T10:00:00+01:00
 draft: false
 description: "Non ci sono prove che lo scaldasonno faccia male usato come previsto. I rischi reali sono ustioni e surriscaldamento in chi sente poco il calore, e modelli vecchi o rovinati. Cosa dicono le fonti."
 categories: ["riscaldamento"]
@@ -34,6 +35,14 @@ Cosa dicono le fonti:
 - **IARC** (Agenzia internazionale per la ricerca sul cancro): dal 2002 classifica i campi magnetici a bassa frequenza nel gruppo 2B, "possibilmente cancerogeni". È la stessa categoria di sostanze con prove limitate, e la classificazione nasce da studi su esposizioni croniche, non sugli scaldaletto.
 
 In pratica: il rischio, se c'è, è legato a molte ore ogni notte. Accendere lo scaldasonno 15-20 minuti prima di andare a letto e spegnerlo quando ci si corica lo riduce quasi a zero, e il letto resta caldo.
+
+## Fa male alla circolazione, alla schiena o alle gambe?
+
+**Circolazione.** In presenza di insufficienza venosa (gambe gonfie, varici importanti) un consulto medico su Medicitalia indica che l'esposizione a fonti di calore è sconsigliata: in questi casi chiedi al tuo medico prima di tenerlo acceso tutta la notte. Per chi non ha problemi circolatori, nelle fonti che abbiamo consultato non risultano danni da un uso normale.
+
+**Schiena e gambe.** Nessuna delle fonti indica danni alla schiena o alle gambe. Il disagio più comune è il surriscaldamento: se ti svegli accaldato o con la pelle arrossata, la temperatura è troppo alta o è acceso da troppe ore.
+
+**Regola pratica.** Preriscalda 15-20 minuti, poi spegni: il letto resta caldo e riduci sia il rischio sia i consumi.
 
 ## Ustioni: il rischio più concreto
 

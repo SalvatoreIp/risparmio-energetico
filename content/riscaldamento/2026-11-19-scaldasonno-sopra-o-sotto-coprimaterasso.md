@@ -1,9 +1,10 @@
 ---
-title: "Scaldasonno sopra o sotto il coprimaterasso? L'ordine giusto degli strati"
+title: "Scaldasonno sopra o sotto il coprimaterasso? Sopra il materasso, sotto il coprimaterasso"
 slug: "scaldasonno-sopra-o-sotto-coprimaterasso"
 date: 2026-11-19T09:20:00+01:00
+lastmod: 2026-12-20T10:00:00+01:00
 draft: false
-description: "Lo scaldasonno va steso direttamente sul materasso, sotto coprimaterasso e lenzuolo. L'ordine degli strati, cosa cambia con topper e memory foam e quanto costa preriscaldare il letto."
+description: "Lo scaldasonno (scaldaletto) va steso direttamente sul materasso, sotto il coprimaterasso e il lenzuolo; con il topper va sopra il topper. L'ordine degli strati, cosa cambia con topper e memory foam e quanto costa preriscaldare il letto."
 categories: ["riscaldamento"]
 tags: ["scaldasonno", "coprimaterasso", "scaldaletto", "materasso"]
 cover:
@@ -78,6 +79,16 @@ Anche con un modello da 2 × 150 W acceso 20 minuti al massimo si spendono circa
 - **Usare lo scaldasonno come coperta** o la termocoperta come scaldasonno: sono progettati per posizioni diverse.
 - **Spilli o aghi** per fissarlo: i manuali li vietano espressamente.
 - **Bambini sotto i 3 anni:** non devono usarlo. Tra 3 e 8 anni solo sotto sorveglianza, con il comando al minimo (manuale Imetec).
+
+## Domande frequenti
+
+**Lo scaldaletto va messo sopra o sotto il coprimaterasso?** Sotto: prima il materasso, poi lo scaldaletto, poi il coprimaterasso e il lenzuolo. È lo stesso apparecchio dello scaldasonno, cambia solo il nome commerciale.
+
+**Va messo sopra o sotto il topper?** Sopra il topper e sotto il coprimaterasso: lo scaldasonno deve restare a contatto con il materasso o con il topper, senza strati spessi che trattengano il calore sopra di lui.
+
+**Come si usa lo scaldasonno?** Distendilo senza pieghe, accendilo 15-20 minuti prima di coricarti e, per prudenza, spegnilo quando sei a letto. Il preriscaldamento costa meno di 1 centesimo a sera con un modello da 60 W.
+
+**Si può usare sopra il lenzuolo?** Non è l'uso indicato dai manuali: a contatto con la pelle si sposta, fa pieghe e si sente di più. Se vuoi tenerlo pulito, proteggilo con il coprimaterasso.
 
 ## Incentivi
 

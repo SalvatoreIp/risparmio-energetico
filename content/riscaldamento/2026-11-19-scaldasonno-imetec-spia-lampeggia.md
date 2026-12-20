@@ -1,7 +1,8 @@
 ---
-title: "Scaldasonno Imetec, la spia blu lampeggia: cosa significa e cosa fare"
+title: "Scaldasonno Imetec: spia blu che lampeggia, cosa significa e come risolvere"
 slug: "scaldasonno-imetec-spia-lampeggia"
 date: 2026-11-19T10:00:00+01:00
+lastmod: 2026-12-20T10:00:00+01:00
 draft: false
 description: "Spia blu che lampeggia, lampeggio doppio, LED della temperatura che lampeggia o LED spenti: cosa dicono i manuali Imetec, i controlli da fare da soli e quando portarlo in assistenza."
 categories: ["riscaldamento"]
@@ -52,6 +53,10 @@ Il controllo da fare da soli è uno: verificare che la spina sia inserita comple
 ## LED della temperatura che lampeggia
 
 Quando lampeggia il **LED della temperatura 1**, il manuale Adapto non prevede controlli fai da te: il prodotto è stato usato in modo scorretto o è danneggiato e va portato in assistenza.
+
+## Il comando lampeggia o lo scaldasonno non si accende
+
+Se lampeggia la spia blu del comando, la procedura è quella descritta sopra: spegni, stacca la spina, controlla che il connettore sia inserito fino in fondo e riaccendi. Se invece il comando non risponde ai tasti o non si accende affatto, controlla prima la presa con un altro apparecchio; il resto è nella pagina [comando Imetec che non funziona](/riscaldamento/comando-scaldasonno-imetec-non-funziona/).
 
 ## LED spenti
 
