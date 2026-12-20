@@ -1,0 +1,50 @@
+{
+ "ricerche": [
+  {
+   "ricerca": "stufa a bioetanolo",
+   "volume": 18100,
+   "punteggio": 6,
+   "top": "negozi (Bricocenter, Leroy Merlin, Amazon, Klarstein) + Wikipedia; solo 2 articoli (divinafire, infobuildenergia)",
+   "motivo_buco": "le domande 'quanto dura un litro', 'svantaggi', 'pellet o bioetanolo', 'quanto consuma' non hanno una risposta editoriale con conto in euro",
+   "copre": "consumo in litri/ora e costo a sera, durata di un litro, svantaggi veri (ventilazione, CO2), confronto con pellet e stufetta elettrica",
+   "nostra_pagina": null,
+   "stato": "da scrivere"
+  },
+  {
+   "ricerca": "termocoperta",
+   "volume": 1600,
+   "punteggio": 6,
+   "top": "negozi (Amazon, Mediaworld, Euronics, Satur, Trovaprezzi), YouTube, Altroconsumo (6), cfadda, Wikipedia",
+   "motivo_buco": "informazione con conto in euro quasi assente; 2 editoriali veri",
+   "copre": "differenza con scaldasonno, consumi, dormire acceso, salute",
+   "nostra_pagina": "/riscaldamento/termocoperta-come-funziona-consumi/",
+   "stato": "pubblicata 20/12, da sorvegliare"
+  },
+  {
+   "ricerca": "imetec coperta termica",
+   "volume": 1000,
+   "punteggio": 2,
+   "top": "imetec.com occupa quasi tutto",
+   "motivo_buco": "nessuno: il marchio domina",
+   "stato": "scartata"
+  },
+  {
+   "ricerca": "stufa elettrica basso consumo",
+   "volume": 14800,
+   "punteggio": 2,
+   "top": "negozi + Leroy Merlin + Macity (12/12/2026) + idealo",
+   "motivo_buco": "intento d'acquisto, concorrenti forti e aggiornati",
+   "nostra_pagina": "/riscaldamento/stufa-elettrica-basso-consumo/ (pos 38-58)",
+   "stato": "scartata per ora (ritirata la proposta di riscriverla)"
+  },
+  {
+   "ricerca": "muffa sui muri",
+   "volume": 5400,
+   "punteggio": 1,
+   "top": "Leroy Merlin, San Marco, Diasen, Ponzio...",
+   "motivo_buco": "nessuno: brand edilizi forti",
+   "stato": "scartata"
+  }
+ ],
+ "difese": []
+}
