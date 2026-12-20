@@ -1,0 +1,19 @@
+{
+  "data": "2026-12-20",
+  "ricerca": "quanto consuma un termoventilatore",
+  "volume": 90,
+  "top10": [
+    {"pos": 1, "dominio": "techly.it", "titolo": "Quanto consuma un termoconvettore da 2000 W?", "tipo": "sito tech/consumer, MA parla di termoconvettore non di termoventilatore: risposta non centrata sulla domanda"},
+    {"pos": 2, "dominio": null, "titolo": "Quanto consuma un termoventilatore?", "tipo": "dominio non identificato"},
+    {"pos": 3, "dominio": "engie.it", "titolo": "Consumi termoventilatore e guida alla scelta", "tipo": "utility (grande, ENGIE)"},
+    {"pos": 4, "dominio": "ariete.net", "titolo": "Quanto consuma un termoventilatore | Blog - Ariete", "tipo": "marchio produttore (grande, Ariete fa termoventilatori)"},
+    {"pos": 5, "dominio": "altroconsumo.it", "titolo": "Termoventilatori, quali scegliere?", "tipo": "ente consumatori (molto grande e autorevole)"},
+    {"pos": 6, "dominio": "prontobolletta.it", "titolo": "Quanto consuma un termoventilatore e come usarlo", "tipo": "comparatore bollette"},
+    {"pos": 7, "dominio": "inshopping.it", "titolo": "Termoventilatore: quale scegliere e quanto consuma davvero", "tipo": "blog e-commerce, datato 24/08/2026 (~4 mesi, non vecchio)"},
+    {"pos": 8, "dominio": "rowenta.it", "titolo": "Termoventilatori ceramici a basso consumo", "tipo": "marchio produttore (grande)"},
+    {"pos": 9, "dominio": "lavorincasa.it", "titolo": "Quali sono i consumi medi di un termoventilatore da bagno", "tipo": "blog casa, datato 30/10/2023 (>18 mesi, pagina vecchia)"},
+    {"pos": 10, "dominio": null, "titolo": "Come scegliere il termoventilatore giusto: differenze e ...", "tipo": "probabile video, dominio non identificato"}
+  ],
+  "punteggio_debolezza": 0,
+  "note_punteggio": "primo risultato (techly) risponde a una domanda diversa (termoconvettore, non termoventilatore) = +2; pagina vecchia lavorincasa.it 2023 = +1; ma primi 5 hanno 3 grandi siti specializzati (ENGIE, Ariete, Altroconsumo) = -6; totale -3, portato a 0."
+}

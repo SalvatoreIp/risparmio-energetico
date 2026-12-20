@@ -1,0 +1,19 @@
+{
+  "data": "2026-12-20",
+  "ricerca": "quanto consuma un ferro da stiro",
+  "volume": 210,
+  "top10": [
+    {"pos": 1, "dominio": "rowenta.it", "titolo": "Quanto consuma un ferro da stiro: la guida completa", "tipo": "marchio produttore"},
+    {"pos": 2, "dominio": "vivienergia.it", "titolo": "Quanto consuma un ferro da stiro con caldaia e senza", "tipo": "comparatore energia"},
+    {"pos": 3, "dominio": "pulsee.it", "titolo": "Quanto consuma di preciso un ferro da stiro?", "tipo": "fornitore energia (grande)"},
+    {"pos": 4, "dominio": null, "titolo": "In un'ora consuma di più il ferro da stiro o l'aria ...", "tipo": "dominio non identificato"},
+    {"pos": 5, "dominio": "a2a.it", "titolo": "Quanto consuma il ferro da stiro?", "tipo": "utility (grande, A2A)"},
+    {"pos": 6, "dominio": "nwgenergia.it", "titolo": "5 modi per ridurre i consumi del ferro da stiro", "tipo": "comparatore energia"},
+    {"pos": 7, "dominio": "nen.it", "titolo": "Quanto consuma il ferro da stiro?", "tipo": "fornitore energia (grande)"},
+    {"pos": 8, "dominio": null, "titolo": "Ti sei mai chiesto quanto consuma davvero un ferro da stiro? ...", "tipo": "dominio non identificato"},
+    {"pos": 9, "dominio": "resetenergia.it", "titolo": "Quanto consuma un ferro da stiro", "tipo": "comparatore energia"},
+    {"pos": 10, "dominio": "nonsprecare.it", "titolo": "Ferro da stiro risparmio energetico e consigli utili", "tipo": "blog lifestyle, datato 7/12/2026 (recente)"}
+  ],
+  "punteggio_debolezza": 0,
+  "note_punteggio": "primi 5 dominati da marchio produttore (rowenta) + 2 fornitori/utility molto grandi (pulsee, a2a) = -6; nessun forum/PDF, primo risultato risponde bene, nessuna pagina vecchia individuata, nessun sito estero/fuori tema. Punteggio negativo, portato a 0."
+}

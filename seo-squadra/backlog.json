@@ -44,6 +44,36 @@
    "top": "Leroy Merlin, San Marco, Diasen, Ponzio...",
    "motivo_buco": "nessuno: brand edilizi forti",
    "stato": "scartata"
+  },
+  {
+   "ricerca": "quanto consuma un ferro da stiro",
+   "volume": 210,
+   "punteggio": 0,
+   "top": "rowenta.it (marchio), vivienergia.it (comparatore), pulsee.it (fornitore energia grande), a2a.it (utility molto grande), nwgenergia.it, nen.it, resetenergia.it, nonsprecare.it (7/12/2026)",
+   "motivo_buco": "nessuno: la domanda ha gia' risposta chiara e corretta da piu' fornitori/utility molto grandi (A2A, Pulsee, NeN) oltre al marchio Rowenta; nessun segnale di debolezza",
+   "copre": "non applicabile: campo troppo presidiato",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 0, sorvegliante aveva segnalato come candidata libera ma la SERP e' dominata da grandi utility)"
+  },
+  {
+   "ricerca": "quanto consuma un termoventilatore",
+   "volume": 90,
+   "punteggio": 0,
+   "top": "techly.it (parla di termoconvettore, non centrato), engie.it (utility grande), ariete.net (marchio produttore), altroconsumo.it (ente consumatori molto autorevole), prontobolletta.it, inshopping.it, rowenta.it, lavorincasa.it (30/10/2023, pagina vecchia)",
+   "motivo_buco": "il primo risultato non risponde esattamente alla domanda (termoconvettore vs termoventilatore) e c'e' una pagina vecchia, ma i primi 5 hanno comunque 3 grandi siti specializzati (ENGIE, Ariete, Altroconsumo): punteggio netto negativo portato a 0",
+   "copre": "non applicabile: campo troppo presidiato",
+   "nostra_pagina": "nessuna (il sito copre solo ventilatori da raffrescamento, non il riscaldamento a resistenza)",
+   "stato": "scartata (punteggio 0)"
+  },
+  {
+   "ricerca": "quanto consuma un forno elettrico",
+   "volume": 590,
+   "punteggio": 0,
+   "top": "heracomm.gruppohera.it (utility grande, gruppo Hera), edisonenergia.it (utility grande, Edison), vivienergia.it (comparatore), e-stayon.com (29/01/2024, pagina vecchia), macteovens.com, giro.eviso.it, energy.ecoflow.com (marchio grande), energit.it, luce-gas.it (comparatore grande)",
+   "motivo_buco": "nessuno forte: 2 grandi utility (Hera, Edison) nei primi 5 pesano piu' della pagina vecchia trovata; campo saturo come ferro da stiro e termoventilatore",
+   "copre": "non applicabile: campo troppo presidiato",
+   "nostra_pagina": "nessuna (candidata proposta da me per ampliare la serie quanto-consuma-X dopo frigo/lavatrice/lavastoviglie/induzione/friggitrice)",
+   "stato": "scartata (punteggio 0)"
   }
  ],
  "difese": []

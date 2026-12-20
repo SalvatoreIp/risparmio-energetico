@@ -1,0 +1,20 @@
+{
+  "data": "2026-12-20",
+  "ricerca": "quanto consuma un forno elettrico",
+  "volume": 590,
+  "nota": "candidata proposta da me (seo-cacciatore) per diversificare dalla serie quanto-consuma-X (frigo, lavatrice, lavastoviglie, induzione, friggitrice gia' coperti); volume piu' alto delle altre due, ma SERP mostra lo stesso schema: utility grandi dominano",
+  "top10": [
+    {"pos": 1, "dominio": "heracomm.gruppohera.it", "titolo": "Quanto consuma un forno elettrico? Consigli per risparmiare", "tipo": "utility (grande, gruppo Hera)"},
+    {"pos": 2, "dominio": "edisonenergia.it", "titolo": "Consumi di un forno elettrico, le classi energetiche e ...", "tipo": "utility (grande, Edison)"},
+    {"pos": 3, "dominio": "vivienergia.it", "titolo": "Consumo forno elettrico", "tipo": "comparatore energia"},
+    {"pos": 4, "dominio": null, "titolo": "Quanto consuma un forno elettrico in generale e per ...", "tipo": "probabile video, dominio non identificato"},
+    {"pos": 5, "dominio": "e-stayon.com", "titolo": "Consuma di più il forno o il fornetto?", "tipo": "blog, datato 29/01/2024 (>18 mesi, pagina vecchia)"},
+    {"pos": 6, "dominio": "macteovens.com", "titolo": "Quanto consuma un forno elettrico per pizza domestico?", "tipo": "sito di settore (forni per pizza)"},
+    {"pos": 7, "dominio": "giro.eviso.it", "titolo": "Quanto consuma un forno elettrico? Circa 1h 17m in bici", "tipo": "comparatore energia (Eviso)"},
+    {"pos": 8, "dominio": "energy.ecoflow.com", "titolo": "Quanto consuma forno elettrico? Guida pratica per ridurre i ...", "tipo": "marchio produttore (Ecoflow, grande)"},
+    {"pos": 9, "dominio": "energit.it", "titolo": "Quanti watt consuma un forno?", "tipo": "comparatore/fornitore energia"},
+    {"pos": 10, "dominio": "luce-gas.it", "titolo": "Quanto consuma un forno elettrico a 180, 200 e 250 gradi", "tipo": "comparatore energia grande (luce-gas.it)"}
+  ],
+  "punteggio_debolezza": 0,
+  "note_punteggio": "primi 5 hanno 2 grandi utility (Hera, Edison) = -4; 1 pagina vecchia (e-stayon.com 2024) = +1; primo risultato risponde bene, nessun forum/PDF, nessun sito estero; totale -3, portato a 0."
+}
