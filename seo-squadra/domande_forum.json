@@ -1,0 +1,92 @@
+{
+ "domande": [
+  {
+   "raccolta": "2026-12-21",
+   "domanda": "È sicuro dormire con termocoperta o scaldasonno acceso? E se la resistenza si interrompe o va in corto, che cosa succede?",
+   "ricerca": "dormire con scaldasonno acceso sicuro",
+   "tema": "riscaldamento",
+   "url": "https://www.plcforum.it/f/topic/227210-dormire-con-termocoperte-e-scaldasonno-accese-e-se-succede-qualcosa/",
+   "anno": "2018",
+   "perche_debole": "Chi cita il manuale dice di spegnerlo prima di dormire, altri parlano di differenziale e timer. Resta senza risposta se si possa controllare la resistenza.",
+   "nostra_pagina": "/riscaldamento/dormire-con-scaldasonno-acceso/",
+   "stato": "da valutare"
+  },
+  {
+   "raccolta": "2026-12-21",
+   "domanda": "Il comando dello scaldasonno Imetec UF130 ha il led spento anche dopo aver cambiato diodi e resistenza: perché?",
+   "ricerca": "comando scaldasonno imetec led spento",
+   "tema": "riscaldamento",
+   "url": "https://www.plcforum.it/f/topic/302899-comando-scalda-sonno-imetec-uf130/",
+   "anno": "2022",
+   "perche_debole": "Pareri divergenti sulla resistenza giusta (antifiamma o no, 1 W o altro valore). Nessuno dice con certezza che cosa abbia causato il guasto.",
+   "nostra_pagina": "/riscaldamento/comando-scaldasonno-imetec-non-funziona/",
+   "stato": "da valutare"
+  },
+  {
+   "raccolta": "2026-12-21",
+   "domanda": "Lo scaldasonno Imetec matrimoniale si accende e il telecomando mostra le luci, ma non scalda: un lato è già guasto, ora anche l'altro. Si ri",
+   "ricerca": "scaldasonno imetec si accende non scalda",
+   "tema": "riscaldamento",
+   "url": "https://www.plcforum.it/f/topic/190225-scaldasonno-imetec-si-accende-ma-non-scalda/",
+   "anno": "2015",
+   "perche_debole": "Una sola risposta: resistenza interrotta, riparazione incerta. Un intervento del 2020 chiede se il comando funziona, ma l'autore non risponde e il caso resta ir",
+   "nostra_pagina": "/riscaldamento/comando-scaldasonno-imetec-non-funziona/",
+   "stato": "da valutare"
+  },
+  {
+   "raccolta": "2026-12-21",
+   "domanda": "Se faccio la doccia con i termosifoni accesi consumo più gas? Conviene farla quando la caldaia è già in funzione?",
+   "ricerca": "doccia con termosifoni accesi consumo gas",
+   "tema": "riscaldamento",
+   "url": "https://www.plcforum.it/f/topic/305920-termosifoni-e-doccia/",
+   "anno": "2023",
+   "perche_debole": "Qualcuno dice che è ininfluente, qualcuno sostiene il contrario, e l'autore dichiara di non aver capito una risposta. Mancano numeri o un esempio concreto.",
+   "nostra_pagina": "nessuna",
+   "stato": "da valutare"
+  },
+  {
+   "raccolta": "2026-12-21",
+   "domanda": "Consuma di più un classico termosifone o un termoconvettore, a parità di comfort?",
+   "ricerca": "termosifone o termoconvettore quale consuma di più",
+   "tema": "riscaldamento",
+   "url": "https://www.plcforum.it/f/topic/211684-consuma-di-pi%C3%B9-un-classico-termosifone-o-un-termoconvettore/",
+   "anno": "2017",
+   "perche_debole": "Chi dice che il termoconvettore consuma di più e chi dice che il consumo è uguale. Si confondono convettore, termoconvettore e ventilconvettore, e molti rispond",
+   "nostra_pagina": "nessuna",
+   "stato": "da valutare"
+  },
+  {
+   "raccolta": "2026-12-21",
+   "domanda": "Il mio scaldabagno elettrico da 50 litri ha la carcassa 4,5 °C sopra l'aria: è una dispersione eccessiva? Conviene spegnerlo di notte?",
+   "ricerca": "scaldabagno elettrico dispersione calore conviene spegnere",
+   "tema": "guide",
+   "url": "https://www.plcforum.it/f/topic/304591-dispersione-calore-da-scaldabagno-ad-accumulo/",
+   "anno": "2022",
+   "perche_debole": "Oltre 50 risposte che non convergono: dispersione normale o no, spegnere di notte o tenere l'acqua calda. L'autore stesso dubita dell'analogia proposta.",
+   "nostra_pagina": "/riscaldamento/scaldabagno-a-pompa-di-calore/",
+   "stato": "da valutare"
+  },
+  {
+   "raccolta": "2026-12-21",
+   "domanda": "Esistono ancora incentivi per il fotovoltaico senza Superbonus? Si può avere lo scambio sul posto con un impianto piccolo senza accumulo?",
+   "ricerca": "incentivi fotovoltaico senza superbonus scambio sul posto",
+   "tema": "fotovoltaico",
+   "url": "https://www.altroconsumo.it/community/energia-rinnovabile/produrre-energia-elettrica/conversazione/8541/incentivi-fotovoltaico-e-scambio-sul-posto-senza-110",
+   "anno": "2022",
+   "perche_debole": "Voci non verificate (dal 2024 niente scambio sul posto), scambio sul posto confuso con ritiro dedicato, sconto in fattura giudicato caro. Nessuna risposta preci",
+   "nostra_pagina": "/fotovoltaico/bonus-fotovoltaico-2026-ecobonus-50-e-incentivi-attivi/",
+   "stato": "da valutare"
+  },
+  {
+   "raccolta": "2026-12-21",
+   "domanda": "Una lampada LED lampeggia ogni 10-30 secondi quando è spenta, e con l'incandescenza non succedeva. Da cosa dipende?",
+   "ricerca": "lampadina led lampeggia da spenta perché",
+   "tema": "illuminazione",
+   "url": "https://www.camperonline.it/forum/varie/altro-non-sui-camper/lampada-a-led-fantasma/151182",
+   "anno": "2012",
+   "perche_debole": "Una risposta scherzosa, una causa ipotizzata (interruttori con spia al neon) che non vale per questo caso. Il thread si chiude senza sapere se invertire fase e ",
+   "nostra_pagina": "nessuna",
+   "stato": "da valutare"
+  }
+ ]
+}

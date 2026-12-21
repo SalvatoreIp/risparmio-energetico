@@ -4,6 +4,7 @@ Esegui UN GIRO, in quest'ordine, usando gli agenti con lo strumento Agent (subag
 1. seo-sorvegliante: legge Search Console, classifica le pagine, scrive l'esito delle modifiche vecchie di piu' di 4 giorni in seo-squadra/modifiche.jsonl, aggiunge voci "difese" in backlog.json per le pagine che calano di POSIZIONE.
 2. Se esiste una "difesa" nel backlog: seo-difensore sulla prima; poi seo-revisore; se APPROVATA pubblica con scripts/seo_pubblica.sh.
 3. seo-cacciatore: aggiorna il backlog con 3-5 nuove ricerche candidate (volume + SERP + punteggio debolezza). Solo se i crediti lo permettono.
+   DOMANDE DAI FORUM: prima di inventare candidate nuove, il Cacciatore prende fino a 3 voci "da valutare" da seo-squadra/domande_forum.json (raccolte ogni lunedi' da scripts/seo_ascolto.py) e le valuta come le altre.
 4. Se il backlog ha una ricerca con punteggio >= 5 e stato "da scrivere": seo-scrittore scrive la pagina (max 2 al giorno), poi seo-revisore la controlla in modo indipendente (deve rispondere APPROVATA, altrimenti si corregge, massimo 2 giri, poi la voce torna in backlog con la nota). Solo se APPROVATA: scripts/seo_pubblica.sh "messaggio" file... e aggiorna backlog e modifiche.jsonl.
 
 REGOLE FISSE: tetto 300 crediti OpenSEO al giorno (python3 scripts/seo_crediti.py stato prima di spendere; se supera il tetto fermati e scrivilo). Mai cancellare pagine, mai toccare altro che contenuti e seo-squadra. Una modifica = un commit (lo fa seo_pubblica.sh). Se qualcosa non funziona, scrivilo chiaramente: non nascondere errori.
