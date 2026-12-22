@@ -74,7 +74,100 @@
    "copre": "non applicabile: campo troppo presidiato",
    "nostra_pagina": "nessuna (candidata proposta da me per ampliare la serie quanto-consuma-X dopo frigo/lavatrice/lavastoviglie/induzione/friggitrice)",
    "stato": "scartata (punteggio 0)"
+  },
+  {
+   "ricerca": "bonus elettrodomestici 2027",
+   "volume": 1900,
+   "punteggio": 0,
+   "top": "panorama.it, corriere.it, ilgazzettino.it, quifinanza.it, prestitionline.it, fiscomania.com, today.it, xd-enjoy.com (tutti grandi testate/magazine di news e finanza)",
+   "motivo_buco": "nessuno: il primo risultato (Panorama, 2 giorni fa) risponde gia' bene e la SERP e' quasi tutta occupata da grandi testate giornalistiche aggiornate sulla legge di bilancio 2027",
+   "copre": "non applicabile: campo presidiato da grandi media",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 0, dominata da grandi testate)"
+  },
+  {
+   "ricerca": "deumidificatore quanto consuma",
+   "volume": 1000,
+   "punteggio": 0,
+   "top": "desivero.com e loomenenergia.it (piccoli editoriali che rispondono gia' con calcolo preciso), rowenta.it e delonghi.com (marchi produttori grandi), pulsee.it e luce-gas.it (comparatori/fornitori energia grandi), energit.it (datato 9/9/2024)",
+   "motivo_buco": "nessuno forte: stesso schema di ferro da stiro/termoventilatore/forno elettrico, 3 grandi marchi/comparatori nei primi 5 e il primo risultato risponde gia' con un conto preciso in kWh",
+   "copre": "non applicabile: campo troppo presidiato",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 0)"
+  },
+  {
+   "ricerca": "detrazione infissi 2027",
+   "volume": 260,
+   "punteggio": 2,
+   "top": "mansarda.it (risponde bene in posizione 1), tg24.sky.it (grande testata), poi tanti siti di installatori (infissigroup.com, treingroup.it, unybuild.com, diemmeinfissi.com) e agenziaentrate.gov.it/idealista.it fuori dai primi 5",
+   "motivo_buco": "debole ma non abbastanza: nessun forum/PDF/pagina vecchia, il tema (aliquote 2027) e' gia' spiegato con percentuali chiare da piu' siti di installatori oltre a Sky TG24 nei primi 5",
+   "copre": "non applicabile: informazione normativa gia' diffusa e aggiornata",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 2, sotto soglia)"
+  },
+  {
+   "ricerca": "conto termico 2027",
+   "volume": 390,
+   "punteggio": 0,
+   "top": "biblus.acca.it (grande portale tecnico edilizia), viessmann.it (marchio produttore grande), gse.it (ente pubblico che gestisce il Conto Termico), rdlimpianticb.it, grvservizi.com",
+   "motivo_buco": "nessuno: GSE.it e' l'ente ufficiale che eroga l'incentivo e occupa la posizione 4, insieme a un grande portale tecnico e a un marchio produttore nei primi 5",
+   "copre": "non applicabile: campo presidiato da ente pubblico e marchio",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 0, dominata da GSE/Viessmann)"
+  },
+  {
+   "ricerca": "bonus caldaia 2027",
+   "volume": 320,
+   "punteggio": 0,
+   "top": "biblus.acca.it (portale tecnico grande), enel.it (utility enorme), viessmann.it e immergas.com (marchi produttori grandi), piu' agenziaentrate.gov.it (ente pubblico) e prestitionline.it (grande media) fuori dai primi 5",
+   "motivo_buco": "nessuno: quattro siti molto grandi/specializzati (Enel, Viessmann, Immergas, biblus.acca.it) occupano gia' i primi 4 posti",
+   "copre": "non applicabile: campo fortissimamente presidiato",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 0, dominata da Enel/marchi produttori)"
+  },
+  {
+   "ricerca": "stufa a pellet non si accende",
+   "volume": 260,
+   "punteggio": 2,
+   "top": "nessun grande marchio o utility: solo piccoli blog/negozi ricambi (ricambipercaldaie.it, gnesato.com, figevida.it) nei primi 5, poi forum (stufapellet.forumcommunity.net, reddit) e 2 risultati con titolo in inglese infiltrati nella SERP italiana (posizioni 1 e 5)",
+   "motivo_buco": "campo aperto (nessun grande sito) ma non abbastanza debole: i piccoli blog ai primi posti rispondono gia' in modo chiaro (candeletta, fusibile, pellet umido), quindi punteggio sotto soglia nonostante i 2 risultati in inglese fuori tema",
+   "copre": "non applicabile per ora: valutare di nuovo se la pagina stufa-a-bioetanolo porta traffico e si vuole ampliare la serie 'stufe' con un articolo guasti+manutenzione",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 2, sotto soglia, ma campo senza big brand: da ricontrollare in futuro)"
+  },
+  {
+   "ricerca": "lampadina led che sfarfalla",
+   "volume": 70,
+   "punteggio": 0,
+   "top": "9010.it (piccolo editoriale, risponde bene), eclairage-design.com (sito francese), ledkia.com (grande rivenditore LED paneuropeo) e erco.com (grande marchio produttore illuminazione) nei primi 5, poi un forum/Q&A in posizione 5",
+   "motivo_buco": "nessuno forte: due grandi specializzati dell'illuminazione (Ledkia, Erco) nei primi 5 pesano piu' del forum e del sito francese; volume comunque basso (70/mese)",
+   "copre": "non applicabile: campo presidiato e volume troppo basso",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 0)"
   }
  ],
- "difese": []
+ "difese": [
+  {
+   "pagina": "/riscaldamento/scaldasonno-imetec-spia-lampeggia/",
+   "ricerca": "scaldasonno imetec lampeggia blu (e varianti: imetec scaldasonno lampeggia, coperta imetec lampeggia blu)",
+   "data_rilevazione": "2026-12-22",
+   "posizione_prima": "4.4-5.9 di media giornaliera GSC (1-4 dicembre 2026)",
+   "posizione_ora": "plateau 7-8.5 di media giornaliera, stabile dal 5 al 21 dicembre 2026 (oggi 22/12 la media mobile 7gg e' 7.3 contro 7.9 dei 7gg precedenti)",
+   "impressioni_7g_vs_7g_prima": "109 impressioni (15-21/12) contro 172 (8-14/12); clic quasi azzerati in entrambe le finestre",
+   "chi_ci_supera": "nessun sito forte: la foto SERP del Cacciatore del 21/12 mostra solo manuali/PDF di istruzioni (pim.freeshop.it, m.media-amazon.com x2, manuals.plus, immagini.qualescegliere.it), 2 forum/Q&A (amazon.it e un forum non identificato) e 1 video in inglese; nessun marchio o editoriale forte nei primi 10. La nostra pagina non compare nei primi 10 organici il 21/12.",
+   "causa_probabile": "non un concorrente piu' forte: il calo sembra un segnale sulla pagina stessa, non un sorpasso (vedi seo-squadra/serp_storia/2026-12-21_scaldasonno-imetec-lampeggia-blu.json). La pagina e' gia' stata modificata il 20/12 (ritocco titolo + sezione comando, vedi modifiche.jsonl): esito da scrivere il 24/12, quando saranno passati 4 giorni.",
+   "stato": "difesa gia' avviata (modifica 20/12), da ricontrollare il 24/12"
+  },
+  {
+   "pagina": "/riscaldamento/scaldasonno-fa-male-alla-salute/",
+   "ricerca": "lo scaldasonno fa male alla salute (e varianti: alla circolazione, alla schiena, alle gambe)",
+   "data_rilevazione": "2026-12-22",
+   "posizione_prima": "circa 2.1-4.5 di media giornaliera GSC (1-11 dicembre 2026)",
+   "posizione_ora": "tra 3.3 e oltre 20 nei giorni 14-21 dicembre, su pochissime impressioni al giorno (media ultimi 7gg sopra 11, campione piccolo e poco affidabile)",
+   "impressioni_7g_vs_7g_prima": "10 impressioni (15-21/12) contro 33 (8-14/12); clic quasi azzerati in entrambe le finestre",
+   "chi_ci_supera": "foto SERP del Cacciatore del 21/12 (seo-squadra/serp_storia/2026-12-21_lo-scaldasonno-fa-male-alla-salute.json): medicitalia.it (2013, vecchio), immobiliare.it (fuori tema), scaldasonno.com (marchio Imetec), energit.it (comparatore, vecchio), ottimiprodotti.it, qualescegliere.it, altroconsumo.it (ente consumatori, unico vero peso massimo al 7 posto), architetturaecosostenibile.it (2011, vecchio), ohga.it, mondosanita.it. Nostra pagina non nei primi 10 organici il 21/12.",
+   "causa_probabile": "il picco di impressioni dell'1-4/12 veniva in parte da AI Overview/AI Mode (non da posizione organica, gia' annotato dal Cacciatore); dopo il 5/12 sia impressioni che posizione media sono scese. Campione recente troppo piccolo per essere certi al 100%.",
+   "stato": "da valutare se serve un intervento in piu' (la pagina e' gia' stata toccata il 20/12 con la sezione circolazione/schiena/gambe; esito da scrivere il 24/12)"
+  }
+ ]
 }
