@@ -152,8 +152,8 @@
    "top": "plcforum.it (forum 2023, la domanda esatta, senza risposta chiara) in 1a posizione; poi blog generici su litri per doccia, immergas.com (marchio produttore caldaie) in 3a, energit.it (comparatore, 2024) in 4a, novacasa.it (blog installatore, 2023) in 5a",
    "motivo_buco": "punteggio 5 = +2 (forum in 1a posizione, nei primi 5) +2 (il primo risultato, il forum, resta senza risposta chiara/conclusiva) -2 (immergas.com, marchio produttore, nei primi 5) +1+1+1 (tre pagine vecchie oltre 18 mesi: plcforum 2023, energit.it 2024, novacasa.it 2023). Nessuno dei primi 10 risponde alla domanda esatta (fare la doccia a riscaldamento gia' acceso fa consumare piu' gas, o la caldaia da' priorita' al sanitario fermando temporaneamente il riscaldamento): gli altri parlano solo di litri per doccia o di termosifoni sempre accesi come temi separati.",
    "copre": "come funziona la priorita' sanitario/riscaldamento in una caldaia a condensazione combinata, se il consumo totale di gas aumenta davvero facendo la doccia a riscaldamento acceso, un conto in euro separato per doccia e riscaldamento, quando conviene fare la doccia (con il riscaldamento gia' acceso, non spento, perche' l'acqua di rete e' piu' fredda a caldaia ferma)",
-   "nostra_pagina": "nessuna (verificato con grep su content/: solo menzioni marginali di 'doccia' in condensa-sui-vetri.md e riscaldare-con-il-condizionatore.md, nessuna pagina dedicata a questa domanda)",
-   "stato": "da scrivere"
+   "nostra_pagina": "/riscaldamento/doccia-con-riscaldamento-acceso/",
+   "stato": "pubblicata 22/12, da sorvegliare"
   },
   {
    "ricerca": "termosifone o termoconvettore quale consuma di piu",
