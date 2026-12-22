@@ -162,8 +162,8 @@
    "top": "plcforum.it (forum 2017) ed energeticambiente.it (forum 2014) nei primi 5, poi blog/negozi medi (emporio-elettrico.it, deentra.io, innovasol.it); nessun grande marchio nei primi 5 (radialight.com e altroconsumo.it arrivano solo in 6a e 9a posizione)",
    "motivo_buco": "punteggio 8 = +2+2 (due forum nei primi 5: plcforum e energeticambiente.it) +2 (il primo risultato, il forum plcforum, ha pareri discordi e confonde termosifone/termoconvettore/ventilconvettore, non risolve) +1+1 (due pagine vecchie, 2017 e 2014) +0 (nessun grande sito nei primi 5). Il vero nodo - termosifone collegato a caldaia/pompa di calore (consumo indiretto via il combustibile) e termoconvettore elettrico standalone (resistenza propria, 100% elettrico ma kWh piu' caro) sono due categorie diverse confrontate a sproposito - non viene chiarito da nessuno dei primi 10.",
    "copre": "la differenza fisica tra termosifone (collegato a caldaia/PDC) e termoconvettore elettrico standalone, un calcolo concreto in euro a parita' di resa termica (es. una stanza) confrontando costo gas vs costo elettrico, quando il termoconvettore conviene (uso saltuario/stanza singola) e quando no (riscaldare tutta la casa)",
-   "nostra_pagina": "nessuna (verificato con grep su content/: 'termoconvettore' non compare in nessun articolo pubblicato)",
-   "stato": "da scrivere"
+   "nostra_pagina": "/riscaldamento/termosifone-o-termoconvettore/",
+   "stato": "pubblicata 22/12, da sorvegliare"
   },
   {
    "ricerca": "termosifoni freddi in alto caldi in basso",
