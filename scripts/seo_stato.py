@@ -13,6 +13,7 @@ def jl(p):
 AG = {
  "sorvegliante": ("Sorvegliante", "sonnet 5", "legge Search Console, giudica le pagine, controlla le modifiche dopo 4 giorni"),
  "cacciatore": ("Cacciatore", "sonnet 5", "cerca ricerche con domanda e risposte deboli (buchi)"),
+ "orecchio": ("Orecchio", "programma + sonnet", "legge i forum e raccoglie le domande vere della gente; non scrive a nessuno"),
  "scrittore": ("Scrittore", "opus 5.5", "scrive la pagina per il buco scelto"),
  "revisore": ("Revisore", "opus 5.5", "controlla fatti, tono e link: può bloccare"),
  "difensore": ("Difensore", "opus 5.5", "riscrive le pagine che perdono posizione"),
@@ -23,7 +24,7 @@ for r in jl(S + "/attivita.jsonl"):
 mod = jl(S + "/modifiche.jsonl")
 for m in mod:   # azioni già fatte, ricavate dal registro delle modifiche
     nuova = m.get("prima") == "nuova"
-    ev.append({"t": m["data"] + " 00:00", "agente": "scrittore" if nuova else "difensore", "stato": "fatto",
+    ev.append({"t": m["data"] + " " + m.get("ora", "00:00"), "agente": "scrittore" if nuova else "difensore", "stato": "fatto",
                "cosa": ("Pagina nuova: " if nuova else "Ritocco: ") + os.path.basename(m["pagina"]).replace(".md", "")[11:],
                "dettaglio": (m.get("cosa") or "") + (" · prima: " + m["prima"] if not nuova else ""), "_derivato": 1})
 bl = {}
@@ -46,9 +47,23 @@ for k, (nome, mod_, ruolo) in AG.items():
 res = ""
 try: res = open(B + "/logs/seo_ultimo_resoconto.txt").read()
 except OSError: pass
+def js(p, v):
+    try: return json.load(open(p))
+    except Exception: return v
+from urllib.parse import urlparse
+dom = js(S + "/domande_forum.json", {}).get("domande", []); asc = js(S + "/ascolti.json", [])
+siti = {}
+for x in dom: siti.setdefault(urlparse(x["url"]).netloc.removeprefix("www."), {"aperte": 0, "negate": 0, "domande": 0})["domande"] += 1
+for a in asc:
+    for x in a["aperte"]:
+        z = siti.setdefault(x["sito"], {"aperte": 0, "negate": 0, "domande": 0}); z["aperte" if x["ok"] else "negate"] += 1
+pros = d.datetime.now().replace(hour=6, minute=41, second=0)
+while pros <= d.datetime.now() or pros.weekday() not in (0, 2, 4): pros += d.timedelta(days=1)   # come il cron: lun, mer, ven 06:41
+ascolto = {"siti": sorted(({"sito": k, **v} for k, v in siti.items()), key=lambda x: (-x["domande"], -x["aperte"])), "domande": dom[-60:][::-1],
+           "giri": asc[-10:][::-1], "prossimo": pros.strftime("%Y-%m-%d %H:%M")}
 serp = sorted(glob.glob(S + "/serp_storia/*.json"))
 out = {"aggiornato": d.datetime.now().strftime("%Y-%m-%d %H:%M"), "crediti": {"usati": round(usati), "tetto": 300},
        "agenti": agenti, "eventi": ev[-40:][::-1], "backlog": bl.get("ricerche", []), "difese": bl.get("difese", []),
-       "modifiche": mod[-15:][::-1], "resoconto": res, "foto_serp": len(serp)}
+       "modifiche": mod[-15:][::-1], "ascolto": ascolto, "resoconto": res, "foto_serp": len(serp)}
 os.makedirs("/home/salvatore/centro-comando/seo", exist_ok=True)
 json.dump(out, open("/home/salvatore/centro-comando/seo/stato.json", "w"), ensure_ascii=False, indent=1)

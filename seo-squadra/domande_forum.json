@@ -87,6 +87,61 @@
    "perche_debole": "Una risposta scherzosa, una causa ipotizzata (interruttori con spia al neon) che non vale per questo caso. Il thread si chiude senza sapere se invertire fase e ",
    "nostra_pagina": "nessuna",
    "stato": "da valutare"
+  },
+  {
+   "raccolta": "2026-12-22",
+   "domanda": "Pompa di calore ibrida 8 kW con ventilconvettori: la climatica o la mandata fissa è meglio? E la pompa assorbe 1 kW costante senza modulare, è normale?",
+   "ricerca": "pompa di calore non modula 1 kW costante",
+   "tema": "riscaldamento",
+   "url": "https://forum.edilclima.it/viewtopic.php?p=282304",
+   "anno": "2026",
+   "perche_debole": "Le risposte sono discordi sulla gestione oraria, sulla climatica e sulla mandata. Il consumo costante di 1 kW è visto come insolito. La strategia di controllo resta senza risposta.",
+   "nostra_pagina": "/riscaldamento/pompa-di-calore-per-termosifoni/",
+   "stato": "da valutare"
+  },
+  {
+   "raccolta": "2026-12-22",
+   "domanda": "Pompa di calore 8 kW con fancoil e termostato on/off: con mandata a 40 °C va in arresto controllato e consuma 1 kWh. Cosa sbaglio?",
+   "ricerca": "pompa di calore arresto controllato pendolamento mandata",
+   "tema": "riscaldamento",
+   "url": "https://forum.edilclima.it/viewtopic.php?p=283272",
+   "anno": "2026",
+   "perche_debole": "Chi risponde non è d'accordo sulla causa: sovradimensionamento, dispersioni o abitudini d'uso. Si discute se tornare a 50 °C. Il centro assistenza ha dato un parere diverso.",
+   "nostra_pagina": "/riscaldamento/pompa-di-calore-per-termosifoni/",
+   "stato": "da valutare"
+  },
+  {
+   "raccolta": "2026-12-22",
+   "domanda": "Conto Termico 3.0: il fotovoltaico aggiunto a una pompa di calore, senza rimuovere la caldaia, è ammesso all'incentivo?",
+   "ricerca": "conto termico 3.0 fotovoltaico pompa di calore ibrido",
+   "tema": "incentivi",
+   "url": "https://forum.edilclima.it/viewtopic.php?p=286852",
+   "anno": "2026",
+   "perche_debole": "Una risposta dice che l'add-on bivalente è ammesso. Un'altra dice che gli impianti ibridi sono esclusi, citando il GSE. Il motivo della regola resta poco chiaro.",
+   "nostra_pagina": "/incentivi/incentivi-pompe-di-calore-2026/",
+   "stato": "da valutare"
+  },
+  {
+   "raccolta": "2026-12-22",
+   "domanda": "Sostituendo la caldaia con una pompa di calore, vale l'obbligo di rinnovabili del D.lgs. 5/2026? La potenza della pompa conta o serve il fotovoltaico?",
+   "ricerca": "obbligo fotovoltaico nuova pompa di calore d.lgs 5/2026",
+   "tema": "fotovoltaico",
+   "url": "https://forum.edilclima.it/viewtopic.php?p=288320",
+   "anno": "2026",
+   "perche_debole": "Non c'è accordo sul fatto che la sola sostituzione del generatore faccia scattare l'obbligo. Il caso di un edificio senza impianti non è chiarito. A ottobre 2026 il dubbio era ancora aperto.",
+   "nostra_pagina": "/fotovoltaico/fotovoltaico-accumulo-pompa-di-calore/",
+   "stato": "da valutare"
+  },
+  {
+   "raccolta": "2026-12-22",
+   "domanda": "Fotovoltaico 6 kW con accumulo 10 kWh e detrazione 50%: con tre preventivi diversi, conviene la batteria e quale installatore scegliere?",
+   "ricerca": "fotovoltaico 6 kw accumulo 10 kwh conviene preventivo",
+   "tema": "fotovoltaico",
+   "url": "https://forum.edilclima.it/viewtopic.php?p=278414",
+   "anno": "2025",
+   "perche_debole": "Alcuni sconsigliano la batteria per il rientro di circa 10 anni, altri la trovano utile. Le aziende danno giudizi opposti su pannelli e inverter. Il rientro in 5 anni non è verificato.",
+   "nostra_pagina": "/fotovoltaico/fotovoltaico-pro-e-contro-accumulo/",
+   "stato": "da valutare"
   }
  ]
 }

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Diario della squadra SEO, letto dalla SEO room del Centro di comando.
 Uso: seo_attivita.py AGENTE STATO "cosa sta facendo / ha fatto" ["dettaglio"]
-AGENTE: sorvegliante|cacciatore|scrittore|revisore|difensore|pubblicatore  STATO: in-corso|fatto|scartato|errore"""
+AGENTE: sorvegliante|cacciatore|scrittore|revisore|difensore|orecchio|pubblicatore  STATO: in-corso|fatto|scartato|errore"""
 import datetime as d, json, sys, subprocess
 F = "/home/salvatore/risparmio-energetico/seo-squadra/attivita.jsonl"
 if len(sys.argv) < 4: sys.exit(__doc__)

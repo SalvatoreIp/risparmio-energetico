@@ -1,0 +1,91 @@
+[
+ {
+  "quando": "2026-12-21 22:42",
+  "ricerche": [],
+  "aperte": [],
+  "tenute": 8,
+  "scartate": [],
+  "n_ricerche": 15,
+  "n_aperte": 20,
+  "nota": "prima raccolta: ricerche e pagine non erano ancora registrate"
+ },
+ {
+  "quando": "2026-12-22 06:32",
+  "ricerche": [
+   "scaldasonno forum non scalda più perché 2026",
+   "reddit termosifoni caldaia \"è normale che\" 2026 inverno",
+   "pompa di calore bolletta alta forum consumi inverno 2026 perché",
+   "termocoperta consumi quanto consuma forum 2025 domanda",
+   "forum.fibra.click fotovoltaico 2026 domanda ritiro dedicato scambio bolletta",
+   "reddit r/Italia stufa pellet OR pompa di calore OR caldaia consigli 2026",
+   "\"termosifone\" OR \"caldaia\" discussione forum 2026 \"consiglio\" pressione cala ogni giorno",
+   "hwupgrade forum pompa di calore consumi bolletta 2026 aiuto",
+   "reddit.com r/ItaliaCareerAdvice OR r/italy OR r/Italia \"pompa di calore\" OR \"termosifoni\" 2026",
+   "forum.edilclima.it fotovoltaico accumulo pompa di calore dubbi 2026",
+   "condominioweb forum quesito riscaldamento centralizzato 2026 contabilizzatori consumi involontari",
+   "forum bolletta luce aumentata 2026 \"perché\" fasce F1 F2 F3 contatore consumi strani",
+   "forum stufa a pellet non si accende OR si spegne OR errore 2025 2026 discussione"
+  ],
+  "aperte": [
+   {
+    "url": "https://forum.fibra.click/d/59338-comprensione-impianto-di-riscaldamento/1",
+    "sito": "forum.fibra.click",
+    "ok": true
+   },
+   {
+    "url": "https://www.condominioweb.com/forum/quesito/contabilizzatori-di-calore-e-termosifoni-freddi-163997/",
+    "sito": "condominioweb.com",
+    "ok": true
+   },
+   {
+    "url": "https://forum.fibra.click/d/50191-preventivo-fotovoltaico-cosa-ne-pensate/88",
+    "sito": "forum.fibra.click",
+    "ok": true
+   },
+   {
+    "url": "https://forum.edilclima.it/viewtopic.php?p=282304",
+    "sito": "forum.edilclima.it",
+    "ok": true
+   },
+   {
+    "url": "https://forum.edilclima.it/viewtopic.php?p=283272",
+    "sito": "forum.edilclima.it",
+    "ok": true
+   },
+   {
+    "url": "https://forum.fibra.click/d/63255-scaldabagno-in-pompa-di-calore-sul-balcone-e-consumo-elettrico-notturno-elevato",
+    "sito": "forum.fibra.click",
+    "ok": true
+   },
+   {
+    "url": "https://forum.edilclima.it/viewtopic.php?p=266229",
+    "sito": "forum.edilclima.it",
+    "ok": true
+   },
+   {
+    "url": "https://forum.edilclima.it/viewtopic.php?p=286852",
+    "sito": "forum.edilclima.it",
+    "ok": true
+   },
+   {
+    "url": "https://forum.edilclima.it/viewtopic.php?p=288320",
+    "sito": "forum.edilclima.it",
+    "ok": true
+   },
+   {
+    "url": "https://forum.edilclima.it/viewtopic.php?p=278414",
+    "sito": "forum.edilclima.it",
+    "ok": true
+   },
+   {
+    "url": "https://www.condominioweb.com/forum/quesito/ripartizione-consumi-riscaldamento-in-caso-di-manomissione-205792/",
+    "sito": "condominioweb.com",
+    "ok": true
+   }
+  ],
+  "tenute": 5,
+  "scartate": [],
+  "n_ricerche": 13,
+  "n_aperte": 11
+ }
+]
