@@ -1,0 +1,19 @@
+{
+  "data": "2026-12-21",
+  "ricerca": "scaldasonno imetec lampeggia blu",
+  "nostra_pagina": "/riscaldamento/scaldasonno-imetec-spia-lampeggia/",
+  "tipo_scatto": "PRIORITARIO - il Sorvegliante ha trovato un vero calo di posizione (da ~4.4-5.9 a un plateau 7-8.5 dal 5/12 al 18/12, impressioni stabili, clic quasi azzerati). Pagina modificata il 20/12 (titolo + sezione comando); si aspetta l'esito del 24/12.",
+  "top10": [
+    {"pos": 1, "dominio": "pim.freeshop.it", "titolo": "Istruzioni per l'uso", "tipo": "manuale/PDF istruzioni prodotto"},
+    {"pos": 2, "dominio": "amazon.it", "titolo": "https://www.amazon.it/ask/questions/Tx1SWAC1R8M7ZVQ/", "tipo": "forum/Q&A su Amazon"},
+    {"pos": 3, "dominio": null, "titolo": "Buongiorno, ho un termoforo Imetec EO8A2 che non ...", "tipo": "forum (domanda utente, dominio non identificato)"},
+    {"pos": 4, "dominio": "m.media-amazon.com", "titolo": "Istruzioni per l'uso", "tipo": "manuale/PDF istruzioni (hosting Amazon)"},
+    {"pos": 5, "dominio": "immagini.qualescegliere.it", "titolo": "SCALDALETTO", "tipo": "manuale/PDF istruzioni, comparatore"},
+    {"pos": 6, "dominio": null, "titolo": "Analysis and attempted repair of an Imetec electric blanket ...", "tipo": "video (titolo in inglese), fuori tema linguistico"},
+    {"pos": 7, "dominio": "manuals.plus", "titolo": "IMETEC R1502 Sottocoperta riscaldata Manuale di istruzioni", "tipo": "manuale/PDF istruzioni, datato 5/3/2023 (>18 mesi, pagina vecchia)"},
+    {"pos": 8, "dominio": "m.media-amazon.com", "titolo": "problemi e soluzioni", "tipo": "manuale/PDF istruzioni (hosting Amazon)"},
+    {"pos": 9, "dominio": "plcforum.it", "titolo": "Fusibile Scaldasonno imetec - Scaldabagno - Stufe", "tipo": "forum tecnico, datato 13/12/2020 (>18 mesi, pagina molto vecchia)"},
+    {"pos": 10, "dominio": "trovaprezzi.it", "titolo": "SCALDALETTO", "tipo": "comparatore prezzi (manuale copiato)"}
+  ],
+  "nota": "la nostra pagina NON compare nei primi 10 organici (coerente col calo di posizione 7-8.5 gia' trovato dal Sorvegliante: oggi siamo fuori pagina 1 o al margine). Chi occupa le posizioni 1-6: nessun grande sito editoriale o marchio Imetec diretto. E' tutto materiale debole/tecnico: 3 manuali/PDF di istruzioni (pim.freeshop.it, m.media-amazon.com x2, manuals.plus, immagini.qualescegliere.it), 2 forum/Q&A (amazon.it, dominio non identificato), 1 video in inglese. Nessuno di questi risponde con una spiegazione chiara 'cosa significa/come risolvere' in linguaggio semplice: sono tutti frammenti di manuali tecnici o domande di altri utenti senza risposta certa. Il buco resta aperto dal punto di vista contenutistico (nessun 'grande sito specializzato' ci ha superato con un articolo migliore) ma la nostra pagina ha comunque perso posizione: la causa probabile non e' un concorrente piu' forte, ma un segnale sulla nostra pagina stessa (da verificare il 24/12 con l'esito della modifica del 20/12)."
+}

@@ -1,0 +1,20 @@
+{
+  "data": "2026-12-21",
+  "ricerca": "lo scaldasonno fa male alla salute",
+  "nostra_pagina": "/riscaldamento/scaldasonno-fa-male-alla-salute/",
+  "tipo_scatto": "fotografia settimanale di base (pagina con picco impressioni 1-4/12 da AI Overview/AI Mode, poi crollate) - non cerco un sorpasso qui",
+  "nota_serp_speciale": "presente un AI Overview nella SERP (conferma il meccanismo gia' trovato dal Sorvegliante: impressioni extra da AI Overview/AI Mode, non da posizione organica)",
+  "top10": [
+    {"pos": 1, "dominio": "medicitalia.it", "titolo": "Il calore notturno dello scaldasonno danneggia le vene?", "tipo": "portale medico Q&A, datato 1/2/2013 (molto vecchio)"},
+    {"pos": 2, "dominio": "immobiliare.it", "titolo": "Lo scaldaletto è pericoloso?", "tipo": "portale fuori tema (immobiliare), articolo editoriale, 14/10/2023 (>18 mesi)"},
+    {"pos": 3, "dominio": "scaldasonno.com", "titolo": "Scaldasonno©: lo scaldaletto Imetec originale", "tipo": "marchio (grande)"},
+    {"pos": 4, "dominio": "energit.it", "titolo": "Quanto consuma lo scaldasonno?", "tipo": "comparatore/fornitore energia, 2/5/2023 (>18 mesi, pagina vecchia e fuori tema rispetto alla domanda salute)"},
+    {"pos": 5, "dominio": "ottimiprodotti.it", "titolo": "Coperte termiche e il loro effetto sulla vostra salute", "tipo": "blog/magazine prodotti"},
+    {"pos": 6, "dominio": "qualescegliere.it", "titolo": "Scaldaletto: è sicuro? Risponde QualeScegliere.it", "tipo": "blog/magazine comparativo"},
+    {"pos": 7, "dominio": "altroconsumo.it", "titolo": "Come funzionano le termocoperte: vantaggi e precauzioni", "tipo": "ente consumatori (grande, molto autorevole)"},
+    {"pos": 8, "dominio": "architetturaecosostenibile.it", "titolo": "Campi elettromagnetici. Effetti sul corpo umano e consigli ...", "tipo": "blog edilizia sostenibile, 27/9/2011 (molto vecchio)"},
+    {"pos": 9, "dominio": "ohga.it", "titolo": "Se usi uno scaldaletto, fai attenzione a come lo utilizzi!", "tipo": "magazine editoriale, 28/1/2022 (>18 mesi)"},
+    {"pos": 10, "dominio": "mondosanita.it", "titolo": "Coperta elettrica accesa tutta la notte: cosa può succedere ...", "tipo": "magazine salute, 18/10/2026 (recente)"}
+  ],
+  "nota": "nostra pagina non presente nei primi 10 organici oggi. GSC aveva dato pos. media 8.3 ma su soli 7 impressioni (campione minimo, poco affidabile secondo il Sorvegliante). Solo fotografia di base per il confronto futuro: non c'e' un singolo grande sito dominante (Altroconsumo e' l'unico vero peso massimo, al 7° posto), il campo resta misto tra portali medici datati, blog prodotto e magazine."
+}

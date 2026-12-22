@@ -1,0 +1,19 @@
+{
+  "data": "2026-12-21",
+  "ricerca": "termocoperta",
+  "nostra_pagina": "/riscaldamento/termocoperta-come-funziona-consumi/ (pubblicata 20/12, 1 giorno di vita, ancora senza dati GSC)",
+  "tipo_scatto": "fotografia di base - prima registrazione SERP dopo la pubblicazione di ieri, per il confronto nelle prossime settimane",
+  "top10": [
+    {"pos": 1, "dominio": "amazon.it", "titolo": "Termocoperta", "tipo": "marketplace grande"},
+    {"pos": 2, "dominio": "mediaworld.it", "titolo": "Termocoperte Matrimoniali e Singole per tutte le stagioni", "tipo": "negozio grande"},
+    {"pos": 3, "dominio": "euronics.it", "titolo": "Termocoperte - offerte e prezzi bassi su Euronics", "tipo": "negozio grande"},
+    {"pos": 4, "dominio": "beurer.com", "titolo": "Coperte riscaldanti", "tipo": "marchio produttore"},
+    {"pos": 5, "dominio": null, "titolo": "TOP 5 Termocoperta Elettrica 2026: recensione e ...", "tipo": "video (probabile YouTube), dominio non identificato"},
+    {"pos": 6, "dominio": "altroconsumo.it", "titolo": "Come funzionano le termocoperte: vantaggi e precauzioni", "tipo": "ente consumatori (grande, molto autorevole)"},
+    {"pos": 7, "dominio": "cfadda.com", "titolo": "Guida completa alle Termocoperte", "tipo": "negozio/blog elettrodomestici"},
+    {"pos": 8, "dominio": "sinotech.it", "titolo": "Termocoperta matrimoniale 160x140cm", "tipo": "negozio prodotto singolo"},
+    {"pos": 9, "dominio": "it.wikipedia.org", "titolo": "Coperta elettrica", "tipo": "enciclopedia"},
+    {"pos": 10, "dominio": "trovaprezzi.it", "titolo": "Termocoperta in Cura della Persona", "tipo": "comparatore prezzi grande"}
+  ],
+  "nota": "nostra pagina non ancora nei primi 10 (pubblicata ieri, troppo presto per indicizzazione/posizionamento). Campo dominato da negozi grandi (Amazon, Mediaworld, Euronics) + Altroconsumo al 6° posto; nessun vero editoriale con conto in euro come il nostro, coerente col motivo_buco scritto nel backlog il 20/12."
+}
