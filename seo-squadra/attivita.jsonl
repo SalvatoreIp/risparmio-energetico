@@ -19,3 +19,7 @@
 {"t": "2026-12-22 07:44", "agente": "scrittore", "stato": "fatto", "cosa": "Termosifone vs termoconvettore", "dettaglio": "pagina + cover pronte, da revisionare"}
 {"t": "2026-12-22 07:44", "agente": "revisore", "stato": "in-corso", "cosa": "Termosifone vs termoconvettore", "dettaglio": "controllo indipendente prima della pubblicazione"}
 {"t": "2026-12-22 07:44", "agente": "revisore", "stato": "fatto", "cosa": "Termosifone vs termoconvettore", "dettaglio": "APPROVATA, conti verificati"}
+{"t": "2026-12-22 07:45", "agente": "scrittore", "stato": "in-corso", "cosa": "Doccia con termosifoni accesi", "dettaglio": "nuova pagina, punteggio 5"}
+{"t": "2026-12-22 07:52", "agente": "scrittore", "stato": "fatto", "cosa": "Doccia con riscaldamento acceso", "dettaglio": "pagina + cover pronte, da revisionare"}
+{"t": "2026-12-22 07:52", "agente": "revisore", "stato": "in-corso", "cosa": "Doccia con riscaldamento acceso", "dettaglio": "controllo indipendente prima della pubblicazione"}
+{"t": "2026-12-22 07:54", "agente": "revisore", "stato": "fatto", "cosa": "Doccia con riscaldamento acceso", "dettaglio": "APPROVATA al 2o giro, 2 numeri corretti"}
