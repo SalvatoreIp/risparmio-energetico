@@ -1,0 +1,19 @@
+{
+  "data": "2026-12-22",
+  "ricerca": "termosifone o termoconvettore quale consuma di piu",
+  "origine": "domanda forum (domande_forum.json, raccolta 2026-12-21): consuma di piu' un classico termosifone o un termoconvettore?",
+  "nostra_pagina": "nessuna",
+  "top10": [
+    {"pos": 1, "dominio": "plcforum.it", "titolo": "Consuma di piu' un classico termosifone o...", "tipo": "forum, 2017, pareri discordi/confusi tra convettore/termoconvettore/ventilconvettore"},
+    {"pos": 2, "dominio": "emporio-elettrico.it", "titolo": "Termoconvettore o termoventilatore? Cosa li distingue...", "tipo": "piccolo negozio elettrico, confronto diverso (non termosifone ad acqua)"},
+    {"pos": 3, "dominio": "energeticambiente.it", "titolo": "2 climatizzatori vs termoconvettitore e calcoli consumi", "tipo": "forum, 2014 (vecchio), confronta con pompa di calore non con termosifone"},
+    {"pos": 4, "dominio": "deentra.io", "titolo": "Riscaldamento elettrico a basso consumo: tutti i tipi (2026)", "tipo": "blog, generico su riscaldamento elettrico"},
+    {"pos": 5, "dominio": "innovasol.it", "titolo": "Termoconvettore elettrico: consumi e quando conviene", "tipo": "blog installatore, 2026, solo termoconvettore, non il confronto richiesto"},
+    {"pos": 6, "dominio": "radialight.com", "titolo": "Consumo riscaldamento elettrico: conviene davvero?", "tipo": "marchio produttore riscaldamento elettrico (grande), ma confronta elettrico vs caldaia in generale"},
+    {"pos": 7, "dominio": null, "titolo": "Quando un termoconvettore e' piu' efficace del...", "tipo": "forum/blog, fuori tema (termostato per stanza)"},
+    {"pos": 8, "dominio": "facile.energy", "titolo": "Stufette elettriche e termoconvettori: quanto consumano", "tipo": "blog, 2026, solo calcolo stufette non confronto con termosifone"},
+    {"pos": 9, "dominio": "altroconsumo.it", "titolo": "Termoventilatori, quali scegliere?", "tipo": "ente consumatori (grande), confronto diverso (termoconvettori vs termoventilatori)"},
+    {"pos": 10, "dominio": "hidropoint.it", "titolo": "I termoconvettori: si' o no?", "tipo": "blog, 2022, pro/contro generali"}
+  ],
+  "nota": "Nessun risultato nei primi 10 chiarisce la vera fonte di confusione: 'termosifone' (collegato a caldaia/pompa di calore, consumo indiretto via combustibile) e 'termoconvettore' elettrico (resistenza propria, 100% elettrico ma kWh elettrico piu' caro del gas) sono due categorie diverse che vengono confrontate a sproposito. Il forum al 1 posto (2017) e' esso stesso pieno di pareri discordi. I grandi siti presenti (Radialight, Altroconsumo) rispondono a domande leggermente diverse."
+}

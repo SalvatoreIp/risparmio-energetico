@@ -144,6 +144,56 @@
    "copre": "non applicabile: campo presidiato e volume troppo basso",
    "nostra_pagina": "nessuna",
    "stato": "scartata (punteggio 0)"
+  },
+  {
+   "ricerca": "doccia con termosifoni accesi consumo gas",
+   "volume": "non disponibile (keyword esatta senza dati; proxy 'quanto gas consuma una doccia' = 10/mese, formulazione diversa)",
+   "punteggio": 5,
+   "top": "plcforum.it (forum 2023, la domanda esatta, senza risposta chiara) in 1a posizione; poi blog generici su litri per doccia, immergas.com (marchio produttore caldaie) in 3a, energit.it (comparatore, 2024) in 4a, novacasa.it (blog installatore, 2023) in 5a",
+   "motivo_buco": "punteggio 5 = +2 (forum in 1a posizione, nei primi 5) +2 (il primo risultato, il forum, resta senza risposta chiara/conclusiva) -2 (immergas.com, marchio produttore, nei primi 5) +1+1+1 (tre pagine vecchie oltre 18 mesi: plcforum 2023, energit.it 2024, novacasa.it 2023). Nessuno dei primi 10 risponde alla domanda esatta (fare la doccia a riscaldamento gia' acceso fa consumare piu' gas, o la caldaia da' priorita' al sanitario fermando temporaneamente il riscaldamento): gli altri parlano solo di litri per doccia o di termosifoni sempre accesi come temi separati.",
+   "copre": "come funziona la priorita' sanitario/riscaldamento in una caldaia a condensazione combinata, se il consumo totale di gas aumenta davvero facendo la doccia a riscaldamento acceso, un conto in euro separato per doccia e riscaldamento, quando conviene fare la doccia (con il riscaldamento gia' acceso, non spento, perche' l'acqua di rete e' piu' fredda a caldaia ferma)",
+   "nostra_pagina": "nessuna (verificato con grep su content/: solo menzioni marginali di 'doccia' in condensa-sui-vetri.md e riscaldare-con-il-condizionatore.md, nessuna pagina dedicata a questa domanda)",
+   "stato": "da scrivere"
+  },
+  {
+   "ricerca": "termosifone o termoconvettore quale consuma di piu",
+   "volume": "non disponibile (keyword esatta senza dati; proxy 'termoconvettore o termosifone' = 110/mese)",
+   "punteggio": 8,
+   "top": "plcforum.it (forum 2017) ed energeticambiente.it (forum 2014) nei primi 5, poi blog/negozi medi (emporio-elettrico.it, deentra.io, innovasol.it); nessun grande marchio nei primi 5 (radialight.com e altroconsumo.it arrivano solo in 6a e 9a posizione)",
+   "motivo_buco": "punteggio 8 = +2+2 (due forum nei primi 5: plcforum e energeticambiente.it) +2 (il primo risultato, il forum plcforum, ha pareri discordi e confonde termosifone/termoconvettore/ventilconvettore, non risolve) +1+1 (due pagine vecchie, 2017 e 2014) +0 (nessun grande sito nei primi 5). Il vero nodo - termosifone collegato a caldaia/pompa di calore (consumo indiretto via il combustibile) e termoconvettore elettrico standalone (resistenza propria, 100% elettrico ma kWh piu' caro) sono due categorie diverse confrontate a sproposito - non viene chiarito da nessuno dei primi 10.",
+   "copre": "la differenza fisica tra termosifone (collegato a caldaia/PDC) e termoconvettore elettrico standalone, un calcolo concreto in euro a parita' di resa termica (es. una stanza) confrontando costo gas vs costo elettrico, quando il termoconvettore conviene (uso saltuario/stanza singola) e quando no (riscaldare tutta la casa)",
+   "nostra_pagina": "nessuna (verificato con grep su content/: 'termoconvettore' non compare in nessun articolo pubblicato)",
+   "stato": "da scrivere"
+  },
+  {
+   "ricerca": "termosifoni freddi in alto caldi in basso",
+   "volume": "non disponibile (formulazione inversa rispetto al caso comune; provata variante 'termosifone freddo in alto' = 10/mese, formulazione diversa)",
+   "punteggio": 0,
+   "top": "vaillant.it e irsap.com (due grandi marchi produttori) nei primi 5, rispondono bene al caso comune (il contrario di quello cercato: freddo in basso, caldo in alto); poi un risultato in inglese e forum.edilclima.it (2012, vecchio)",
+   "motivo_buco": "punteggio 0 (somma negativa, floor a 0) = -2-2 (Vaillant e Irsap, due grandi marchi, nei primi 5) +1 (risultato in inglese infiltrato in 4a posizione) +2+1 (forum.edilclima.it nei primi 5, 2012, vecchio). Campo presidiato da due marchi autorevoli che rispondono gia' bene al caso comune; nessun volume di ricerca reale trovato per questa esatta formulazione.",
+   "copre": "non applicabile: campo presidiato, nessun buco reale",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 0, campo presidiato da Vaillant e Irsap)"
+  },
+  {
+   "ricerca": "caldaia perde acqua dal vaso di espansione",
+   "volume": 10,
+   "punteggio": 2,
+   "top": "ricambipercaldaie.it (blog specializzato, risponde bene) in 1a posizione, vaillant.it (grande marchio) in 2a, poi un video YouTube e un forum reddit (r/askaplumber) in inglese, pgcasa.it (blog, risponde bene, 2025) in 5a",
+   "motivo_buco": "punteggio 2 = -2 (Vaillant, grande marchio, nei primi 5) +1 (video YouTube in inglese) +2+1 (forum reddit r/askaplumber nei primi 5, in inglese). Il primo risultato (ricambipercaldaie.it) risponde gia' in modo chiaro e completo (membrana bucata, vaso sgonfio, valvola guasta), quindi nessun +2 per 'primo risultato non risponde'. Tema gia' ben coperto da piu' blog specializzati in ricambi caldaia (ricambipercaldaie.it, pgcasa.it, ricambiocaldaia.it, tecnofrasca.it).",
+   "copre": "non applicabile: tema gia' coperto bene, punteggio sotto soglia",
+   "nostra_pagina": "nessuna (solo una menzione marginale del vaso di espansione in come-sfiatare-termosifoni.md, non su questo guasto)",
+   "stato": "scartata (punteggio 2, sotto soglia, tema gia' ben coperto)"
+  },
+  {
+   "ricerca": "pompa di calore fa ghiaccio esterno",
+   "volume": "non disponibile (provata variante 'pompa di calore ghiaccio', nessun dato restituito)",
+   "punteggio": 4,
+   "top": "elettronicaservicemilano.it (blog tecnico specializzato, risponde bene, 2026) in 1a posizione, autarc.energy (risponde bene, 2025) in 2a, poi un blog generico, un forum reddit (r/HVAC) in inglese in 4a e lamiacasaelettrica.com (2024) in 5a; nessun grande marchio nei primi 5 (Daikin arriva solo in 8a posizione)",
+   "motivo_buco": "punteggio 4 = +2+1 (forum reddit r/HVAC nei primi 5, in inglese) +1 (lamiacasaelettrica.com, ottobre 2024, oltre 18 mesi). Il primo risultato risponde gia' in modo chiaro (e' normale, la macchina si sbrina da sola, come distinguere sbrinamento da guasto), quindi nessun +2. Punteggio sotto soglia: la domanda e' gia' risposta bene dai primi due risultati.",
+   "copre": "non applicabile: gia' risposto bene, punteggio sotto soglia",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 4, sotto soglia, gia' risposto bene)"
   }
  ],
  "difese": [
@@ -168,6 +218,18 @@
    "chi_ci_supera": "foto SERP del Cacciatore del 21/12 (seo-squadra/serp_storia/2026-12-21_lo-scaldasonno-fa-male-alla-salute.json): medicitalia.it (2013, vecchio), immobiliare.it (fuori tema), scaldasonno.com (marchio Imetec), energit.it (comparatore, vecchio), ottimiprodotti.it, qualescegliere.it, altroconsumo.it (ente consumatori, unico vero peso massimo al 7 posto), architetturaecosostenibile.it (2011, vecchio), ohga.it, mondosanita.it. Nostra pagina non nei primi 10 organici il 21/12.",
    "causa_probabile": "il picco di impressioni dell'1-4/12 veniva in parte da AI Overview/AI Mode (non da posizione organica, gia' annotato dal Cacciatore); dopo il 5/12 sia impressioni che posizione media sono scese. Campione recente troppo piccolo per essere certi al 100%.",
    "stato": "da valutare se serve un intervento in piu' (la pagina e' gia' stata toccata il 20/12 con la sezione circolazione/schiena/gambe; esito da scrivere il 24/12)"
+  },
+  {
+   "pagina": "/riscaldamento/dormire-con-scaldasonno-acceso/",
+   "ricerca": "dormire con scaldasonno acceso sicuro (e il dubbio specifico: cosa succede se la resistenza si interrompe o va in corto)",
+   "data_rilevazione": "2026-12-22",
+   "origine": "domanda forum (domande_forum.json, raccolta 2026-12-21, plcforum.it): 'E' sicuro dormire con termocoperta o scaldasonno acceso? E se la resistenza si interrompe o va in corto, che cosa succede?'",
+   "posizione_prima": "non disponibile (nessun dato Search Console consultato in questo giro)",
+   "posizione_ora": "nostra pagina non tra i primi 10 organici il 22/12 per 'dormire con scaldasonno acceso sicuro' (vedi seo-squadra/serp_storia/2026-12-22_dormire-con-scaldasonno-acceso-sicuro.json)",
+   "impressioni_7g_vs_7g_prima": "non disponibile",
+   "chi_ci_supera": "medicitalia.it (2013, forum medico vecchio), plcforum.it (2018, forum, unico a sfiorare il tema corto/interruzione ma in modo dubitativo), scaldasonno.com (marchio Imetec), qualescegliere.it, hwupgrade.it (forum vecchio, 2013), un forum straniero (reddit), mondosanita.it, altroconsumo.it. Punteggio debolezza calcolato per la ricerca generica: 9 (molto alto: tre forum vecchi nei primi 5, primo risultato non risponde, un grande marchio nei primi 5).",
+   "causa_probabile": "la pagina /dormire-con-scaldasonno-acceso/ copre bene l'uso notturno, lo spegnimento automatico e chi deve evitarlo, ma non affronta esplicitamente il caso guasto: cosa succede se la resistenza si interrompe o va in corto mentre si dorme (rischio hot spot, sistemi di protezione che intervengono, segni di danno da controllare, quando buttarlo). Nessuno dei primi 10 risultati lo spiega con chiarezza: e' un buco reale, ma visto che la pagina esiste gia' va chiuso rinforzandola, non con una pagina nuova.",
+   "stato": "suggerimento del Cacciatore 22/12: aggiungere una sezione sul guasto (resistenza interrotta o in corto) alla pagina esistente; non ancora assegnato allo Scrittore/Difensore"
   }
  ]
 }

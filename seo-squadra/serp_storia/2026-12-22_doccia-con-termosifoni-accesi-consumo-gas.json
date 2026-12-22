@@ -1,0 +1,19 @@
+{
+  "data": "2026-12-22",
+  "ricerca": "doccia con termosifoni accesi consumo gas",
+  "origine": "domanda forum (domande_forum.json, raccolta 2026-12-21): fare la doccia con i termosifoni accesi consuma piu' gas?",
+  "nostra_pagina": "nessuna",
+  "top10": [
+    {"pos": 1, "dominio": "plcforum.it", "titolo": "Termosifoni e doccia - Impianti (Idraulica)", "tipo": "forum, 2023, domanda esatta senza risposta chiara/conclusiva"},
+    {"pos": 2, "dominio": null, "titolo": "Ma fare la doccia, mentre il riscaldamento centralizzato e'...", "tipo": "blog/forum, risponde solo in parte (temperatura, non simultaneita')"},
+    {"pos": 3, "dominio": "immergas.com", "titolo": "Bolletta del gas: consumare meno senza rinunciare al...", "tipo": "marchio produttore caldaie (grande), ma tema generico, non risponde alla domanda specifica"},
+    {"pos": 4, "dominio": "energit.it", "titolo": "Quanto gas si consuma per una doccia", "tipo": "comparatore energia, 2024, parla solo di litri/doccia, non di riscaldamento acceso insieme"},
+    {"pos": 5, "dominio": "novacasa.it", "titolo": "TERMOSIFONI SEMPRE ACCESI: SI' O NO?", "tipo": "blog installatore, 2023, tema diverso (termosifoni sempre accesi vs ad orari)"},
+    {"pos": 6, "dominio": null, "titolo": "Quanto gas usi davvero durante una bella doccia calda?", "tipo": "blog generico, solo litri/metri cubi per doccia"},
+    {"pos": 7, "dominio": null, "titolo": "Termosifoni accesi tutto il giorno o al bisogno: cosa...", "tipo": "forum/blog, tema diverso"},
+    {"pos": 8, "dominio": "ariston.com", "titolo": "Quanta acqua si consuma per una doccia?", "tipo": "marchio produttore (grande), tema acqua non gas/simultaneita'"},
+    {"pos": 9, "dominio": "bluenergygroup.it", "titolo": "Quanto gas consumi e come si calcola?", "tipo": "blog fornitore energia, 2019 (vecchio), generico"},
+    {"pos": 10, "dominio": "caldoefreddoroma.com", "titolo": "Caldaia accesa tutto il giorno o a intervalli? Cosa consuma...", "tipo": "blog installatore, 2026, tema diverso"}
+  ],
+  "nota": "Nessuno dei primi 10 risponde davvero alla domanda esatta (doccia e riscaldamento insieme sulla stessa caldaia): il forum al 1 posto resta irrisolto, gli altri parlano di litri per doccia o di termosifoni sempre accesi come temi separati. I due marchi grandi presenti (Immergas, Ariston) rispondono a domande diverse dalla nostra, quindi non presidiano davvero il campo."
+}
