@@ -6,6 +6,8 @@ import requests
 oggi = d.date.today()
 out = {"data": str(oggi)}
 # 1) visite del sito dal NOSTRO contatore (senza cookie): per giorno, Google / Bing e simili / totale
+import sys as _s; _s.path.insert(0, "/home/salvatore/contaclic")
+from contaclic import probabile_robot
 g = collections.defaultdict(lambda: collections.Counter())
 for r in open("/home/salvatore/contaclic/visite.jsonl"):
     try: x = json.loads(r)
@@ -13,6 +15,7 @@ for r in open("/home/salvatore/contaclic/visite.jsonl"):
     if x.get("s") != "energia": continue
     giorno = x["t"][:10]
     if giorno < str(oggi - d.timedelta(14)): continue
+    if probabile_robot(x): g[giorno]["probabili_robot"] += 1; continue   # 23/12: a parte, fuori dal totale
     da = x.get("da", "")
     k = "google" if da.startswith("google") else "bing_e_simili" if any(s in da for s in ("bing", "duckduckgo", "yahoo", "ecosia", "qwant", "brave")) else "altro"
     g[giorno][k] += 1; g[giorno]["totale"] += 1
