@@ -206,7 +206,8 @@
    "impressioni_7g_vs_7g_prima": "109 impressioni (15-21/12) contro 172 (8-14/12); clic quasi azzerati in entrambe le finestre",
    "chi_ci_supera": "nessun sito forte: la foto SERP del Cacciatore del 21/12 mostra solo manuali/PDF di istruzioni (pim.freeshop.it, m.media-amazon.com x2, manuals.plus, immagini.qualescegliere.it), 2 forum/Q&A (amazon.it e un forum non identificato) e 1 video in inglese; nessun marchio o editoriale forte nei primi 10. La nostra pagina non compare nei primi 10 organici il 21/12.",
    "causa_probabile": "non un concorrente piu' forte: il calo sembra un segnale sulla pagina stessa, non un sorpasso (vedi seo-squadra/serp_storia/2026-12-21_scaldasonno-imetec-lampeggia-blu.json). La pagina e' gia' stata modificata il 20/12 (ritocco titolo + sezione comando, vedi modifiche.jsonl): esito da scrivere il 24/12, quando saranno passati 4 giorni.",
-   "stato": "difesa gia' avviata (modifica 20/12), da ricontrollare il 24/12"
+   "aggiornamento_23_12": "confermato un calo di IMPRESSIONI a posizione quasi costante, non di posizione: pos 7.3 su 112 impressioni nei 7 giorni 14-20/12 (16/giorno) contro pos 7.6 su 27 impressioni nei 2 giorni 21-22/12 (13.5/giorno dopo la modifica del 20/12) - plateau confermato, nessun miglioramento ma nemmeno peggioramento di posizione. Controllata anche una possibile cannibalizzazione con /riscaldamento/comando-scaldasonno-imetec-non-funziona/ (sceso da pos 9.9-12.2 a 23-32 dopo il 20/12, quando a imetec-spia-lampeggia e' stata aggiunta una 'sezione comando'): le query con 'comando' hanno 1-3 impressioni a settimana in totale, troppo poche per dire se il traffico si e' spostato da una pagina all'altra. GSC al 23/12.",
+   "stato": "difesa gia' avviata (modifica 20/12), confermata ancora in plateau il 23/12 (dati scarsi), da ricontrollare il 24/12 come previsto"
   },
   {
    "pagina": "/riscaldamento/scaldasonno-fa-male-alla-salute/",
@@ -217,19 +218,20 @@
    "impressioni_7g_vs_7g_prima": "10 impressioni (15-21/12) contro 33 (8-14/12); clic quasi azzerati in entrambe le finestre",
    "chi_ci_supera": "foto SERP del Cacciatore del 21/12 (seo-squadra/serp_storia/2026-12-21_lo-scaldasonno-fa-male-alla-salute.json): medicitalia.it (2013, vecchio), immobiliare.it (fuori tema), scaldasonno.com (marchio Imetec), energit.it (comparatore, vecchio), ottimiprodotti.it, qualescegliere.it, altroconsumo.it (ente consumatori, unico vero peso massimo al 7 posto), architetturaecosostenibile.it (2011, vecchio), ohga.it, mondosanita.it. Nostra pagina non nei primi 10 organici il 21/12.",
    "causa_probabile": "il picco di impressioni dell'1-4/12 veniva in parte da AI Overview/AI Mode (non da posizione organica, gia' annotato dal Cacciatore); dopo il 5/12 sia impressioni che posizione media sono scese. Campione recente troppo piccolo per essere certi al 100%.",
-   "stato": "da valutare se serve un intervento in piu' (la pagina e' gia' stata toccata il 20/12 con la sezione circolazione/schiena/gambe; esito da scrivere il 24/12)"
+   "aggiornamento_23_12": "il calo di posizione e' confermato ma e' avvenuto PRIMA della modifica del 20/12: pos 3.3 su 23 impressioni nella settimana 9-15/12, gia' scesa a pos 9.7 su 12 impressioni nella settimana 14-20/12 (prima della modifica). Dopo la modifica (21-22/12) la posizione resta 9.7 su 3 impressioni: stabile, ne' meglio ne' peggio. Quindi e' un vero calo di POSIZIONE, ma la modifica del 20/12 non l'ha ancora corretto ne' aggravato. GSC al 23/12.",
+   "stato": "calo di posizione confermato ma precedente alla modifica del 20/12, che finora non l'ha corretto; esito definitivo e decisione su un intervento in piu' il 24/12 come previsto"
   },
   {
    "pagina": "/riscaldamento/dormire-con-scaldasonno-acceso/",
    "ricerca": "dormire con scaldasonno acceso sicuro (e il dubbio specifico: cosa succede se la resistenza si interrompe o va in corto)",
    "data_rilevazione": "2026-12-22",
    "origine": "domanda forum (domande_forum.json, raccolta 2026-12-21, plcforum.it): 'E' sicuro dormire con termocoperta o scaldasonno acceso? E se la resistenza si interrompe o va in corto, che cosa succede?'",
-   "posizione_prima": "non disponibile (nessun dato Search Console consultato in questo giro)",
-   "posizione_ora": "nostra pagina non tra i primi 10 organici il 22/12 per 'dormire con scaldasonno acceso sicuro' (vedi seo-squadra/serp_storia/2026-12-22_dormire-con-scaldasonno-acceso-sicuro.json)",
-   "impressioni_7g_vs_7g_prima": "non disponibile",
+   "posizione_prima": "28 giorni fino al 20/12: 1 clic, 30 impressioni, pos media 4.8 (Search Console, consultato il 23/12)",
+   "posizione_ora": "nostra pagina non tra i primi 10 organici il 22/12 per 'dormire con scaldasonno acceso sicuro' (vedi seo-squadra/serp_storia/2026-12-22_dormire-con-scaldasonno-acceso-sicuro.json); su Search Console il traffico e' ormai minimo: 1 impressione a settimana a pos 11 nelle settimane 7-13/12, 9-15/12 e 14-20/12, 0 impressioni nei giorni 21-23/12",
+   "impressioni_7g_vs_7g_prima": "troppo poche per un confronto: 1 impressione a settimana contro le 30 totali dei 28 giorni fino al 20/12 (molte concentrate nei primi giorni di dicembre, prima del crollo di traffico di tutto il sito iniziato il 5/12)",
    "chi_ci_supera": "medicitalia.it (2013, forum medico vecchio), plcforum.it (2018, forum, unico a sfiorare il tema corto/interruzione ma in modo dubitativo), scaldasonno.com (marchio Imetec), qualescegliere.it, hwupgrade.it (forum vecchio, 2013), un forum straniero (reddit), mondosanita.it, altroconsumo.it. Punteggio debolezza calcolato per la ricerca generica: 9 (molto alto: tre forum vecchi nei primi 5, primo risultato non risponde, un grande marchio nei primi 5).",
    "causa_probabile": "la pagina /dormire-con-scaldasonno-acceso/ copre bene l'uso notturno, lo spegnimento automatico e chi deve evitarlo, ma non affronta esplicitamente il caso guasto: cosa succede se la resistenza si interrompe o va in corto mentre si dorme (rischio hot spot, sistemi di protezione che intervengono, segni di danno da controllare, quando buttarlo). Nessuno dei primi 10 risultati lo spiega con chiarezza: e' un buco reale, ma visto che la pagina esiste gia' va chiuso rinforzandola, non con una pagina nuova.",
-   "stato": "suggerimento del Cacciatore 22/12: aggiungere una sezione sul guasto (resistenza interrotta o in corto) alla pagina esistente; non ancora assegnato allo Scrittore/Difensore"
+   "stato": "Difensore 23/12: sezione guasto aggiunta, titolo/descrizione ritoccati, lastmod 23/12; registrata in modifiche.jsonl. DA PASSARE AL REVISORE, non ancora pubblicata. Esito da misurare il 27/12."
   }
  ]
 }

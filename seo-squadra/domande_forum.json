@@ -142,6 +142,61 @@
    "perche_debole": "Alcuni sconsigliano la batteria per il rientro di circa 10 anni, altri la trovano utile. Le aziende danno giudizi opposti su pannelli e inverter. Il rientro in 5 anni non è verificato.",
    "nostra_pagina": "/fotovoltaico/fotovoltaico-pro-e-contro-accumulo/",
    "stato": "da valutare"
+  },
+  {
+   "raccolta": "2026-12-23",
+   "domanda": "Posso installare uno split come integrazione a caldaia e radiatori e detrarlo con il Bonus Casa, dopo il D.Lgs. 5/2026?",
+   "ricerca": "split affiancato caldaia detrazione bonus casa 2026",
+   "tema": "incentivi",
+   "url": "https://forum.edilclima.it/viewtopic.php?p=288591",
+   "anno": "2026",
+   "perche_debole": "Gli utenti leggono l'art. 30 in modo opposto (add-on con vincoli o libero). ENEA risponde per email in modo favorevole ma non ufficiale, e mancano linee guida aggiornate.",
+   "nostra_pagina": "/incentivi/incentivi-pompe-di-calore-2026/",
+   "stato": "da valutare"
+  },
+  {
+   "raccolta": "2026-12-23",
+   "domanda": "Conto Termico 3.0: i fondi sono davvero finiti dopo pochi giorni? Vale la pena prevedere interventi per i privati o conviene la detrazione?",
+   "ricerca": "conto termico 3.0 fondi esauriti privati riapertura",
+   "tema": "incentivi",
+   "url": "https://forum.edilclima.it/viewtopic.php?p=284707",
+   "anno": "2026",
+   "perche_debole": "Si discute senza dati certi su quanto resta e su un eventuale rifinanziamento. Non c'è una data di riapertura del portale per i privati e i pareri sui fondi sono opposti.",
+   "nostra_pagina": "/incentivi/incentivi-pompe-di-calore-2026/",
+   "stato": "da valutare"
+  },
+  {
+   "raccolta": "2026-12-23",
+   "domanda": "Riscaldamento centralizzato: il conguaglio è raddoppiato rispetto al solito. Può dipendere dai termosifoni non sfiatati, da letture errate o da manomissioni?",
+   "ricerca": "conguaglio riscaldamento condominio raddoppiato perché ripartitori",
+   "tema": "riscaldamento",
+   "url": "https://forum.edilclima.it/viewtopic.php?p=275215",
+   "anno": "2025",
+   "perche_debole": "Si risponde solo di chiamare un tecnico. Sulla manomissione dei ripartitori gli utenti si contraddicono e il thread si chiude senza una verifica pratica per chi paga.",
+   "nostra_pagina": "nessuna",
+   "stato": "da valutare"
+  },
+  {
+   "raccolta": "2026-12-23",
+   "domanda": "Le batterie di accumulo al sodio sono affidabili? E con 6 kWp e 9 kWh il risparmio in bolletta è davvero quello che dicono?",
+   "ricerca": "batteria accumulo al sodio affidabile conviene",
+   "tema": "fotovoltaico",
+   "url": "https://www.altroconsumo.it/community/energia-rinnovabile/produrre-energia-elettrica/conversazione/4143/indagine-sulle-batterie-di-accumulo",
+   "anno": "2026",
+   "perche_debole": "Le lodi al sodio sono testimonianze senza test indipendenti. Sulla convenienza c'è chi stima un rientro di 7-11 anni e chi dice che le stime sono irrealistiche.",
+   "nostra_pagina": "/fotovoltaico/batteria-accumulo-fotovoltaico/",
+   "stato": "da valutare"
+  },
+  {
+   "raccolta": "2026-12-23",
+   "domanda": "Fotovoltaico in cloud per chi vive in condominio: funziona davvero, il contratto dura 10 anni e cosa succede se la società chiude?",
+   "ricerca": "fotovoltaico in cloud condominio è affidabile",
+   "tema": "fotovoltaico",
+   "url": "https://www.altroconsumo.it/community/energia-rinnovabile/produrre-energia-elettrica/conversazione/11989/fotovoltaico-in-cloud-esserenergia",
+   "anno": "2026",
+   "perche_debole": "Alcuni utenti sono soddisfatti. Altri segnalano canoni fatturati senza consumi, costi non scritti nel contratto e rinnovo a discrezione della società. Nessuno chiarisce le garanzie.",
+   "nostra_pagina": "nessuna",
+   "stato": "da valutare"
   }
  ]
 }
