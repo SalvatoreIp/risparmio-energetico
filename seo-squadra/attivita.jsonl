@@ -36,3 +36,13 @@
 {"t": "2026-12-23 07:35", "agente": "difensore", "stato": "fatto", "cosa": "Corregge dormire-con-scaldasonno-acceso", "dettaglio": "Giro 2 fatto: fonti sistemate, 1668 parole"}
 {"t": "2026-12-23 07:35", "agente": "revisore", "stato": "in-corso", "cosa": "Revisione dormire-con-scaldasonno-acceso (giro 2)", "dettaglio": "Controllo correzioni fonti e temperatura"}
 {"t": "2026-12-23 07:35", "agente": "revisore", "stato": "fatto", "cosa": "Revisione dormire-con-scaldasonno-acceso (giro 2)", "dettaglio": "APPROVATA, pronta per pubblicazione"}
+{"t": "2026-12-23 07:36", "agente": "cacciatore", "stato": "in-corso", "cosa": "Cerca nuovi buchi + valuta domande forum", "dettaglio": "Fino a 3 domande forum + 3-5 nuove candidate"}
+{"t": "2026-12-23 07:51", "agente": "cacciatore", "stato": "fatto", "cosa": "Cerca nuovi buchi + valuta domande forum", "dettaglio": "6 domande valutate, 5 candidate (1 da scrivere: lampadina led lampeggia da spenta), 49 crediti"}
+{"t": "2026-12-23 07:51", "agente": "scrittore", "stato": "in-corso", "cosa": "Scrive lampadina led lampeggia da spenta", "dettaglio": "Nuova pagina sezione illuminazione"}
+{"t": "2026-12-23 07:58", "agente": "scrittore", "stato": "fatto", "cosa": "Scrive lampadina led lampeggia da spenta", "dettaglio": "Pagina pronta, 1120 parole, nessun errore"}
+{"t": "2026-12-23 07:58", "agente": "revisore", "stato": "in-corso", "cosa": "Revisione lampadina led lampeggia da spenta", "dettaglio": "Controllo fatti, tono, fonti, frontmatter"}
+{"t": "2026-12-23 08:00", "agente": "revisore", "stato": "fatto", "cosa": "Revisione lampadina led lampeggia da spenta", "dettaglio": "DA CORREGGERE giro 1: 3 attribuzioni di fonte sbagliate"}
+{"t": "2026-12-23 08:00", "agente": "scrittore", "stato": "in-corso", "cosa": "Corregge lampadina led lampeggia da spenta", "dettaglio": "Giro 2: sistema 3 attribuzioni fonte"}
+{"t": "2026-12-23 08:01", "agente": "scrittore", "stato": "fatto", "cosa": "Corregge lampadina led lampeggia da spenta", "dettaglio": "Giro 2 fatto: 5 correzioni applicate"}
+{"t": "2026-12-23 08:01", "agente": "revisore", "stato": "in-corso", "cosa": "Revisione lampadina led lampeggia da spenta (giro 2)", "dettaglio": "Controllo correzioni attribuzioni fonte"}
+{"t": "2026-12-23 08:01", "agente": "revisore", "stato": "fatto", "cosa": "Revisione lampadina led lampeggia da spenta (giro 2)", "dettaglio": "APPROVATA, pronta per pubblicazione"}
