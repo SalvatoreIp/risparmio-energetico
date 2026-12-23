@@ -231,7 +231,7 @@
    "impressioni_7g_vs_7g_prima": "troppo poche per un confronto: 1 impressione a settimana contro le 30 totali dei 28 giorni fino al 20/12 (molte concentrate nei primi giorni di dicembre, prima del crollo di traffico di tutto il sito iniziato il 5/12)",
    "chi_ci_supera": "medicitalia.it (2013, forum medico vecchio), plcforum.it (2018, forum, unico a sfiorare il tema corto/interruzione ma in modo dubitativo), scaldasonno.com (marchio Imetec), qualescegliere.it, hwupgrade.it (forum vecchio, 2013), un forum straniero (reddit), mondosanita.it, altroconsumo.it. Punteggio debolezza calcolato per la ricerca generica: 9 (molto alto: tre forum vecchi nei primi 5, primo risultato non risponde, un grande marchio nei primi 5).",
    "causa_probabile": "la pagina /dormire-con-scaldasonno-acceso/ copre bene l'uso notturno, lo spegnimento automatico e chi deve evitarlo, ma non affronta esplicitamente il caso guasto: cosa succede se la resistenza si interrompe o va in corto mentre si dorme (rischio hot spot, sistemi di protezione che intervengono, segni di danno da controllare, quando buttarlo). Nessuno dei primi 10 risultati lo spiega con chiarezza: e' un buco reale, ma visto che la pagina esiste gia' va chiuso rinforzandola, non con una pagina nuova.",
-   "stato": "Difensore 23/12: sezione guasto aggiunta, titolo/descrizione ritoccati, lastmod 23/12; registrata in modifiche.jsonl. DA PASSARE AL REVISORE, non ancora pubblicata. Esito da misurare il 27/12."
+   "stato": "pubblicata 23/12 (sezione guasto resistenza, approvata dal Revisore al 2 giro), da sorvegliare, esito 27/12"
   }
  ]
 }
