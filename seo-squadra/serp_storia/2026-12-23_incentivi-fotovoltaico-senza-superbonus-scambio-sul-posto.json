@@ -1,0 +1,21 @@
+{
+  "data": "2026-12-23",
+  "ricerca": "incentivi fotovoltaico senza superbonus scambio sul posto",
+  "origine": "domanda forum (domande_forum.json, raccolta 2026-12-21, altroconsumo.it): esistono ancora incentivi per il fotovoltaico senza Superbonus? si puo' avere lo scambio sul posto con un impianto piccolo senza accumulo?",
+  "nostra_pagina": "/fotovoltaico/bonus-fotovoltaico-2026-ecobonus-50-e-incentivi-attivi/ (pubblicata 2026-06-07, lastmod 2026-10-21) - risponde gia' bene",
+  "top10": [
+    {"pos": 1, "dominio": "assistenza.clienti.gse.it", "titolo": "Decreto Rilancio in ambito Superbonus - Scambio sul Posto", "tipo": "ente pubblico (GSE, grande e ufficiale)"},
+    {"pos": 2, "dominio": "enpal.com", "titolo": "Scambio sul Posto 2026: GSE, Ritiro Dedicato e alternative", "tipo": "grande installatore commerciale, 7 ott 2026 - risponde chiaramente che lo SSP non esiste piu' per i nuovi impianti"},
+    {"pos": 3, "dominio": "biblus.acca.it", "titolo": "Scambio sul Posto: stop da settembre 2025", "tipo": "grande portale tecnico, 24 set 2025"},
+    {"pos": 4, "dominio": "eco-bonus.it", "titolo": "Fotovoltaico: fine SSP e nuove opportunita' per installatori", "tipo": "editoriale medio, 29 mag 2025"},
+    {"pos": 5, "dominio": "efficasa.it", "titolo": "Lo scambio sul posto finira' nel 2024: scopri perche'", "tipo": "editoriale medio"},
+    {"pos": 6, "dominio": "deentra.io", "titolo": "Incentivi Fotovoltaico: Bonus 2026, Fondo Perduto e GSE", "tipo": "editoriale medio"},
+    {"pos": 7, "dominio": "ecoefficiency.it", "titolo": "Scambio sul posto: cosa lo sostituisce e come guadagnarci oggi", "tipo": "editoriale medio, 13 ott 2026"},
+    {"pos": 8, "dominio": "beplanet.it", "titolo": "Fine dello Scambio sul Posto: quali alternative?", "tipo": "editoriale medio"},
+    {"pos": 9, "dominio": null, "titolo": "Ecobonus 110% FAQ - Scambio sul posto", "tipo": "video/FAQ"},
+    {"pos": 10, "dominio": "altroconsumo.it", "titolo": "Incentivi Fotovoltaico e Scambio sul posto senza 110%", "tipo": "ente consumatori (grande) - e' la domanda originale, forum interno"}
+  ],
+  "punteggio": 0,
+  "motivo_punteggio": "-2 GSE (ente ufficiale) -2 enpal.com (grande installatore) -2 biblus.acca.it (grande portale tecnico) nei primi 5 = -6, floor a 0. Il secondo risultato (enpal) risponde gia' in modo chiaro e corretto.",
+  "nota": "Campo presidiato dall'ente ufficiale (GSE) e da due grandi siti commerciali/tecnici. La nostra pagina bonus-fotovoltaico-2026 risponde gia' bene: detrazione 50/36% senza bisogno del Superbonus, scambio sul posto chiuso ai nuovi impianti dal 29/5/2025 indipendentemente dalla taglia dell'impianto, sostituito dal Ritiro Dedicato (vedi anche fotovoltaico-tetto-prezzi-installazione.md e impianto-fotovoltaico-con-accumulo.md). Valutata 'coperta'."
+}

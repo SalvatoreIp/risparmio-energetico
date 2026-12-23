@@ -1,0 +1,21 @@
+{
+  "data": "2026-12-23",
+  "ricerca": "lampadina led lampeggia da spenta perche'",
+  "origine": "domanda forum (domande_forum.json, raccolta 2026-12-21, camperonline.it, 2012): lampada LED che lampeggia ogni 10-30 secondi quando e' spenta, con l'incandescenza non succedeva",
+  "nostra_pagina": "nessuna",
+  "top10": [
+    {"pos": 1, "dominio": "elettronew.com", "titolo": "Lampadina che Lampeggia da Accesa? Cosa Fare", "tipo": "editoriale/negozio piccolo, 16 apr 2019 (vecchio) - titolo e contenuto parlano di lampeggio da ACCESA, sintomo diverso da quello cercato (da SPENTA)"},
+    {"pos": 2, "dominio": "oniroview.com", "titolo": "Perche' i LED Lampeggiano? Cause, Conseguenze e...", "tipo": "editoriale piccolo, 18 ott 2024 - risponde correttamente (correnti residue)"},
+    {"pos": 3, "dominio": "ledlamp.it", "titolo": "Causa lampeggio - LedLamp illuminazione LED", "tipo": "negozio/editoriale piccolo"},
+    {"pos": 4, "dominio": null, "titolo": "Is your LED flashing or staying on? These solutions can...", "tipo": "editoriale straniero (titolo in inglese)"},
+    {"pos": 5, "dominio": null, "titolo": "Questa lampada LED ha cominciato a lampeggiare. Quale...", "tipo": "forum/Q&A - caso simile irrisolto"},
+    {"pos": 6, "dominio": "ledleditalia.it", "titolo": "Lampadine a Led: perche' lampeggiano", "tipo": "editoriale/negozio piccolo, 1 lug 2019"},
+    {"pos": 7, "dominio": "vendita-illuminazione.it", "titolo": "Perche' le lampade a led lampeggiano da spente?", "tipo": "editoriale/negozio piccolo, 12 mag 2025 - risponde correttamente ma e' un negozio, non una guida con soluzioni pratiche passo-passo"},
+    {"pos": 8, "dominio": null, "titolo": "Lampadina lampeggia anche se dovrebbe essere spenta", "tipo": "forum/Q&A tecnico"},
+    {"pos": 9, "dominio": "tme.eu", "titolo": "Perche' il LED lampeggia dopo lo spegnimento?", "tipo": "negozio componenti elettronici (B2B)"},
+    {"pos": 10, "dominio": "eclairage-design.com", "titolo": "Perche' l'illuminazione a LED lampeggia? Cause e...", "tipo": "editoriale straniero (dominio francese)"}
+  ],
+  "punteggio": 6,
+  "motivo_punteggio": "+2 (posizione 5, forum/Q&A nei primi 5) +2 (il primo risultato, elettronew.com, parla di lampeggio da ACCESA, non da SPENTA: non risponde alla domanda esatta) +1 (elettronew.com, 2019, oltre 18 mesi) +1 (posizione 4, titolo in inglese, straniero) = 6. Sopra soglia.",
+  "nota": "Nessun grande marchio/utility nei primi 10: solo piccoli negozi/editoriali di illuminazione e un forum. Il primo risultato centra il sintomo sbagliato (da accesa, non da spenta) e nessuno spiega con chiarezza pratica come distinguere la causa innocua (corrente residua/spia interruttore) da un possibile problema elettrico da controllare. Diversa dalla ricerca 'lampadina led che sfarfalla' gia' scartata il 21/12 (quella riguardava lo sfarfallio da accesa, dominata da Ledkia ed Erco): qui il sintomo e il campo sono diversi. Candidata proposta come 'da scrivere' in backlog.json."
+}

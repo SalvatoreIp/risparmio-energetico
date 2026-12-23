@@ -1,0 +1,19 @@
+{
+  "data": "2026-12-23",
+  "ricerca": "pompa di calore non modula 1 kw costante",
+  "origine": "domanda forum (domande_forum.json, raccolta 2026-12-22, forum.edilclima.it): pompa di calore ibrida 8 kW con ventilconvettori, assorbimento costante di 1 kW senza modulare",
+  "nostra_pagina": "/riscaldamento/pompa-di-calore-per-termosifoni/ (pubblicata 2026-09-13)",
+  "top10": [
+    {"pos": 1, "dominio": null, "titolo": "E' possibile che non modula piu' in basso di 2 Kw?...", "tipo": "forum - e' a sua volta una domanda, non una risposta"},
+    {"pos": 2, "dominio": "energeticambiente.it", "titolo": "La Pompa di Calore ha picchi e non modula pur essendo...", "tipo": "forum, 21 gen 2023 (vecchio)"},
+    {"pos": 3, "dominio": "templari.com", "titolo": "Quanto consuma una pompa di calore: numeri veri", "tipo": "editoriale piccolo, 22 ott 2026 (recente) - risponde sul consumo generale, non sulla modulazione"},
+    {"pos": 4, "dominio": null, "titolo": "3 MODI per RIDURRE gli ON-OFF della POMPA DI CALORE", "tipo": "video"},
+    {"pos": 5, "dominio": "cercaenergia.forumcommunity.net", "titolo": "PDC sovradimensionata?", "tipo": "forum"},
+    {"pos": 6, "dominio": null, "titolo": "Qualcuno produce una pompa di calore inverter...", "tipo": "forum"},
+    {"pos": 7, "dominio": "progetto2000web.com", "titolo": "Il dimensionamento delle pompe di calore: metodi e buone...", "tipo": "editoriale tecnico, 15 gen 2024"},
+    {"pos": 8, "dominio": "tecnoacademy.it", "titolo": "LE POMPE DI CALORE Nozioni di base, calcolo...", "tipo": "editoriale tecnico"},
+    {"pos": 9, "dominio": "forum.edilclima.it", "titolo": "Pompa di calore modulante", "tipo": "forum, 1 apr 2014 (molto vecchio)"},
+    {"pos": 10, "dominio": "forumelettrico.it", "titolo": "Cosa si puo' fare per far modulare PdC Viessmann Vitocal 100S?", "tipo": "forum, 7 dic 2023"}
+  ],
+  "nota": "SERP dominata da forum tecnici (6 dei primi 10) con pareri discordi su climatica, mandata fissa e dimensionamento; nessuno risolve in modo definitivo il caso esatto (assorbimento costante 1 kW, impianto misto ibrido+fancoil). La nostra pagina /pompa-di-calore-per-termosifoni/ e' pero' una guida all'acquisto (modelli alta temperatura, costi, risparmio) e non tratta modulazione, climatica o diagnosi di funzionamento: possibile mismatch di argomento, segnalato nella difesa in backlog.json perche' il Difensore valuti se intervenire o se serva un'altra pagina."
+}

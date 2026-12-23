@@ -1,0 +1,19 @@
+{
+  "data": "2026-12-23",
+  "ricerca": "comando scaldasonno imetec led spento",
+  "origine": "domanda forum (domande_forum.json, raccolta 2026-12-21, plcforum.it topic 302899, 2022): comando scaldasonno Imetec UF130 con led spento anche dopo aver cambiato diodi e resistenza",
+  "nostra_pagina": "/riscaldamento/comando-scaldasonno-imetec-non-funziona/ (pubblicata 2026-12-06)",
+  "top10": [
+    {"pos": 1, "dominio": "pim.freeshop.it", "titolo": "Istruzioni per l'uso", "tipo": "manuale/PDF - risponde: se i led restano spenti, staccare la spina e portare il termoforo in assistenza"},
+    {"pos": 2, "dominio": "amazon.it", "titolo": "ask/questions", "tipo": "forum/Q&A Amazon"},
+    {"pos": 3, "dominio": null, "titolo": "Analysis and attempted repair of an Imetec electric blanket...", "tipo": "video straniero (inglese), analisi del circuito"},
+    {"pos": 4, "dominio": "crericambi.it", "titolo": "IMETEC Comando per Scaldasonno Adapto, Maxi...", "tipo": "negozio ricambi (comando R15B2)"},
+    {"pos": 5, "dominio": "plcforum.it", "titolo": "Timer comando scaldasonno Imetec cod. C98A1", "tipo": "forum, 3 ott 2025 - problema diverso (led timer lampeggia all'accensione, non led spento)"},
+    {"pos": 6, "dominio": "immagini.qualescegliere.it", "titolo": "SCALDALETTO", "tipo": "manuale/istruzioni"},
+    {"pos": 7, "dominio": "imetec.com", "titolo": "Scaldasonno Adapto singolo 100% Lana e Merino", "tipo": "marchio produttore (grande)"},
+    {"pos": 8, "dominio": "imetec.com", "titolo": "Comando Adapto Advanced connesso Alexa", "tipo": "marchio produttore (grande)"},
+    {"pos": 9, "dominio": "m.media-amazon.com", "titolo": "problemi e soluzioni", "tipo": "manuale (connettore comando-telo)"},
+    {"pos": 10, "dominio": "crel.it", "titolo": "Imetec Ricambi Scaldasonno E Termoforo", "tipo": "negozio ricambi (comando R15B2)"}
+  ],
+  "nota": "Il primo risultato (manuale ufficiale) da' la stessa risposta gia' presente nel punto 4 della nostra pagina (spina/presa, poi assistenza se le luci restano spente): nessun gap reale per questa domanda specifica. I negozi di ricambi (crericambi.it, crel.it, posizioni 4 e 10) vendono il comando sostitutivo (codici R15B2/C98A1) ma non spiegano la diagnosi. Valutata 'coperta', non e' una difesa."
+}

@@ -20,7 +20,7 @@
    "anno": "2022",
    "perche_debole": "Pareri divergenti sulla resistenza giusta (antifiamma o no, 1 W o altro valore). Nessuno dice con certezza che cosa abbia causato il guasto.",
    "nostra_pagina": "/riscaldamento/comando-scaldasonno-imetec-non-funziona/",
-   "stato": "da valutare"
+   "stato": "valutata 23/12 - SERP debole (score 9) ma la pagina /riscaldamento/comando-scaldasonno-imetec-non-funziona/ risponde gia' come il primo risultato (spina/presa, poi assistenza): coperta, nessun intervento"
   },
   {
    "raccolta": "2026-12-21",
@@ -31,7 +31,7 @@
    "anno": "2015",
    "perche_debole": "Una sola risposta: resistenza interrotta, riparazione incerta. Un intervento del 2020 chiede se il comando funziona, ma l'autore non risponde e il caso resta ir",
    "nostra_pagina": "/riscaldamento/comando-scaldasonno-imetec-non-funziona/",
-   "stato": "da valutare"
+   "stato": "valutata 23/12 - difesa aggiunta in backlog.json (rinforzo pagina esistente /riscaldamento/comando-scaldasonno-imetec-non-funziona/, non diventa pagina nuova): manca il caso 'resistenza interrotta, telo non riparabile, secondo lato che si guasta dopo il primo'"
   },
   {
    "raccolta": "2026-12-21",
@@ -64,7 +64,7 @@
    "anno": "2022",
    "perche_debole": "Oltre 50 risposte che non convergono: dispersione normale o no, spegnere di notte o tenere l'acqua calda. L'autore stesso dubita dell'analogia proposta.",
    "nostra_pagina": "/riscaldamento/scaldabagno-a-pompa-di-calore/",
-   "stato": "da valutare"
+   "stato": "valutata 23/12 - punteggio 4 (sotto soglia) ma nostra_pagina indicata (/riscaldamento/scaldabagno-a-pompa-di-calore/) tratta un prodotto diverso (pompa di calore, non resistenza elettrica): difesa aggiunta in backlog.json con avviso di possibile mismatch, da valutare col Difensore"
   },
   {
    "raccolta": "2026-12-21",
@@ -75,7 +75,7 @@
    "anno": "2022",
    "perche_debole": "Voci non verificate (dal 2024 niente scambio sul posto), scambio sul posto confuso con ritiro dedicato, sconto in fattura giudicato caro. Nessuna risposta preci",
    "nostra_pagina": "/fotovoltaico/bonus-fotovoltaico-2026-ecobonus-50-e-incentivi-attivi/",
-   "stato": "da valutare"
+   "stato": "valutata 23/12 - coperta: /fotovoltaico/bonus-fotovoltaico-2026-ecobonus-50-e-incentivi-attivi/ risponde gia' bene (detrazione 50/36% senza Superbonus, scambio sul posto chiuso dal 29/5/2025 per tutti i nuovi impianti, sostituito dal Ritiro Dedicato)"
   },
   {
    "raccolta": "2026-12-21",
@@ -86,7 +86,7 @@
    "anno": "2012",
    "perche_debole": "Una risposta scherzosa, una causa ipotizzata (interruttori con spia al neon) che non vale per questo caso. Il thread si chiude senza sapere se invertire fase e ",
    "nostra_pagina": "nessuna",
-   "stato": "da valutare"
+   "stato": "valutata 23/12 - in backlog.json come candidata, punteggio 6, stato 'da scrivere' (sintomo diverso da 'lampadina led che sfarfalla', gia' scartata il 21/12)"
   },
   {
    "raccolta": "2026-12-22",
@@ -97,7 +97,7 @@
    "anno": "2026",
    "perche_debole": "Le risposte sono discordi sulla gestione oraria, sulla climatica e sulla mandata. Il consumo costante di 1 kW è visto come insolito. La strategia di controllo resta senza risposta.",
    "nostra_pagina": "/riscaldamento/pompa-di-calore-per-termosifoni/",
-   "stato": "da valutare"
+   "stato": "valutata 23/12 - difesa aggiunta in backlog.json (nostra_pagina /riscaldamento/pompa-di-calore-per-termosifoni/ e' una guida all'acquisto e non tratta modulazione/climatica: possibile mismatch, segnalato per il Difensore)"
   },
   {
    "raccolta": "2026-12-22",

@@ -1,0 +1,22 @@
+{
+  "data": "2026-12-23",
+  "ricerca": "quanto consuma una stufa a pellet",
+  "origine": "candidata nuova (Cacciatore, ricerca per ampliare il backlog)",
+  "volume": "480/mese (media 12 mesi; picco 880 a novembre 2026, stagionale)",
+  "nostra_pagina": "/riscaldamento/stufa-a-pellet-costi-incentivi-2026/ (pubblicata 2026-09-26, copre gia' consumo in kg/ora e kWh con conto in euro)",
+  "top10": [
+    {"pos": 1, "dominio": "labottegadelfuoco.com", "titolo": "Quanto consuma una stufa a pellet? I costi reali", "tipo": "editoriale piccolo - risponde gia' con range 0,6-2 kg/ora"},
+    {"pos": 2, "dominio": "cadelsrl.com", "titolo": "Quanto consuma una stufa a pellet? Ecco come calcolarlo", "tipo": "editoriale/installatore piccolo"},
+    {"pos": 3, "dominio": null, "titolo": "Consumo elettrico stufa a pellet : r/PelletStoveTalk", "tipo": "forum straniero (reddit, inglese)"},
+    {"pos": 4, "dominio": null, "titolo": "Consumo elettrico reale stufa a PELLET", "tipo": "video con calcolo (circa 25 euro/stagione)"},
+    {"pos": 5, "dominio": "4genergia.it", "titolo": "Stufe a Pellet o a Legna?", "tipo": "editoriale piccolo, 9 ott 2026 (recente)"},
+    {"pos": 6, "dominio": "desivero.com", "titolo": "Quanto consuma una stufa a pellet", "tipo": "editoriale piccolo"},
+    {"pos": 7, "dominio": "vibrok.it", "titolo": "Stufa a pellet: quanto consuma al giorno e come ridurre i...", "tipo": "editoriale piccolo, 20 ott 2025"},
+    {"pos": 8, "dominio": "stufapellet.forumcommunity.net", "titolo": "Quanti sacchi di pellet consumate in una stagione? - pagina 6", "tipo": "forum"},
+    {"pos": 9, "dominio": "grupposanmarco.eu", "titolo": "Stufe a pellet idro: consumi e gestione quotidiana", "tipo": "editoriale/produttore, 31 ott 2019 (vecchio)"},
+    {"pos": 10, "dominio": "novacasa.it", "titolo": "QUANTO CONSUMA DI CORRENTE UNA STUFA A...", "tipo": "editoriale/installatore piccolo, 4 dic 2023"}
+  ],
+  "punteggio": 3,
+  "motivo_punteggio": "+2 forum reddit in top5 (straniero, gia' conteggiato anche come +1 fuori lingua ma il tetto e' sulla singola voce) +1 straniero; il primo risultato risponde gia' con un range preciso in kg/ora, quindi nessun +2. Nessun grande marchio/utility nei primi 5. Punteggio 3, sotto soglia.",
+  "nota": "La nostra pagina stufa-a-pellet-costi-incentivi-2026 copre gia' il consumo con un conto in euro (kWh/sacchi), anche se con un'impostazione diversa (kWh anziche' kg/ora): non e' un buco reale. Scartata."
+}

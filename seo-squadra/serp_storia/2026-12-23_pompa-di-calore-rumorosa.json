@@ -1,0 +1,22 @@
+{
+  "data": "2026-12-23",
+  "ricerca": "pompa di calore rumorosa",
+  "origine": "candidata nuova (Cacciatore, ricerca per ampliare il backlog)",
+  "volume": "70/mese (picco 170-320 a gennaio/novembre, stagionale)",
+  "nostra_pagina": "nessuna",
+  "top10": [
+    {"pos": 1, "dominio": "bosch-homecomfort.com", "titolo": "Rumore pompa di calore: decibel, normative e modelli", "tipo": "marchio produttore (grande, Bosch)"},
+    {"pos": 2, "dominio": "viessmann.ch", "titolo": "Rumorosita' della pompa di calore: informazioni e consigli", "tipo": "marchio produttore (grande, Viessmann, dominio svizzero)"},
+    {"pos": 3, "dominio": "forum.edilclima.it", "titolo": "Rumore pompa di calore", "tipo": "forum, 17 gen 2022 (vecchio)"},
+    {"pos": 4, "dominio": "helion.ch", "titolo": "Quanto e' rumorosa una pompa di calore?", "tipo": "installatore svizzero (fuori mercato IT)"},
+    {"pos": 5, "dominio": null, "titolo": "r/hvacadvice - Consigli sul rumore della pompa di calore?", "tipo": "forum straniero (reddit, inglese)"},
+    {"pos": 6, "dominio": null, "titolo": "QUANTO E' RUMOROSA LA POMPA DI CALORE DEL...", "tipo": "video"},
+    {"pos": 7, "dominio": "innovasol.it", "titolo": "Rumore pompe di calore: cause, soluzioni e normative", "tipo": "editoriale/installatore medio, 6 giu 2024"},
+    {"pos": 8, "dominio": null, "titolo": "Silenziosita' della Pompa di calore aroTHERM", "tipo": "marchio produttore (Vaillant)"},
+    {"pos": 9, "dominio": "agenziacasaclima.it", "titolo": "Pompa di calore e rumore", "tipo": "ente/agenzia, 19 mag 2021 (vecchio)"},
+    {"pos": 10, "dominio": "ingrado.com", "titolo": "Pompa di calore disturba il vicino: che fare?", "tipo": "editoriale/installatore"}
+  ],
+  "punteggio": 4,
+  "motivo_punteggio": "-2 Bosch -2 Viessmann (marchi grandi in 1a e 2a posizione) +2 forum.edilclima +2 reddit (due forum nei primi 5) +1 forum.edilclima vecchio (2022) +1 helion.ch straniero/fuori mercato = 4. Sotto soglia nonostante due forum.",
+  "nota": "I due marchi grandi in testa (Bosch, Viessmann) danno gia' un dato numerico chiaro (40-60 dB); pesano piu' dei due forum. Nessuna nostra pagina tratta la rumorosita' delle pompe di calore. Scartata (punteggio 4)."
+}

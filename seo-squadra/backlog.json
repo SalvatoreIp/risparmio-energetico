@@ -194,6 +194,56 @@
    "copre": "non applicabile: gia' risposto bene, punteggio sotto soglia",
    "nostra_pagina": "nessuna",
    "stato": "scartata (punteggio 4, sotto soglia, gia' risposto bene)"
+  },
+  {
+   "ricerca": "quanto consuma una stufa a pellet",
+   "volume": 480,
+   "punteggio": 3,
+   "top": "labottegadelfuoco.com e cadelsrl.com (editoriali piccoli, rispondono gia' con un range in kg/ora) nei primi 2, reddit r/PelletStoveTalk (forum straniero) in 3a, un video con calcolo in 4a, 4genergia.it (editoriale, ott 2026) in 5a",
+   "motivo_buco": "punteggio 3 (sotto soglia): nessun grande marchio/utility nei primi 5, ma il primo risultato risponde gia' con un range preciso (0,6-2 kg/ora) e la nostra stessa pagina stufa-a-pellet-costi-incentivi-2026 copre gia' il consumo con un conto in euro (kWh/sacchi)",
+   "copre": "non applicabile: tema gia' coperto da noi e da piccoli editoriali concorrenti",
+   "nostra_pagina": "/riscaldamento/stufa-a-pellet-costi-incentivi-2026/",
+   "stato": "scartata (punteggio 3, sotto soglia, gia' coperta da nostra pagina)"
+  },
+  {
+   "ricerca": "caldaia non si accende",
+   "volume": 260,
+   "punteggio": 0,
+   "top": "irsap.com (marchio grande, 2023) in 1a, smricambi.com e itsensor.it (piccoli) in 2a-3a, ariston.com (marchio grande leader caldaie) in 5a, a2a.it (utility grande) in 9a",
+   "motivo_buco": "nessuno: due marchi molto grandi (Irsap, Ariston) nei primi 5 oltre a una utility (A2A), somma netta negativa",
+   "copre": "non applicabile: campo troppo presidiato",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 0, dominata da Irsap/Ariston/A2A)"
+  },
+  {
+   "ricerca": "pompa di calore rumorosa",
+   "volume": 70,
+   "punteggio": 4,
+   "top": "bosch-homecomfort.com e viessmann.ch (marchi grandi) nei primi 2, forum.edilclima.it (2022, vecchio) in 3a, helion.ch (installatore svizzero) in 4a, reddit r/hvacadvice (forum straniero) in 5a",
+   "motivo_buco": "punteggio 4 (sotto soglia): due marchi grandi in testa danno gia' un dato numerico chiaro (40-60 dB) che pesa piu' dei due forum nei primi 5",
+   "copre": "non applicabile: nessuna pagina nostra sul tema, ma punteggio sotto soglia",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 4, sotto soglia, Bosch/Viessmann dominano)"
+  },
+  {
+   "ricerca": "scaldabagno non scalda acqua",
+   "volume": 50,
+   "punteggio": 0,
+   "top": "un video in 1a, ariston.com (marchio grande) in 2a, piccoli negozi ricambi (sos-ricambi.it, ricambipercaldaie.it) e vaillant.it (marchio grande) in 8a",
+   "motivo_buco": "nessuno: Ariston e Vaillant nei primi 10, e i piccoli blog/ricambi rispondono gia' bene",
+   "copre": "non applicabile: campo presidiato e gia' ben risposto",
+   "nostra_pagina": "nessuna (diversa da /riscaldamento/scaldabagno-a-pompa-di-calore/, che tratta solo il modello a pompa di calore)",
+   "stato": "scartata (punteggio 0, dominata da Ariston/Vaillant)"
+  },
+  {
+   "ricerca": "lampadina led lampeggia da spenta",
+   "volume": "non disponibile (keyword esatta senza dati nel database Google Ads)",
+   "punteggio": 6,
+   "top": "elettronew.com (2019, vecchio, risponde pero' al sintomo sbagliato: lampeggio da ACCESA non da SPENTA) in 1a, oniroview.com e ledlamp.it (piccoli editoriali, rispondono correttamente) in 2a-3a, un editoriale straniero (titolo in inglese) in 4a, un forum/Q&A irrisolto in 5a",
+   "motivo_buco": "punteggio 6 = +2 (forum/Q&A in 5a posizione) +2 (il primo risultato centra il sintomo sbagliato, lampeggio da accesa invece che da spenta) +1 (elettronew.com, 2019, oltre 18 mesi) +1 (posizione 4, titolo in inglese). Nessun grande marchio/utility nei primi 10: solo piccoli negozi/editoriali di illuminazione. Diversa dalla ricerca 'lampadina led che sfarfalla' gia' scartata il 21/12 (sintomo e campo diversi: quella era dominata da Ledkia ed Erco)",
+   "copre": "la differenza tra lampeggio da ACCESA (sfarfallio, gia' trattato altrove) e lampeggio da SPENTA (corrente residua/spia nell'interruttore vs guasto reale), come distinguere il caso innocuo da un problema elettrico da far controllare, e se conviene sostituire interruttore o lampadina",
+   "nostra_pagina": "nessuna",
+   "stato": "da scrivere (origine: domanda forum, camperonline.it 2012, raccolta 2026-12-21)"
   }
  ],
  "difese": [
@@ -232,6 +282,36 @@
    "chi_ci_supera": "medicitalia.it (2013, forum medico vecchio), plcforum.it (2018, forum, unico a sfiorare il tema corto/interruzione ma in modo dubitativo), scaldasonno.com (marchio Imetec), qualescegliere.it, hwupgrade.it (forum vecchio, 2013), un forum straniero (reddit), mondosanita.it, altroconsumo.it. Punteggio debolezza calcolato per la ricerca generica: 9 (molto alto: tre forum vecchi nei primi 5, primo risultato non risponde, un grande marchio nei primi 5).",
    "causa_probabile": "la pagina /dormire-con-scaldasonno-acceso/ copre bene l'uso notturno, lo spegnimento automatico e chi deve evitarlo, ma non affronta esplicitamente il caso guasto: cosa succede se la resistenza si interrompe o va in corto mentre si dorme (rischio hot spot, sistemi di protezione che intervengono, segni di danno da controllare, quando buttarlo). Nessuno dei primi 10 risultati lo spiega con chiarezza: e' un buco reale, ma visto che la pagina esiste gia' va chiuso rinforzandola, non con una pagina nuova.",
    "stato": "pubblicata 23/12 (sezione guasto resistenza, approvata dal Revisore al 2 giro), da sorvegliare, esito 27/12"
+  },
+  {
+   "pagina": "/riscaldamento/comando-scaldasonno-imetec-non-funziona/",
+   "ricerca": "scaldasonno imetec si accende non scalda (domanda forum, topic 190225, 2015: matrimoniale, un lato gia' guasto e ora anche l'altro)",
+   "data_rilevazione": "2026-12-23",
+   "origine": "domanda forum (domande_forum.json, raccolta 2026-12-21, plcforum.it topic 190225): scaldasonno Imetec matrimoniale, telecomando con le luci accese ma non scalda, un lato gia' guasto e ora anche l'altro",
+   "posizione_prima": "non disponibile (dato GSC non rilevato oggi per questa query specifica; il Sorvegliante ha gia' segnalato il 22/12 una possibile cannibalizzazione tra questa pagina e /riscaldamento/scaldasonno-imetec-spia-lampeggia/, vedi difesa scaldasonno-imetec-spia-lampeggia aggiornamento_23_12)",
+   "chi_ci_supera": "nessun grande sito nei primi 5: plcforum.it (2015, forum, vecchio) in 1a, un video straniero in 2a, support.cosihome.com (fuori tema, altro marchio) in 3a, un forum/Q&A in 4a, amazon.it Q&A in 5a. Imetec (marchio) arriva solo in 7a-8a posizione. La nostra pagina non compare nei primi 10 per questa ricerca (vedi seo-squadra/serp_storia/2026-12-23_scaldasonno-imetec-si-accende-non-scalda.json)",
+   "causa_probabile": "buco di contenuto, non cannibalizzazione: la pagina copre il connettore comando-telo (punto 5) e il test di scambio dei comandi per capire se il guasto e' nel comando o nel telo (punto 6), ma non dice cosa fare quando e' confermato che la resistenza del telo e' interrotta (non riparabile in sicurezza in casa) ne' cosa aspettarsi quando, dopo un lato, si guasta anche il secondo per usura dell'eta' del prodotto",
+   "stato": "trovata dal Cacciatore 23/12, da assegnare al Difensore: nessuna modifica ancora fatta. Nota: la domanda 'comando scaldasonno imetec led spento' (topic 302899) che sembrava mappare sulla stessa pagina e' stata valutata 'coperta' (il punto 4 della pagina gia' risponde come il primo risultato SERP), quindi non genera una seconda voce qui"
+  },
+  {
+   "pagina": "/riscaldamento/pompa-di-calore-per-termosifoni/",
+   "ricerca": "pompa di calore non modula 1 kW costante (domanda forum, forum.edilclima.it, raccolta 2026-12-22)",
+   "data_rilevazione": "2026-12-23",
+   "origine": "domanda forum (domande_forum.json, raccolta 2026-12-22): pompa di calore ibrida 8 kW con ventilconvettori, assorbimento costante di 1 kW senza modulare, climatica o mandata fissa",
+   "posizione_prima": "non disponibile (non e' stato controllato il posizionamento GSC per questa query)",
+   "chi_ci_supera": "SERP dominata da forum tecnici (6 dei primi 10: un post anonimo, energeticambiente.it 2023, cercaenergia.forumcommunity.net, un altro post anonimo, forum.edilclima.it 2014, forumelettrico.it 2023) con pareri discordi su climatica e dimensionamento; nessun grande marchio nei primi 5 (vedi seo-squadra/serp_storia/2026-12-23_pompa-di-calore-non-modula-1-kw-costante.json)",
+   "causa_probabile": "ATTENZIONE MISMATCH: la nostra pagina e' una guida all'acquisto (modelli alta temperatura, costi, risparmio per chi collega una pompa di calore ai termosifoni) e non tratta modulazione, climatica o diagnosi di funzionamento con fancoil. Il Difensore deve valutare se questo e' davvero il punto giusto da rinforzare o se la cosa migliore e' lasciar perdere (il tema 'pompa di calore non modula' e' tecnico/da installatore, lontano dal taglio editoriale 'quanto si risparmia' del resto del sito). Stesso cluster tematico della domanda forum 'pompa di calore arresto controllato pendolamento mandata' (edilclima, raccolta 2026-12-22, ancora 'da valutare'), mappata sulla stessa pagina: valutarle insieme",
+   "stato": "trovata dal Cacciatore 23/12, da assegnare al Difensore (con dubbio esplicito sul fit editoriale): nessuna modifica ancora fatta"
+  },
+  {
+   "pagina": "/riscaldamento/scaldabagno-a-pompa-di-calore/",
+   "ricerca": "scaldabagno elettrico dispersione calore conviene spegnere (domanda forum, plcforum.it topic 304591, 2022)",
+   "data_rilevazione": "2026-12-23",
+   "origine": "domanda forum (domande_forum.json, raccolta 2026-12-21): scaldabagno elettrico 50 litri con carcassa 4,5 gradi sopra l'aria ambiente, e' dispersione eccessiva? conviene spegnerlo di notte?",
+   "posizione_prima": "non disponibile (non e' stato controllato il posizionamento GSC per questa query)",
+   "chi_ci_supera": "accendilucegas.it (comparatore, risponde alla domanda generale ma non alla diagnosi tecnica) in 1a, bosch-homecomfort.com (marchio grande) in 2a, forum/post vari in 3a-5a, plcforum.it (la discussione originale, oltre 50 risposte senza accordo) in 6a, idealista.it (portale grande) in 7a (vedi seo-squadra/serp_storia/2026-12-23_scaldabagno-elettrico-dispersione-calore-conviene-spegnere.json). Punteggio debolezza 4, sotto soglia",
+   "causa_probabile": "ATTENZIONE MISMATCH: la nostra pagina tratta solo lo scaldabagno A POMPA DI CALORE (un prodotto diverso, piu' costoso, con tecnologia diversa), mentre la domanda riguarda uno scaldabagno elettrico a resistenza standard e la sua dispersione termica. Nessuno dei primi 10 risponde comunque alla domanda tecnica esatta (se 4,5 gradi di differenza sia normale), ma il punteggio e' sotto soglia (4) e il fit con la pagina esistente e' debole: il Difensore valuti se ignorare, se serva invece una pagina nuova dedicata allo scaldabagno elettrico tradizionale, o se aggiungere solo una nota generica sul timer per risparmiare",
+   "stato": "trovata dal Cacciatore 23/12, da assegnare al Difensore (con dubbio esplicito sul fit editoriale): nessuna modifica ancora fatta"
   }
  ]
 }

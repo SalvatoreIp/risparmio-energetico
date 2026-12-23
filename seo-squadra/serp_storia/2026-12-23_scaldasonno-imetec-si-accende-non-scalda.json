@@ -1,0 +1,19 @@
+{
+  "data": "2026-12-23",
+  "ricerca": "scaldasonno imetec si accende non scalda",
+  "origine": "domanda forum (domande_forum.json, raccolta 2026-12-21, plcforum.it topic 190225, 2015): scaldasonno Imetec matrimoniale, telecomando con le luci accese ma non scalda, un lato gia' guasto e ora anche l'altro",
+  "nostra_pagina": "/riscaldamento/comando-scaldasonno-imetec-non-funziona/ (pubblicata 2026-12-06)",
+  "top10": [
+    {"pos": 1, "dominio": "plcforum.it", "titolo": "Scaldasonno imetec si accende ma non scalda", "tipo": "forum, 12 nov 2015 (vecchio) - non risolve: parla di riparazione incerta della resistenza interrotta"},
+    {"pos": 2, "dominio": null, "titolo": "Analysis and attempted repair of an Imetec electric blanket...", "tipo": "video straniero (inglese)"},
+    {"pos": 3, "dominio": "support.cosihome.com", "titolo": "La spia del controller e' accesa ma la coperta non scalda", "tipo": "fuori tema (supporto di un altro marchio, non Imetec)"},
+    {"pos": 4, "dominio": null, "titolo": "Buonasera. Ho un scaldaletto della Imetec, ha sempre...", "tipo": "forum/Q&A - entrambe le postazioni non scaldano"},
+    {"pos": 5, "dominio": "amazon.it", "titolo": "ask/questions", "tipo": "forum/Q&A Amazon"},
+    {"pos": 6, "dominio": null, "titolo": "Come controllare se una coperta elettrica e' rotta?", "tipo": "forum/blog - consiglia il multimetro per la continuita'"},
+    {"pos": 7, "dominio": "scaldasonno.com", "titolo": "Scaldasonno: lo scaldaletto Imetec originale", "tipo": "marchio produttore (grande)"},
+    {"pos": 8, "dominio": "support.imetec.com", "titolo": "Garanzia e Assistenza Tecnica", "tipo": "marchio/assistenza ufficiale (grande)"},
+    {"pos": 9, "dominio": "pim.freeshop.it", "titolo": "Istruzioni per l'uso", "tipo": "manuale"},
+    {"pos": 10, "dominio": "immagini.qualescegliere.it", "titolo": "SCALDALETTO", "tipo": "manuale/istruzioni"}
+  ],
+  "nota": "Nessuno dei primi 10 spiega cosa fare quando la resistenza del telo e' interrotta (non riparabile in sicurezza in casa) ne' cosa aspettarsi quando, dopo un lato, si guasta anche il secondo (usura per eta' del prodotto, non un guasto isolato). La nostra pagina copre il test di scambio dei comandi tra i due lati (punto 6) ma non il caso 'resistenza rotta, il telo/comando va sostituito'. Pagina non tra i primi 10 per questa ricerca. Vedi difesa in backlog.json."
+}

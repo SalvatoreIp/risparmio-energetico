@@ -1,0 +1,22 @@
+{
+  "data": "2026-12-23",
+  "ricerca": "caldaia non si accende",
+  "origine": "candidata nuova (Cacciatore, ricerca per ampliare il backlog)",
+  "volume": "260/mese (picco 590-720 a gennaio, stagionale)",
+  "nostra_pagina": "nessuna",
+  "top10": [
+    {"pos": 1, "dominio": "irsap.com", "titolo": "Cosa fare se la caldaia non si accende", "tipo": "marchio produttore (grande, radiatori/comfort casa), 21 apr 2023 (vecchio)"},
+    {"pos": 2, "dominio": "smricambi.com", "titolo": "La caldaia non si accende: cause e soluzioni", "tipo": "negozio ricambi, 8 mag 2026"},
+    {"pos": 3, "dominio": "itsensor.it", "titolo": "Come far ripartire la fiamma della caldaia", "tipo": "editoriale piccolo, 29 gen 2025"},
+    {"pos": 4, "dominio": null, "titolo": "Caldaia che non si accende: controlli da fare prima di...", "tipo": "editoriale/snippet breve"},
+    {"pos": 5, "dominio": "ariston.com", "titolo": "LA CALDAIA NON SI ACCENDE: PROBLEMATICA E...", "tipo": "marchio produttore (grande, caldaie), 6 giu 2024"},
+    {"pos": 6, "dominio": "tsassistenza.it", "titolo": "Caldaia non si accende: 7 cause e come risolverle", "tipo": "assistenza tecnica, 22 set 2026"},
+    {"pos": 7, "dominio": "ricambipercaldaie.it", "titolo": "La caldaia non si accende. Qual e' il problema...", "tipo": "editoriale/ricambi specializzato"},
+    {"pos": 8, "dominio": "unicalag.it", "titolo": "La caldaia non si accende. Che fare?", "tipo": "produttore/assistenza"},
+    {"pos": 9, "dominio": "a2a.it", "titolo": "Perche' la caldaia non parte: 6 possibili cause", "tipo": "utility grande (A2A)"},
+    {"pos": 10, "dominio": "powergas-italia.it", "titolo": "Caldaia Non Si Accende? Ecco le Principali Cause...", "tipo": "assistenza tecnica"}
+  ],
+  "punteggio": 0,
+  "motivo_punteggio": "-2 Irsap (marchio grande) in 1a posizione -2 Ariston (marchio grande, leader caldaie) in 5a posizione, A2A (utility grande) anche in 9a. +1 pagina vecchia (Irsap, 2023). Nessun forum/manuale nei primi 5. Somma netta negativa, floor a 0.",
+  "nota": "Campo presidiato da due marchi molto grandi (Irsap, Ariston) oltre a una utility (A2A) e diversi siti di assistenza che rispondono gia' con liste di cause chiare. Scartata."
+}

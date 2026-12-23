@@ -1,0 +1,22 @@
+{
+  "data": "2026-12-23",
+  "ricerca": "scaldabagno non scalda acqua",
+  "origine": "candidata nuova (Cacciatore, ricerca per ampliare il backlog)",
+  "volume": "50/mese (picco 210 a dicembre 2024, bassa stagionalita' recente)",
+  "nostra_pagina": "nessuna (diversa da /riscaldamento/scaldabagno-a-pompa-di-calore/, che tratta solo il modello a pompa di calore, non il guasto di uno scaldabagno elettrico generico)",
+  "top10": [
+    {"pos": 1, "dominio": null, "titolo": "Lo Scaldabagno non Scalda: ecco le Cause piu' comuni", "tipo": "video (#TermoTUTORIAL)"},
+    {"pos": 2, "dominio": "ariston.com", "titolo": "Come risolvere il guasto se lo scaldabagno non scalda", "tipo": "marchio produttore (grande, Ariston), 6 giu 2024"},
+    {"pos": 3, "dominio": "sos-ricambi.it", "titolo": "Scaldabagno: il boiler elettrico non scalda", "tipo": "negozio ricambi piccolo"},
+    {"pos": 4, "dominio": null, "titolo": "Lo scaldabagno non riscalda l'acqua: ecco cosa devi fare!", "tipo": "editoriale/snippet"},
+    {"pos": 5, "dominio": "ricambipercaldaie.it", "titolo": "Perche' non esce l'acqua calda dallo scaldabagno", "tipo": "editoriale/ricambi specializzato, risponde gia' bene"},
+    {"pos": 6, "dominio": "climaway.it", "titolo": "Perche' lo scaldabagno non scalda?", "tipo": "editoriale/installatore, 30 dic 2022"},
+    {"pos": 7, "dominio": "plcforum.it", "titolo": "info valvola sicurezza scaldabagno che non scalda", "tipo": "forum, 8 dic 2018 (vecchio)"},
+    {"pos": 8, "dominio": "vaillant.it", "titolo": "Scaldabagno a gas: come risolvere i problemi comuni", "tipo": "marchio produttore (grande, Vaillant)"},
+    {"pos": 9, "dominio": null, "titolo": "Water heater not heating enough: resistor or thermostat?", "tipo": "forum straniero (inglese)"},
+    {"pos": 10, "dominio": "esplosicaldaie.altervista.org", "titolo": "Scaldabagno elettrico non scalda: cosa controllare", "tipo": "editoriale piccolo, 13 dic 2026 (recente)"}
+  ],
+  "punteggio": 0,
+  "motivo_punteggio": "-2 Ariston (marchio grande) in 2a posizione; Vaillant (marchio grande) anche in 8a. Nessun +2 per primo risultato (il video in 1a posizione affronta gia' le cause comuni). Somma netta negativa, floor a 0.",
+  "nota": "Ariston e Vaillant nei primi 10, e diversi piccoli blog/ricambi (ricambipercaldaie.it, climaway.it) rispondono gia' bene. Scartata."
+}

@@ -13,3 +13,8 @@
 {"data": "2026-12-21", "n": 7.0, "motivo": "cacciatore 21/12: get_keyword_metrics su 7 parole candidate (guasti pompa di calore/caldaia/batteria)"}
 {"data": "2026-12-21", "n": 8.0, "motivo": "cacciatore 21/12: get_keyword_metrics su 8 parole candidate (illuminazione/fotovoltaico inverno) - tutte volume troppo basso, chiusa la ricerca"}
 {"data": "2026-12-22", "n": 18.0, "motivo": "Cacciatore 22/12: SERP 6 ricerche (dormire-scaldasonno, doccia-termosifoni-gas, termosifone-vs-termoconvettore, pompa-calore-ghiaccio[in corso], termosifoni-freddi-alto, caldaia-vaso-espansione)"}
+{"data": "2026-12-23", "n": 9.0, "motivo": "Cacciatore 23/12: get_serp_results 3 domande forum (imetec led spento, imetec non scalda, pompa calore non modula) - creditsCharged reale"}
+{"data": "2026-12-23", "n": 10.0, "motivo": "Cacciatore 23/12: get_keyword_metrics 20 parole candidate nuove (stima, 2 chiamate bulk)"}
+{"data": "2026-12-23", "n": 12.0, "motivo": "Cacciatore 23/12: get_serp_results bulk 4 candidate nuove (stufa pellet consumo, caldaia non si accende, pompa calore rumorosa, scaldabagno non scalda) - creditsCharged reale"}
+{"data": "2026-12-23", "n": 9.0, "motivo": "Cacciatore 23/12: get_serp_results bulk 3 domande forum extra (scaldabagno dispersione, incentivi FV senza superbonus, lampadina led lampeggia da spenta) - creditsCharged reale"}
+{"data": "2026-12-23", "n": 9.0, "motivo": "Cacciatore 23/12: get_keyword_metrics 18 parole aggiuntive (3 domande forum + 2 round di fishing candidate, in gran parte senza dati) - stima"}

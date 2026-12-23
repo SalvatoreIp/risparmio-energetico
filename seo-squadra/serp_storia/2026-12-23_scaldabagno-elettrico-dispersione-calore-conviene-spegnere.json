@@ -1,0 +1,21 @@
+{
+  "data": "2026-12-23",
+  "ricerca": "scaldabagno elettrico dispersione calore conviene spegnere",
+  "origine": "domanda forum (domande_forum.json, raccolta 2026-12-21, plcforum.it topic 304591, 2022): scaldabagno elettrico 50 litri con carcassa 4,5 gradi sopra l'aria, e' dispersione eccessiva? conviene spegnerlo di notte?",
+  "nostra_pagina": "/riscaldamento/scaldabagno-a-pompa-di-calore/ (pubblicata 2026-09-15) - ATTENZIONE: tratta solo il modello a pompa di calore, non lo scaldabagno a resistenza elettrica standard dell'autore della domanda",
+  "top10": [
+    {"pos": 1, "dominio": "accendilucegas.it", "titolo": "Scaldabagno elettrico: consumi e risparmio energia", "tipo": "comparatore/fornitore energia, 14 mag 2025 - risponde alla domanda generale (si', conviene spegnere se uso saltuario) ma non alla diagnosi tecnica (4,5 gradi e' normale o no)"},
+    {"pos": 2, "dominio": "bosch-homecomfort.com", "titolo": "Scaldabagno elettrico consigli per il risparmio", "tipo": "marchio produttore (grande, Bosch)"},
+    {"pos": 3, "dominio": null, "titolo": "E' sicuro spegnere il boiler dell'acqua calda ogni giorno...", "tipo": "forum/post personale"},
+    {"pos": 4, "dominio": null, "titolo": "Lo scaldabagno elettrico consuma meno se lo teniamo...", "tipo": "social/consiglio breve con emoji"},
+    {"pos": 5, "dominio": null, "titolo": "Lo spegnimento dello scaldabagno quando non viene...", "tipo": "forum/post - parla di dissipazione del calore accumulato"},
+    {"pos": 6, "dominio": "plcforum.it", "titolo": "DISPERSIONE CALORE DA SCALDABAGNO AD...", "tipo": "forum, 28 nov 2022 - e' la domanda originale, oltre 50 risposte senza accordo"},
+    {"pos": 7, "dominio": "idealista.it", "titolo": "Conviene spegnere lo scaldabagno di notte?", "tipo": "portale immobiliare grande, 27 mag 2024"},
+    {"pos": 8, "dominio": null, "titolo": "il boiler e' meglio lasciarlo sempre acceso o gestirlo...", "tipo": "forum/post"},
+    {"pos": 9, "dominio": "skuola.net", "titolo": "come usare lo scaldabagno elettrico senza sprecare energia", "tipo": "portale studenti/editoriale, 12 nov 2026 (recente)"},
+    {"pos": 10, "dominio": null, "titolo": "Scaldabagno elettrico: sempre acceso o spegnerlo di notte?", "tipo": "editoriale/snippet"}
+  ],
+  "punteggio": 4,
+  "motivo_punteggio": "-2 Bosch (marchio grande) in 2a posizione +2+2 (due forum/post nei primi 5, posizioni 3 e 5) +2 (il primo risultato risponde alla domanda generale 'conviene spegnere' ma non alla diagnosi specifica dei 4,5 gradi di dispersione, quindi conta come primo risultato che non risponde alla domanda esatta) = 4. Sotto soglia.",
+  "nota": "Nessuno dei primi 10 risponde alla domanda tecnica esatta (se 4,5 gradi sopra l'aria ambiente sia una dispersione normale o eccessiva): tutti parlano solo della convenienza generale di spegnere di notte. Punteggio comunque sotto soglia (4). La nostra pagina esistente tratta pero' un prodotto diverso (scaldabagno a pompa di calore, non a resistenza elettrica): mismatch di argomento segnalato nella difesa in backlog.json perche' il Difensore decida se vale la pena intervenire o se serva una pagina propria sullo scaldabagno elettrico tradizionale."
+}
