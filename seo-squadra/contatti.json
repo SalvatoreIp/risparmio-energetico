@@ -1,0 +1,30 @@
+{
+ "contatti": [
+  {
+   "trovato": "2026-12-23",
+   "sito": "ortodibeaegaia.it",
+   "tipo": "blog di orticoltura",
+   "url_pagina": "https://www.ortodibeaegaia.it/torre-idroponica-orto-verticale-guida-2026/",
+   "url_contatti": "https://www.ortodibeaegaia.it/perche-creare-un-orto/",
+   "email": "",
+   "perche": "Sul consumo elettrico della torre idroponica la guida dice solo 'pochi euro al mese'. La nostra pagina fa il conto con valori quasi uguali (LED 40 W per 14 ore, pompa 5 W): circa 6,50 euro al mese. Aggiunge nutrienti e risparmio sulle verdure.",
+   "nostra_pagina": "/idroponica/quanto-si-risparmia-idroponica-casa/",
+   "punteggio": 5,
+   "controllo": "Pagina in tema del 9/7/2026; 5-10 W, LED 30-50 W per 14 h e 6 AMAZON_PLACEHOLDER confermati. Da noi 6,53 €/mese più nutrienti e risparmio. Blog di Bea e Gaia con email. Messaggio cortese.",
+   "oggetto": "Quanto consuma la torre idroponica: una cifra concreta",
+   "messaggio": "Buongiorno, abbiamo letto la vostra guida alla torre idroponica del 9 luglio 2026. Nella risposta sul consumo elettrico indicate una pompa da 5-10 W e una lampada LED da 30-50 W per 14 ore, e concludete con «pochi euro al mese in bolletta». Nella nostra pagina sull'idroponica in casa abbiamo fatto il conto con valori molto simili (LED da 40 W per 14 ore e pompa da 5 W sempre accesa): circa 6,50 euro al mese a 0,32 €/kWh. Ci sono anche i costi di nutrienti e substrato e quanto si risparmia sulle verdure. Potrebbe dare una cifra concreta a chi legge: https://guida-energia.com/idroponica/quanto-si-risparmia-idroponica-casa/ Una piccola segnalazione: i sei pulsanti «Vedi su Amazon» della stessa pagina puntano a un indirizzo segnaposto (AMAZON_PLACEHOLDER) e non portano a nessun prodotto. Se il messaggio non vi interessa, ignoratelo pure.\n\nLa redazione di Guida Energia\nhttps://guida-energia.com",
+   "stato": "da approvare"
+  }
+ ],
+ "giri": [
+  {
+   "quando": "2026-12-23 22:38",
+   "bozze": 1,
+   "scartati": [
+    "vitainequilibrio.org: bocciato dal controllore, I fatti tornano (16/1/2026, 90 €/mese, FAQ senza risposta), ma la pagina contatti ha solo newsletter e Facebook. Blog di un legale alimentare pieno di Amazon spons e pubblicità.",
+    "cambialatuaterra.it: bocciato dal controllore, I fatti tornano, ma il sito è anonimo e tratta di tutto (bellezza, sport, tech). I link Amazon usano il tag di un altro sito (confotografia.net), forse una rete di affiliazione. Serietà dubbia."
+   ],
+   "usi_web": 72
+  }
+ ]
+}

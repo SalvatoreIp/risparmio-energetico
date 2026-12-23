@@ -19,3 +19,4 @@
 {"data": "2026-12-23", "n": 9.0, "motivo": "Cacciatore 23/12: get_serp_results bulk 3 domande forum extra (scaldabagno dispersione, incentivi FV senza superbonus, lampadina led lampeggia da spenta) - creditsCharged reale"}
 {"data": "2026-12-23", "n": 9.0, "motivo": "Cacciatore 23/12: get_keyword_metrics 18 parole aggiuntive (3 domande forum + 2 round di fishing candidate, in gran parte senza dati) - stima"}
 {"data": "2026-12-23", "n": 3.0, "motivo": "Scrittore 23/12: get_search_opportunities / domande SERP per lampadina led lampeggia da spenta"}
+{"data": "2026-12-23", "n": 50.0, "motivo": "get_backlinks_overview dominio, domanda di Salvatore 23/12 sera (stima)"}

@@ -46,3 +46,4 @@
 {"t": "2026-12-23 08:01", "agente": "scrittore", "stato": "fatto", "cosa": "Corregge lampadina led lampeggia da spenta", "dettaglio": "Giro 2 fatto: 5 correzioni applicate"}
 {"t": "2026-12-23 08:01", "agente": "revisore", "stato": "in-corso", "cosa": "Revisione lampadina led lampeggia da spenta (giro 2)", "dettaglio": "Controllo correzioni attribuzioni fonte"}
 {"t": "2026-12-23 08:01", "agente": "revisore", "stato": "fatto", "cosa": "Revisione lampadina led lampeggia da spenta (giro 2)", "dettaglio": "APPROVATA, pronta per pubblicazione"}
+{"t": "2026-12-23 22:39", "agente": "ambasciatore", "stato": "fatto", "cosa": "1 bozza da approvare", "dettaglio": "2 siti bocciati dal controllore, niente e' stato inviato"}
