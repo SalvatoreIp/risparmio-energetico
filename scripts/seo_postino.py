@@ -3,22 +3,22 @@
 dell'Ambasciatore gia' passate dal controllore. Nessun modello qui dentro: solo regole.
 Silenzio = parte: ogni bozza arriva intera su Telegram con il pulsante "Non mandare"; se nessuno lo tocca parte dopo 24 ore.
 Freni: 1 al giorno, 3 in 7 giorni, lun-ven 9-17, un solo messaggio per sito PER SEMPRE, nessun sollecito, solo indirizzi pubblicati
-sul loro sito e non personali, niente invio senza ~/.redazione-mail.env. Fermare tutto: creare seo-squadra/POSTINO_STOP.
-Uso: seo_postino.py            giro del cron
-     seo_postino.py --chiave   (Salvatore, in Termius) chiede la password per app, la prova e la salva
-     seo_postino.py --prova    manda una mail di prova alla casella stessa della redazione"""
-import datetime as D, email, fcntl, html, imaplib, json, os, re, smtplib, sys, urllib.request
-from email.header import decode_header, make_header
-from email.message import EmailMessage
-from email.utils import formataddr, make_msgid, parseaddr
+sul loro sito e non personali. Fermare tutto: creare seo-squadra/POSTINO_STOP.
+La posta passa dal connettore Zoho Mail di claude.ai (collegato da Salvatore il 24/12) con scripts/zoho_ponte.py: nessuna password sulla VPS.
+Uso: seo_postino.py                    giro del cron
+     seo_postino.py --prova INDIRIZZO  manda una mail di prova"""
+import datetime as D, fcntl, html, json, os, re, sys, urllib.request
 from urllib.parse import urlparse, unquote
 R = "/home/salvatore/risparmio-energetico"; S = f"{R}/seo-squadra"; FILE = f"{S}/contatti.json"
-CHIAVE = os.path.expanduser("~/.redazione-mail.env"); STOP = f"{S}/POSTINO_STOP"; REGISTRO = f"{R}/logs/postino_inviate.jsonl"
+VISTE = f"{R}/logs/postino_viste.json"; STOP = f"{S}/POSTINO_STOP"; REGISTRO = f"{R}/logs/postino_inviate.jsonl"
 IO = "redazione@guida-energia.com"; NOME = "Redazione Guida Energia"
 AL_GIORNO, IN_7_GIORNI, ATTESA_ORE = 1, 3, 24
 RUOLI = {"info", "redazione", "contatti", "contatto", "segreteria", "ufficiostampa", "stampa", "press", "webmaster", "blog", "posta", "mail", "associazione", "staff", "news", "ciao", "hello", "sportello"}
 VIETATE = re.compile(r"salvatore|ippolito", re.I)
 F = "%Y-%m-%d %H:%M"
+os.environ["PATH"] = "/home/salvatore/.local/bin:/home/salvatore/.npm-global/bin:/usr/local/bin:/usr/bin:/bin"
+sys.path.insert(0, f"{R}/scripts")
+import zoho_ponte
 
 def telegram(testo, bottoni=None):
     sys.path.insert(0, "/home/salvatore/assistente-pagine")
@@ -27,13 +27,9 @@ def telegram(testo, bottoni=None):
     if bottoni: d["reply_markup"] = {"inline_keyboard": bottoni}
     return bool(tg("sendMessage", **d).get("ok"))
 
-def chiave():
-    try: d = dict(l.strip().split("=", 1) for l in open(CHIAVE) if "=" in l)
-    except OSError: return None
-    return d if d.get("PASSWORD") and d.get("SMTP") else None
-
-def smtp(host, pwd):
-    s = smtplib.SMTP(host, 587, timeout=40); s.starttls(); s.login(IO, pwd); return s
+def spedisci(a, oggetto, testo):
+    return zoho_ponte.esegui("send_mail", path_variables={"accountId": "me"}, body={"fromAddress": f'"{NOME}" <{IO}>', "toAddress": a,
+                             "subject": oggetto, "content": testo, "contentType": "plaintext", "encoding": "UTF-8"})
 
 def salva(a):
     json.dump(a, open(FILE + ".tmp", "w"), ensure_ascii=False, indent=1); os.replace(FILE + ".tmp", FILE)
@@ -72,26 +68,25 @@ def annulla(sito):
             c["stato"] = "annullata"; salva(a); return f"✋ Non la mando. {sito} resta fuori per sempre."
     return "Bozza non trovata."
 
-def leggi_risposte(k, a):
-    M = imaplib.IMAP4_SSL(k.get("IMAP") or "imappro.zoho.eu", 993, timeout=40); M.login(IO, k["PASSWORD"]); M.select("INBOX")
-    for i in M.search(None, "UNSEEN")[1][0].split():
-        m = email.message_from_bytes(M.fetch(i, "(BODY.PEEK[])")[1][0][1]); da = parseaddr(str(make_header(decode_header(m.get("From") or ""))))
-        ogg = str(make_header(decode_header(m.get("Subject") or ""))); corpo = ""
-        for p in m.walk():
-            if p.get_content_type() == "text/plain": corpo = (p.get_payload(decode=True) or b"").decode(p.get_content_charset() or "utf8", "ignore"); break
+def leggi_risposte(a):
+    d = zoho_ponte.esegui("list_mails", path_variables={"accountId": "me"}, query_params={"limit": 20, "fields": "messageId,subject,fromAddress,receivedTime,summary"})
+    try: viste = json.load(open(VISTE))
+    except (OSError, ValueError): viste = None
+    msgs = (d.get("data") or {}).get("messages") or []
+    if viste is None: json.dump([m["messageId"] for m in msgs], open(VISTE, "w")); return    # prima volta: niente avvisi sul passato
+    for m in reversed([m for m in msgs if m["messageId"] not in viste]):
+        da = html.unescape(m.get("fromAddress", "")).lower()
         for c in a["contatti"]:
-            if c.get("email", "").lower() == da[1].lower() and c["stato"] == "inviata": c["stato"] = "ha risposto"; salva(a)
-        if telegram(f"📬 Posta della redazione\nDa: {da[0]} <{da[1]}>\nOggetto: {ogg}\n\n{corpo.strip()[:1500] or '(senza testo semplice: aprila su Zoho)'}"): M.store(i, "+FLAGS", "\\Seen")
-    M.logout()
+            if c.get("email") and c["email"] in da and c["stato"] == "inviata": c["stato"] = "ha risposto"; salva(a)
+        testo = html.unescape(m.get("summary") or "")
+        if telegram(f"📬 Posta della redazione\nDa: {da}\nOggetto: {html.unescape(m.get('subject') or '')}\n\n{testo}\n\n(Inizio del messaggio. Per rispondere dillo a Claude.)"):
+            viste = (viste + [m["messageId"]])[-400:]; json.dump(viste, open(VISTE, "w"))
 
 def giro():
     if os.path.exists(STOP): return
-    k = chiave()
-    if not k: return
     l = lucchetto(); a = json.load(open(FILE)); ora = D.datetime.now()
-    if k.get("IMAP"):
-        try: leggi_risposte(k, a)
-        except Exception as e: print(ora.strftime(F), "posta in arrivo non letta:", type(e).__name__)
+    try: leggi_risposte(a)
+    except Exception as e: print(ora.strftime(F), "posta in arrivo non letta:", type(e).__name__, str(e)[:150])
     if ora.weekday() > 4 or not 9 <= ora.hour < 17: return
     gia = inviate(); siti = {x["sito"] for x in gia} | {x["email"] for x in gia}
     for c in a["contatti"]:
@@ -107,31 +102,13 @@ def giro():
     for c in a["contatti"]:
         if c["stato"] != "in partenza" or c["parte_dal"] > ora.strftime(F): continue
         if c["sito"] in siti or c["email"] in siti: c["stato"] = "gia' scritto"; salva(a); continue
-        m = EmailMessage(); m["From"] = formataddr((NOME, IO)); m["To"] = c["email"]; m["Subject"] = c["oggetto"]; m["Message-ID"] = make_msgid(domain="guida-energia.com")
-        m.set_content(c["messaggio"])
         c["stato"] = "in spedizione"; salva(a)   # se qualcosa si interrompe qui NON si riprova: meglio persa che doppia
-        try: s = smtp(k["SMTP"], k["PASSWORD"]); s.send_message(m); s.quit()
+        try: spedisci(c["email"], c["oggetto"], c["messaggio"])
         except Exception as e:
-            c["stato"] = "errore"; salva(a); telegram(f"⚠️ Mail a {c['sito']} non partita: {type(e).__name__}"); print(ora.strftime(F), c["sito"], type(e).__name__); return
+            c["stato"] = "errore"; salva(a); telegram(f"⚠️ Mail a {c['sito']}: non sono sicuro che sia partita, non riprovo da solo. Dillo a Claude."); print(ora.strftime(F), c["sito"], type(e).__name__, str(e)[:200]); return
         open(REGISTRO, "a").write(json.dumps({"quando": ora.strftime(F), "sito": c["sito"], "email": c["email"], "oggetto": c["oggetto"]}, ensure_ascii=False) + "\n")
         c["stato"] = "inviata"; c["inviata"] = ora.strftime(F); salva(a); telegram(f"📤 Mail spedita a {c['sito']}."); print(ora.strftime(F), "inviata", c["sito"]); return
 
-def imposta():
-    import getpass
-    p = getpass.getpass("Incolla la password per app di Zoho (non si vede mentre la incolli) e premi Invio: ").replace(" ", "").strip()
-    for h in ("smtppro.zoho.eu", "smtp.zoho.eu"):
-        try: smtp(h, p).quit(); break
-        except Exception as e: print(f"  {h}: no ({type(e).__name__})")
-    else: print("NON RIUSCITO: Zoho non accetta l'invio con questa password. Non ho salvato niente."); return
-    im = ""
-    for x in ("imappro.zoho.eu", "imap.zoho.eu"):
-        try: M = imaplib.IMAP4_SSL(x, 993, timeout=30); M.login(IO, p); M.logout(); im = x; break
-        except Exception: pass
-    with os.fdopen(os.open(CHIAVE, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600), "w") as f: f.write(f"SMTP={h}\nIMAP={im}\nPASSWORD={p}\n")
-    print("OK, invio attivo." + (" Leggo anche le risposte." if im else " Le risposte pero' non le posso leggere: arrivano solo nell'app Zoho."))
-
-def prova():
-    k = chiave() or sys.exit("manca la chiave"); m = EmailMessage(); m["From"] = formataddr((NOME, IO)); m["To"] = IO; m["Subject"] = "Prova del postino"; m.set_content("Prova automatica.")
-    s = smtp(k["SMTP"], k["PASSWORD"]); s.send_message(m); s.quit(); print("prova spedita")
-
-if __name__ == "__main__": (imposta if "--chiave" in sys.argv else prova if "--prova" in sys.argv else giro)()
+if __name__ == "__main__":
+    if sys.argv[1:2] == ["--prova"]: print(json.dumps(spedisci(sys.argv[2], "Prova del Postino", "Buongiorno,\n\nquesta è una prova automatica: perché l'accento, l'apostrofo e gli a capo arrivino giusti.\n\nLa redazione di Guida Energia\nhttps://guida-energia.com"), ensure_ascii=False)[:400])
+    else: giro()
