@@ -1,0 +1,59 @@
+{
+ "data": "2026-12-24",
+ "ricerca": "scaldasonno imetec si accende non scalda",
+ "nostra_pagina": "/riscaldamento/comando-scaldasonno-imetec-non-funziona/ (non nei primi 10)",
+ "ai_overview": true,
+ "top10": [
+  {
+   "pos": 1,
+   "dominio": "plcforum.it",
+   "titolo": "Scaldasonno imetec si accende ma non scalda"
+  },
+  {
+   "pos": 2,
+   "dominio": null,
+   "titolo": "Analysis and attempted repair of an Imetec electric blanket (video)"
+  },
+  {
+   "pos": 3,
+   "dominio": "support.cosihome.com",
+   "titolo": "La spia del controller e' accesa, ma la mia coperta riscaldata..."
+  },
+  {
+   "pos": 4,
+   "dominio": "facebook.com (gruppo Elettricisti Fai-da-te, gen 2026)",
+   "titolo": "Buonasera. Ho un scaldaletto della Imetec..."
+  },
+  {
+   "pos": 5,
+   "dominio": null,
+   "titolo": "Come controllare se una coperta elettrica e' rotta?"
+  },
+  {
+   "pos": 6,
+   "dominio": "amazon.it",
+   "titolo": "ask/questions"
+  },
+  {
+   "pos": 7,
+   "dominio": "scaldasonno.com",
+   "titolo": "Scaldasonno: lo scaldaletto Imetec originale"
+  },
+  {
+   "pos": 8,
+   "dominio": "support.imetec.com",
+   "titolo": "Garanzia e Assistenza Tecnica"
+  },
+  {
+   "pos": 9,
+   "dominio": "pim.freeshop.it",
+   "titolo": "Istruzioni per l'uso"
+  },
+  {
+   "pos": 10,
+   "dominio": "immagini.qualescegliere.it",
+   "titolo": "SCALDALETTO"
+  }
+ ],
+ "nota": "Rispetto al 23/12 nessun nuovo arrivato: stessi 10 domini, solo amazon.it 5->6 e Q&A 'multimetro' 6->5. Comparso un riquadro AI Overview. I primi (forum, FB) dicono solo 'resistenza interrotta, non si ripara, buttalo' o 'misura col tester', senza passi pratici ne' spiegazione del secondo lato."
+}

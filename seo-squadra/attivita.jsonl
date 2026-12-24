@@ -47,3 +47,11 @@
 {"t": "2026-12-23 08:01", "agente": "revisore", "stato": "in-corso", "cosa": "Revisione lampadina led lampeggia da spenta (giro 2)", "dettaglio": "Controllo correzioni attribuzioni fonte"}
 {"t": "2026-12-23 08:01", "agente": "revisore", "stato": "fatto", "cosa": "Revisione lampadina led lampeggia da spenta (giro 2)", "dettaglio": "APPROVATA, pronta per pubblicazione"}
 {"t": "2026-12-23 22:39", "agente": "ambasciatore", "stato": "fatto", "cosa": "1 bozza da approvare", "dettaglio": "2 siti bocciati dal controllore, niente e' stato inviato"}
+{"t": "2026-12-24 07:23", "agente": "sorvegliante", "stato": "in-corso", "cosa": "Legge Search Console", "dettaglio": "esiti modifiche 20/12, controlla cali"}
+{"t": "2026-12-24 07:38", "agente": "sorvegliante", "stato": "fatto", "cosa": "Esiti 20/12 + 5 spinte nuove", "dettaglio": "comando-scaldasonno in calo reale (10.6->21.5)"}
+{"t": "2026-12-24 07:38", "agente": "difensore", "stato": "in-corso", "cosa": "Rinforza pagina comando scaldasonno Imetec", "dettaglio": "calo reale di posizione 10.6->21.5"}
+{"t": "2026-12-24 07:44", "agente": "difensore", "stato": "fatto", "cosa": "Sezione resistenza interrotta + secondo lato matrimoniale", "dettaglio": "16 crediti, titolo/descrizione/lastmod aggiornati"}
+{"t": "2026-12-24 07:44", "agente": "revisore", "stato": "in-corso", "cosa": "Controllo indipendente pagina comando scaldasonno", "dettaglio": "fatti, tono, link, controlla_articolo.py"}
+{"t": "2026-12-24 07:46", "agente": "revisore", "stato": "fatto", "cosa": "1 giro: BOCCIATA, 2 correzioni chieste", "dettaglio": "ragionamento comando/telo e 'solo' ricambi"}
+{"t": "2026-12-24 07:46", "agente": "revisore", "stato": "in-corso", "cosa": "Secondo giro dopo correzioni", "dettaglio": "verifica le 2 correzioni chieste"}
+{"t": "2026-12-24 07:47", "agente": "revisore", "stato": "fatto", "cosa": "APPROVATA al 2 giro", "dettaglio": "2 correzioni confermate (ragionamento comando/telo, ricambi)"}
