@@ -94,7 +94,7 @@ def giro():
         c["email"] = trova_email(c)
         if not c["email"]: c["stato"] = "senza indirizzo"; salva(a); continue
         if VIETATE.search(c["oggetto"] + c["messaggio"]): c["stato"] = "bloccata"; salva(a); telegram(f"⚠️ Bozza per {c['sito']} bloccata: conteneva un nome vietato."); continue
-        if telegram(f"✉️ Domani la redazione scrive a {c['sito']}\nA: {c['email']}\nOggetto: {c['oggetto']}\n\n{c['messaggio']}\n\nSe non fai niente parte da sola.",
+        if telegram(f"✉️ La redazione vuole scrivere a {c['sito']}\nA: {c['email']}\nOggetto: {c['oggetto']}\n\n{c['messaggio']}\n\nSe non fai niente parte da sola dopo 24 ore, nel primo giorno lavorativo utile.",
                     [[{"text": "✋ Non mandare", "callback_data": f"ambno:{c['sito']}"[:64]}]]):
             c["stato"] = "in partenza"; c["parte_dal"] = (ora + D.timedelta(hours=ATTESA_ORE)).strftime(F); salva(a)
     recenti = [x for x in gia if D.datetime.strptime(x["quando"], F) > ora - D.timedelta(days=7)]
