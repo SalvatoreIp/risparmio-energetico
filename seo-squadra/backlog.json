@@ -8,7 +8,7 @@
    "motivo_buco": "le domande 'quanto dura un litro', 'svantaggi', 'pellet o bioetanolo', 'quanto consuma' non hanno una risposta editoriale con conto in euro",
    "copre": "consumo in litri/ora e costo a sera, durata di un litro, svantaggi veri (ventilazione, CO2), confronto con pellet e stufetta elettrica",
    "nostra_pagina": "/riscaldamento/stufa-a-bioetanolo-consumi-costi/",
-   "stato": "pubblicata 20/12, da sorvegliare"
+   "stato": "pubblicata 20/12; ora indicizzata ('Submitted and indexed', scansione 23/12) ma esito ancora 'non valutabile' il 24/12: 0 impressioni/0 clic nei dati GSC fino al 21/12 (indicizzata dopo la fine della finestra dati). Ricontrollare appena la finestra GSC copra giorni dopo il 23/12 (vedi modifiche.jsonl)"
   },
   {
    "ricerca": "termocoperta",
@@ -18,7 +18,7 @@
    "motivo_buco": "informazione con conto in euro quasi assente; 2 editoriali veri",
    "copre": "differenza con scaldasonno, consumi, dormire acceso, salute",
    "nostra_pagina": "/riscaldamento/termocoperta-come-funziona-consumi/",
-   "stato": "pubblicata 20/12, da sorvegliare"
+   "stato": "pubblicata 20/12; ora indicizzata ('Submitted and indexed', scansione 23/12) ma esito ancora 'non valutabile' il 24/12: 0 impressioni/0 clic nei dati GSC fino al 21/12 (indicizzata dopo la fine della finestra dati). Ricontrollare appena la finestra GSC copra giorni dopo il 23/12 (vedi modifiche.jsonl)"
   },
   {
    "ricerca": "imetec coperta termica",
@@ -257,7 +257,7 @@
    "chi_ci_supera": "nessun sito forte: la foto SERP del Cacciatore del 21/12 mostra solo manuali/PDF di istruzioni (pim.freeshop.it, m.media-amazon.com x2, manuals.plus, immagini.qualescegliere.it), 2 forum/Q&A (amazon.it e un forum non identificato) e 1 video in inglese; nessun marchio o editoriale forte nei primi 10. La nostra pagina non compare nei primi 10 organici il 21/12.",
    "causa_probabile": "non un concorrente piu' forte: il calo sembra un segnale sulla pagina stessa, non un sorpasso (vedi seo-squadra/serp_storia/2026-12-21_scaldasonno-imetec-lampeggia-blu.json). La pagina e' gia' stata modificata il 20/12 (ritocco titolo + sezione comando, vedi modifiche.jsonl): esito da scrivere il 24/12, quando saranno passati 4 giorni.",
    "aggiornamento_23_12": "confermato un calo di IMPRESSIONI a posizione quasi costante, non di posizione: pos 7.3 su 112 impressioni nei 7 giorni 14-20/12 (16/giorno) contro pos 7.6 su 27 impressioni nei 2 giorni 21-22/12 (13.5/giorno dopo la modifica del 20/12) - plateau confermato, nessun miglioramento ma nemmeno peggioramento di posizione. Controllata anche una possibile cannibalizzazione con /riscaldamento/comando-scaldasonno-imetec-non-funziona/ (sceso da pos 9.9-12.2 a 23-32 dopo il 20/12, quando a imetec-spia-lampeggia e' stata aggiunta una 'sezione comando'): le query con 'comando' hanno 1-3 impressioni a settimana in totale, troppo poche per dire se il traffico si e' spostato da una pagina all'altra. GSC al 23/12.",
-   "stato": "difesa gia' avviata (modifica 20/12), confermata ancora in plateau il 23/12 (dati scarsi), da ricontrollare il 24/12 come previsto"
+   "stato": "ESITO FINALE 24/12: uguale (vedi modifiche.jsonl). Dati GSC fino al 21/12: 7 giorni prima della modifica (13-19/12) pos media 7.37 su 118 impressioni; 2 giorni dopo (20-21/12) pos media 7.21 su 29 impressioni (ritmo impressioni/giorno stabile, ~16,9 prima e ~14,5 dopo). Plateau confermato con campione affidabile: nessun sorpasso di posizione, il calo di impressioni resta lo stesso crollo di traffico di tutto il sito dal 5/12. Nessun ulteriore intervento necessario per ora: difesa chiusa, si torna a sola sorveglianza"
   },
   {
    "pagina": "/riscaldamento/scaldasonno-fa-male-alla-salute/",
@@ -269,7 +269,7 @@
    "chi_ci_supera": "foto SERP del Cacciatore del 21/12 (seo-squadra/serp_storia/2026-12-21_lo-scaldasonno-fa-male-alla-salute.json): medicitalia.it (2013, vecchio), immobiliare.it (fuori tema), scaldasonno.com (marchio Imetec), energit.it (comparatore, vecchio), ottimiprodotti.it, qualescegliere.it, altroconsumo.it (ente consumatori, unico vero peso massimo al 7 posto), architetturaecosostenibile.it (2011, vecchio), ohga.it, mondosanita.it. Nostra pagina non nei primi 10 organici il 21/12.",
    "causa_probabile": "il picco di impressioni dell'1-4/12 veniva in parte da AI Overview/AI Mode (non da posizione organica, gia' annotato dal Cacciatore); dopo il 5/12 sia impressioni che posizione media sono scese. Campione recente troppo piccolo per essere certi al 100%.",
    "aggiornamento_23_12": "il calo di posizione e' confermato ma e' avvenuto PRIMA della modifica del 20/12: pos 3.3 su 23 impressioni nella settimana 9-15/12, gia' scesa a pos 9.7 su 12 impressioni nella settimana 14-20/12 (prima della modifica). Dopo la modifica (21-22/12) la posizione resta 9.7 su 3 impressioni: stabile, ne' meglio ne' peggio. Quindi e' un vero calo di POSIZIONE, ma la modifica del 20/12 non l'ha ancora corretto ne' aggravato. GSC al 23/12.",
-   "stato": "calo di posizione confermato ma precedente alla modifica del 20/12, che finora non l'ha corretto; esito definitivo e decisione su un intervento in piu' il 24/12 come previsto"
+   "stato": "ESITO FINALE 24/12: non valutabile (vedi modifiche.jsonl). Dati GSC fino al 21/12: 7 giorni prima della modifica (13-19/12) pos media 8.24 su 8 impressioni; 2 giorni dopo (20-21/12) pos media 12.6 su 5 impressioni; sul taglio a settimana piena (15-21/12 contro 8-14/12) pos 11.9 su 10 impressioni contro pos 2.69 su 33 impressioni. Il calo di posizione e' reale ma iniziato PRIMA del 20/12 (insieme al crollo di traffico di tutto il sito dal 5/12): la modifica non l'ha ne' corretto ne' aggravato, pero' i campioni restano troppo piccoli (5-10 impressioni) per un verdetto netto. Mantenere la difesa aperta e ricontrollare quando le impressioni risalgono sopra ~20/settimana per un confronto piu' solido; nessun nuovo intervento di contenuto oggi, mancano segnali chiari su cosa aggiungere oltre a quanto gia' fatto il 20/12"
   },
   {
    "pagina": "/riscaldamento/dormire-con-scaldasonno-acceso/",
@@ -288,7 +288,7 @@
    "ricerca": "scaldasonno imetec si accende non scalda (domanda forum, topic 190225, 2015: matrimoniale, un lato gia' guasto e ora anche l'altro)",
    "data_rilevazione": "2026-12-23",
    "origine": "domanda forum (domande_forum.json, raccolta 2026-12-21, plcforum.it topic 190225): scaldasonno Imetec matrimoniale, telecomando con le luci accese ma non scalda, un lato gia' guasto e ora anche l'altro",
-   "posizione_prima": "non disponibile (dato GSC non rilevato oggi per questa query specifica; il Sorvegliante ha gia' segnalato il 22/12 una possibile cannibalizzazione tra questa pagina e /riscaldamento/scaldasonno-imetec-spia-lampeggia/, vedi difesa scaldasonno-imetec-spia-lampeggia aggiornamento_23_12)",
+   "posizione_prima": "dati reali GSC al 24/12 (finestra 28gg 24/11-21/12): 0 clic, 53 impressioni, posizione media 12.8 sulla pagina. Dati presenti solo dal 6/12 al 21/12 (16 giorni con traffico, prima nulla). Tendenza negativa dentro la finestra: pos media 10.62 su 33 impressioni nella settimana 8-14/12, scesa a pos media 21.5 su 6 impressioni nella settimana 15-21/12 (campione piccolo, da confermare). Per query esatte: 'comando scaldasonno imetec' pos 40 (2 impr), 'telecomando imetec scaldasonno' pos 38 (1 impr), 'telecomando scaldasonno imetec non si accende' pos 44 (2 impr) - nessuna clic. Resta valida l'ipotesi di cannibalizzazione con /riscaldamento/scaldasonno-imetec-spia-lampeggia/ (vedi difesa di quella pagina, aggiornamento_23_12), ma il campione e' ancora troppo piccolo per confermarla con certezza",
    "chi_ci_supera": "nessun grande sito nei primi 5: plcforum.it (2015, forum, vecchio) in 1a, un video straniero in 2a, support.cosihome.com (fuori tema, altro marchio) in 3a, un forum/Q&A in 4a, amazon.it Q&A in 5a. Imetec (marchio) arriva solo in 7a-8a posizione. La nostra pagina non compare nei primi 10 per questa ricerca (vedi seo-squadra/serp_storia/2026-12-23_scaldasonno-imetec-si-accende-non-scalda.json)",
    "causa_probabile": "buco di contenuto, non cannibalizzazione: la pagina copre il connettore comando-telo (punto 5) e il test di scambio dei comandi per capire se il guasto e' nel comando o nel telo (punto 6), ma non dice cosa fare quando e' confermato che la resistenza del telo e' interrotta (non riparabile in sicurezza in casa) ne' cosa aspettarsi quando, dopo un lato, si guasta anche il secondo per usura dell'eta' del prodotto",
    "stato": "trovata dal Cacciatore 23/12, da assegnare al Difensore: nessuna modifica ancora fatta. Nota: la domanda 'comando scaldasonno imetec led spento' (topic 302899) che sembrava mappare sulla stessa pagina e' stata valutata 'coperta' (il punto 4 della pagina gia' risponde come il primo risultato SERP), quindi non genera una seconda voce qui"
@@ -312,6 +312,51 @@
    "chi_ci_supera": "accendilucegas.it (comparatore, risponde alla domanda generale ma non alla diagnosi tecnica) in 1a, bosch-homecomfort.com (marchio grande) in 2a, forum/post vari in 3a-5a, plcforum.it (la discussione originale, oltre 50 risposte senza accordo) in 6a, idealista.it (portale grande) in 7a (vedi seo-squadra/serp_storia/2026-12-23_scaldabagno-elettrico-dispersione-calore-conviene-spegnere.json). Punteggio debolezza 4, sotto soglia",
    "causa_probabile": "ATTENZIONE MISMATCH: la nostra pagina tratta solo lo scaldabagno A POMPA DI CALORE (un prodotto diverso, piu' costoso, con tecnologia diversa), mentre la domanda riguarda uno scaldabagno elettrico a resistenza standard e la sua dispersione termica. Nessuno dei primi 10 risponde comunque alla domanda tecnica esatta (se 4,5 gradi di differenza sia normale), ma il punteggio e' sotto soglia (4) e il fit con la pagina esistente e' debole: il Difensore valuti se ignorare, se serva invece una pagina nuova dedicata allo scaldabagno elettrico tradizionale, o se aggiungere solo una nota generica sul timer per risparmiare",
    "stato": "trovata dal Cacciatore 23/12, da assegnare al Difensore (con dubbio esplicito sul fit editoriale): nessuna modifica ancora fatta"
+  },
+  {
+   "pagina": "/riscaldamento/stufa-catalitica-pro-e-contro/",
+   "tipo": "spinta",
+   "data_rilevazione": "2026-12-24",
+   "origine": "sorveglianza GSC del 24/12 (striking distance: posizione 5-20, almeno 20 impressioni su 28gg). Pagina non modificata di recente (nessuna voce in modifiche.jsonl)",
+   "posizione_prima": "28gg (24/11-21/12): 7 clic, 421 impressioni, posizione media 5.63. Quasi tutto il traffico concentrato nei giorni 1-4/12 (es. 2/12: 113 impr pos6, 4/12: 68 impr pos4.4); da meta' dicembre il traffico e' quasi sparito (poche unita' di impressioni a settimana)",
+   "ricerca": "le query sul nome esatto della pagina restano fuori dal podio nonostante il taglio editoriale 'pro e contro' sia gia' il titolo: 'stufa a gas pro e contro' pos 5.5 (10 impressioni/28gg), 'stufa catalitica pro e contro' pos 8.6 (7 impressioni), 'stufa catalitica' pos 9 (2 impressioni). La pagina rankea benissimo (pos 2-3.6) per le query generiche 'stufa a gas'/'stufa catalitica a gas', ma non ancora per le query con intento di confronto esplicito: da rinforzare la sezione pro/contro con un confronto piu' diretto e una tabella vantaggi/svantaggi ben visibile per intercettare proprio queste ricerche",
+   "stato": "trovata dalla sorveglianza GSC 24/12, da assegnare al Difensore: nessuna modifica fatta"
+  },
+  {
+   "pagina": "/riscaldamento/temperatura-acqua-termosifoni-caldaia/",
+   "tipo": "spinta",
+   "data_rilevazione": "2026-12-24",
+   "origine": "sorveglianza GSC del 24/12 (striking distance: posizione 5-20, almeno 20 impressioni su 28gg). Pagina non modificata di recente (nessuna voce in modifiche.jsonl)",
+   "posizione_prima": "28gg (24/11-21/12): 6 clic, 238 impressioni, posizione media 9.9. Quasi tutto concentrato nei giorni 1-4/12 (es. 4/12: 37 impr pos7.7); da meta' dicembre quasi nessun dato",
+   "ricerca": "la somma delle query visibili nei dati GSC filtrati per questa pagina (circa 18 impressioni) e' molto inferiore al totale della pagina (238): la maggior parte del traffico arriva da varianti a bassissimo volume che Google anonimizza nei report, quindi non si puo' indicare con certezza quale ricerca esatta rinforzare senza inventare numeri. Le poche query visibili sono tutte deboli (pos 58-94) tranne 'a quanti gradi mettere i termosifoni' e 'temperatura dell'acqua dei termosifoni' (pos 10-11, 1 impressione ciascuna): un buon punto di partenza e' rendere piu' esplicita ed estratta in alto nella pagina la risposta diretta 'a quanti gradi/quale temperatura impostare l'acqua dei termosifoni'",
+   "stato": "trovata dalla sorveglianza GSC 24/12, da assegnare al Difensore: nessuna modifica fatta"
+  },
+  {
+   "pagina": "/riscaldamento/miglior-scaldasonno-matrimoniale/",
+   "tipo": "spinta",
+   "data_rilevazione": "2026-12-24",
+   "origine": "sorveglianza GSC del 24/12 (striking distance: posizione 5-20, almeno 20 impressioni su 28gg). Pagina non modificata di recente (nessuna voce in modifiche.jsonl)",
+   "posizione_prima": "28gg (24/11-21/12): 0 clic, 54 impressioni, posizione media 11.14. Traffico concentrato nei giorni 1-4/12 (es. 3/12: 21 impr pos17); da meta' dicembre nessun dato",
+   "ricerca": "le query visibili piu' vicine al titolo della pagina rankano peggio della media pagina, non meglio: 'miglior scaldasonno matrimoniale' pos 37 (2 impressioni), 'miglior scaldasonno' pos 39 (2 impressioni), 'migliore scaldasonno matrimoniale' pos 41 (1 impressione), 'scaldasonno matrimoniale migliore' pos 42.5 (2 impressioni). La media pagina (11.14) deve quindi arrivare soprattutto da varianti anonimizzate non visibili singolarmente: segnale onesto e' che le query sul nome esatto della pagina (il suo stesso titolo) sono sorprendentemente deboli, da verificare se il titolo/H1 risponde davvero bene o se il contenuto va aggiornato (es. modelli piu' recenti, prezzi aggiornati)",
+   "stato": "trovata dalla sorveglianza GSC 24/12, da assegnare al Difensore: nessuna modifica fatta"
+  },
+  {
+   "pagina": "/riscaldamento/stufa-a-pellet-costi-incentivi-2026/",
+   "tipo": "spinta",
+   "data_rilevazione": "2026-12-24",
+   "origine": "sorveglianza GSC del 24/12 (striking distance: posizione 5-20, almeno 20 impressioni su 28gg). Pagina non modificata di recente (nessuna voce in modifiche.jsonl; gia' valutata il 21/12 per la ricerca 'quanto consuma una stufa a pellet', scartata perche' gia' coperta)",
+   "posizione_prima": "28gg (24/11-21/12): 0 clic, 45 impressioni, posizione media 18.68 (al limite superiore della fascia 5-20)",
+   "ricerca": "il cluster 'incentivi/bonus stufa a pellet 2026' e' il piu' debole e piu' visibile nei dati: 'bonus stufa a pellet 2026' pos 64 (2 impressioni), 'incentivi stufa a pellet 2026' pos 65.5 (2 impressioni), 'incentivi stufe a pellet 2026' pos 81.5 (2 impressioni), 'bonus stufe a pellet 2026' pos 78 (1 impressione), 'bonus stufa pellet 2026' pos 91 (1 impressione). Al contrario, le query sul costo puro vanno gia' bene ('costo stufa a pellet' pos 1). Da rinforzare la sezione incentivi 2026 (bonus/detrazioni specifiche per stufe a pellet), oggi probabilmente debole o non aggiornata rispetto a queste varianti",
+   "stato": "trovata dalla sorveglianza GSC 24/12, da assegnare al Difensore: nessuna modifica fatta"
+  },
+  {
+   "pagina": "/riscaldamento/quando-accendere-termosifoni-zone-climatiche/",
+   "tipo": "spinta",
+   "data_rilevazione": "2026-12-24",
+   "origine": "sorveglianza GSC del 24/12 (striking distance: posizione 5-20, almeno 20 impressioni su 28gg). Pagina non modificata di recente (nessuna voce in modifiche.jsonl)",
+   "posizione_prima": "28gg (24/11-21/12): 0 clic, 42 impressioni, posizione media 6.69. Traffico concentrato nei giorni 1-4/12 (es. 4/12: 15 impr pos5.8); da meta' dicembre nessun dato",
+   "ricerca": "solo 2 query sono visibili nei dati GSC filtrati per questa pagina ('esenzione' pos 4, 1 impressione; 'orari termosifoni centralizzati' pos 7, 1 impressione) e nessuna delle due e' il tema centrale della pagina: il resto delle 42 impressioni viene da varianti anonimizzate non visibili singolarmente (probabilmente 'quando accendere i termosifoni' per zona/citta'). Non si puo' indicare una ricerca esatta da coprire meglio senza inventare numeri: da ricontrollare quando i dati per query saranno piu' ricchi, o verificare manualmente quali zone climatiche/citta' la pagina copre meno bene",
+   "stato": "trovata dalla sorveglianza GSC 24/12, da assegnare al Difensore: nessuna modifica fatta"
   }
  ]
 }
