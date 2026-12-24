@@ -1,0 +1,19 @@
+{
+ "ricerca": "scaldacqua a gas istantaneo",
+ "data": "2026-12-24",
+ "origine": "candidata nuova del Cacciatore (riscaldamento)",
+ "top10": [
+  {"posizione": 1, "dominio": "climamarket.it", "titolo": "Scaldabagno a Gas Metano, GPL e da Esterno", "tipo": "ecommerce"},
+  {"posizione": 2, "dominio": "idrocrimart.it", "titolo": "Scaldabagni a gas istantanei", "tipo": "ecommerce"},
+  {"posizione": 3, "dominio": "amazon.it", "titolo": "Scaldabagno Gas", "tipo": "ecommerce enorme"},
+  {"posizione": 4, "dominio": "vaillant.it", "titolo": "Scaldabagno a gas istantanei per esterno e interno", "tipo": "marchio grande"},
+  {"posizione": 5, "dominio": "promoclima.it", "titolo": "Vendita Scaldabagni a Gas Online", "tipo": "ecommerce"},
+  {"posizione": 6, "dominio": "ariston.com", "titolo": "Scaldacqua istantanei", "tipo": "marchio grande"},
+  {"posizione": 7, "dominio": "tecnomat.it", "titolo": "Scaldabagni a Gas", "tipo": "ecommerce"},
+  {"posizione": 8, "dominio": "climatecstore.com", "titolo": "Scaldabagni a gas istantanei", "tipo": "ecommerce"},
+  {"posizione": 9, "dominio": "leroymerlin.it", "titolo": "Scaldabagni a gas", "tipo": "grande rivenditore"},
+  {"posizione": 10, "dominio": "idrotermicafutura.com", "titolo": "Scaldabagni a Gas Istantanei e ad Accumulo", "tipo": "ecommerce"}
+ ],
+ "punteggio_debolezza": 0,
+ "motivo": "SERP quasi interamente transazionale/ecommerce (negozi, Amazon, Leroy Merlin) con Vaillant e Ariston (marchi grandi) nei primi 5. Intento di ricerca transazionale (acquisto), non informativo: non c'e' un buco editoriale, e comunque il sito non pubblica link a negozi/shop. Scartata."
+}

@@ -244,6 +244,56 @@
    "copre": "la differenza tra lampeggio da ACCESA (sfarfallio, gia' trattato altrove) e lampeggio da SPENTA (corrente residua/spia nell'interruttore vs guasto reale), come distinguere il caso innocuo da un problema elettrico da far controllare, e se conviene sostituire interruttore o lampadina",
    "nostra_pagina": "/illuminazione/lampadina-led-lampeggia-da-spenta/",
    "stato": "pubblicata 23/12 (approvata dal Revisore al 2 giro), da sorvegliare"
+  },
+  {
+   "ricerca": "quanto consumano le lucine di natale",
+   "volume": 140,
+   "punteggio": 0,
+   "top": "heracomm.gruppohera.it (utility grande, Gruppo Hera, risponde gia' con un numero) in 1a, luminalpark.com (piccolo, 2019, vecchio) in 2a, 4box.it in 3a, agricolashop.it in 4a, altroconsumo.it (ente consumatori grande) in 5a; piu' facile.it (comparatore grande), immobiliare.it e geopop.it (grandi editoriali) nei primi 10",
+   "motivo_buco": "nessuno nonostante il momento stagionale perfetto (24/12): Hera, Altroconsumo, Facile.it, Immobiliare.it e Geopop occupano gran parte dei primi 10 con risposte gia' precise in euro/kWh",
+   "copre": "non applicabile: campo troppo presidiato",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 0, dominata da Hera/Altroconsumo/Facile.it/Geopop)"
+  },
+  {
+   "ricerca": "termosifoni non scaldano bene",
+   "volume": 40,
+   "punteggio": 1,
+   "top": "ricambipercaldaie.it (blog specializzato, risponde bene) in 1a, leroymerlin.it (grande rivenditore) in 2a, energialternativa.info (forum, 2019, vecchio) in 3a, bluenergygroup.it (piccolo) in 5a, mdclima.it ('7 cause e soluzioni', completo) in 6a",
+   "motivo_buco": "nessuno forte: Leroy Merlin nei primi 5 pesa quanto il forum vecchio, e il primo risultato gia' risponde bene; mdclima.it copre il tema in modo esaustivo poco dopo",
+   "copre": "non applicabile: tema gia' ben coperto da blog specializzati",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 1, sotto soglia)"
+  },
+  {
+   "ricerca": "scaldacqua a gas istantaneo",
+   "volume": 50,
+   "punteggio": 0,
+   "top": "quasi tutta la SERP e' ecommerce (climamarket.it, idrocrimart.it, amazon.it, promoclima.it, tecnomat.it, leroymerlin.it...) con vaillant.it e ariston.com (marchi grandi) nei primi 10",
+   "motivo_buco": "nessuno: intento di ricerca transazionale (acquisto), non informativo; il sito non pubblica link a negozi",
+   "copre": "non applicabile: intento transazionale, fuori policy editoriale (no shop link)",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 0, intento transazionale/ecommerce)"
+  },
+  {
+   "ricerca": "riscaldamento a pavimento elettrico consumo",
+   "volume": 30,
+   "punteggio": 7,
+   "top": "energit.it (comparatore, 18/10/2024, dato poco chiaro/'10-20 Wh al giorno') in 1a, energreengate.com (piccolo) in 2a, forum.edilclima.it (forum, 26/10/2024) in 3a, nwgenergia.it (comparatore) in 4a, innovasol.it (piccolo, 2021, vecchio) in 5a",
+   "motivo_buco": "punteggio alto (forum + 2 pagine vecchie nei primi 5, primo risultato con dato poco chiaro, nessun grande marchio/utility nei primi 5) MA gia' coperto dalla nostra pagina esistente con un conto preciso in euro",
+   "copre": "gia' coperto: vedi nostra_pagina",
+   "nostra_pagina": "/riscaldamento/riscaldamento-a-pavimento-costi-consumi/ (sezione 'Quanto si risparmia davvero': impianto elettrico per tutta la casa circa 3.200 euro/anno, conviene solo su piccole superfici)",
+   "stato": "scartata (punteggio 7, ma gia' coperta dalla nostra pagina: nessuna pagina nuova necessaria; da verificare con la Sorvegliante il posizionamento su questa query esatta)"
+  },
+  {
+   "ricerca": "controllo fumi caldaia obbligatorio",
+   "volume": 70,
+   "punteggio": 0,
+   "top": "eniplenitude.com (utility enorme, Eni) in 1a, vivienergia.it (comparatore) in 2a, innovasol.it (piccolo, 2023, vecchio) in 3a, bosch-homecomfort.com (marchio grande) in 4a, servizicrm.comune.milano.it (ente pubblico) in 5a",
+   "motivo_buco": "nessuno: Eniplenitude e Bosch (molto grandi) nei primi 5 oltre a un ente pubblico, e il primo risultato risponde gia' bene",
+   "copre": "non applicabile: campo presidiato da Eni/Bosch/ente pubblico",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 0, dominata da Eniplenitude/Bosch)"
   }
  ],
  "difese": [
@@ -301,7 +351,8 @@
    "posizione_prima": "non disponibile (non e' stato controllato il posizionamento GSC per questa query)",
    "chi_ci_supera": "SERP dominata da forum tecnici (6 dei primi 10: un post anonimo, energeticambiente.it 2023, cercaenergia.forumcommunity.net, un altro post anonimo, forum.edilclima.it 2014, forumelettrico.it 2023) con pareri discordi su climatica e dimensionamento; nessun grande marchio nei primi 5 (vedi seo-squadra/serp_storia/2026-12-23_pompa-di-calore-non-modula-1-kw-costante.json)",
    "causa_probabile": "ATTENZIONE MISMATCH: la nostra pagina e' una guida all'acquisto (modelli alta temperatura, costi, risparmio per chi collega una pompa di calore ai termosifoni) e non tratta modulazione, climatica o diagnosi di funzionamento con fancoil. Il Difensore deve valutare se questo e' davvero il punto giusto da rinforzare o se la cosa migliore e' lasciar perdere (il tema 'pompa di calore non modula' e' tecnico/da installatore, lontano dal taglio editoriale 'quanto si risparmia' del resto del sito). Stesso cluster tematico della domanda forum 'pompa di calore arresto controllato pendolamento mandata' (edilclima, raccolta 2026-12-22, ancora 'da valutare'), mappata sulla stessa pagina: valutarle insieme",
-   "stato": "trovata dal Cacciatore 23/12, da assegnare al Difensore (con dubbio esplicito sul fit editoriale): nessuna modifica ancora fatta"
+   "aggiornamento_24_12": "Valutata anche la seconda domanda dello stesso cluster ('pompa di calore arresto controllato pendolamento mandata', forum.edilclima.it, raccolta 22/12, nessuna risposta concorde sulla causa: sovradimensionamento, dispersioni o abitudini d'uso). SERP (seo-squadra/serp_storia/2026-12-24_pompa-di-calore-arresto-controllato-pendolamento-mandata.json) conferma lo stesso buco: punteggio 8 (un forum vecchio + tre manuali tecnici di produttori esteri nei primi 5, nessun grande marchio consumer-friendly, primo risultato poco chiaro). GIUDIZIO SUL FIT EDITORIALE (richiesto esplicitamente): entrambe le domande (arresto controllato/pendolamento mandata, modulazione 1 kW costante) sono questioni di COMMISSIONING/regolazione impianto (curva climatica, cicli brevi del compressore, dimensionamento) che richiedono competenza da termotecnico per dare una risposta corretta: scriverne in dettaglio sul nostro sito, taglio 'quanto si risparmia' per chi deve ancora scegliere/non e' installatore, rischia di dare consigli tecnici sbagliati o pericolosi (es. su temperature di mandata, cicli di sbrinamento) senza la qualifica per farlo. CONSIGLIO: non trasformare questo in una sezione tecnica approfondita sulla pagina esistente. Si puo' aggiungere al massimo un paragrafo breve e ad alto livello (es. 'se la pompa di calore si accende e spegne spesso o assorbe potenza costante senza modulare, il problema e' quasi sempre la regolazione fatta dall'installatore - curva climatica o dimensionamento - non il modello scelto: chiedere all'installatore di verificare la curva climatica'), che resta nell'ambito di competenza del sito (perche' consuma di piu' = costa di piu') senza addentrarsi in diagnosi tecnica. Lasciare la decisione finale al Difensore, ma la mia raccomandazione e' un rinforzo minimo, non una nuova sezione tecnica.",
+   "stato": "trovata dal Cacciatore 23/12, aggiornata 24/12 con la seconda domanda dello stesso cluster: da assegnare al Difensore (con dubbio esplicito sul fit editoriale, raccomandazione: rinforzo minimo o lasciar perdere, non approfondimento tecnico): nessuna modifica ancora fatta"
   },
   {
    "pagina": "/riscaldamento/scaldabagno-a-pompa-di-calore/",
@@ -357,6 +408,24 @@
    "posizione_prima": "28gg (24/11-21/12): 0 clic, 42 impressioni, posizione media 6.69. Traffico concentrato nei giorni 1-4/12 (es. 4/12: 15 impr pos5.8); da meta' dicembre nessun dato",
    "ricerca": "solo 2 query sono visibili nei dati GSC filtrati per questa pagina ('esenzione' pos 4, 1 impressione; 'orari termosifoni centralizzati' pos 7, 1 impressione) e nessuna delle due e' il tema centrale della pagina: il resto delle 42 impressioni viene da varianti anonimizzate non visibili singolarmente (probabilmente 'quando accendere i termosifoni' per zona/citta'). Non si puo' indicare una ricerca esatta da coprire meglio senza inventare numeri: da ricontrollare quando i dati per query saranno piu' ricchi, o verificare manualmente quali zone climatiche/citta' la pagina copre meno bene",
    "stato": "trovata dalla sorveglianza GSC 24/12, da assegnare al Difensore: nessuna modifica fatta"
+  },
+  {
+   "pagina": "/incentivi/incentivi-pompe-di-calore-2026/",
+   "ricerca": "conto termico 3.0 fotovoltaico pompa di calore ibrido (domanda forum, forum.edilclima.it, raccolta 2026-12-22)",
+   "data_rilevazione": "2026-12-24",
+   "origine": "domanda forum (domande_forum.json, raccolta 2026-12-22): il fotovoltaico aggiunto a una pompa di calore ibrida, senza rimuovere la caldaia, e' ammesso al Conto Termico 3.0?",
+   "chi_ci_supera": "SERP in realta' gia' ben presidiata (punteggio 0, vedi seo-squadra/serp_storia/2026-12-24_conto-termico-3-0-fotovoltaico-pompa-di-calore-ibrido.json): gse.it (ente pubblico) in 1a e 10a, viessmann.it in 2a, riello.it in 4a, enel.it in 7a. Due risultati (naturalnzeb.it 3a, eco-bonus.it 5a) rispondono gia' in modo convergente: il fotovoltaico NON e' ammesso come intervento trainante/abbinato a un sistema ibrido (pompa di calore + caldaia a gas).",
+   "causa_probabile": "Non e' un buco di mercato (il mercato esterno risponde gia' bene), ma e' un buco nella NOSTRA pagina: /incentivi/incentivi-pompe-di-calore-2026/ spiega Ecobonus e Conto Termico per la pompa di calore e dice che 'restano ammessi i sistemi ibridi' per l'Ecobonus, ma non tratta affatto il caso del fotovoltaico aggiunto a un impianto ibrido esistente nel Conto Termico 3.0. PRIORITA' BASSA: visto che la SERP esterna e' gia' satura e risponde bene, questo non e' urgente; e' un rinforzo minore, utile solo per intercettare chi cerca gia' sulla nostra pagina. Verificare con fonte ufficiale GSE prima di scrivere qualunque numero o regola (non inventare): i due risultati trovati (naturalnzeb.it, eco-bonus.it) sono editoriali di terzi, da controllare sul testo ufficiale del Conto Termico 3.0 prima di darli per certi.",
+   "stato": "trovata dal Cacciatore 24/12, da assegnare al Difensore (priorita' bassa, verificare fonte GSE prima di scrivere): nessuna modifica fatta"
+  },
+  {
+   "pagina": "/fotovoltaico/fotovoltaico-accumulo-pompa-di-calore/",
+   "ricerca": "obbligo fotovoltaico nuova pompa di calore d.lgs 5/2026 (domanda forum, forum.edilclima.it, raccolta 2026-12-22)",
+   "data_rilevazione": "2026-12-24",
+   "origine": "domanda forum (domande_forum.json, raccolta 2026-12-22): sostituendo la caldaia con una pompa di calore scatta l'obbligo di rinnovabili del D.lgs. 5/2026? La potenza della pompa conta o serve il fotovoltaico?",
+   "chi_ci_supera": "SERP molto presidiata e aggiornata (punteggio 0, vedi seo-squadra/serp_storia/2026-12-24_obbligo-fotovoltaico-nuova-pompa-di-calore-dlgs-5-2026.json): biblus.acca.it (portale tecnico enorme, aggiornato a 8 giorni fa) risponde gia' in modo diretto, robur.com (marchio) in 2a, tutti gli altri risultati nei primi 10 sono editoriali 2026 aggiornati, nessun forum ne' pagina vecchia.",
+   "causa_probabile": "ATTENZIONE MISMATCH, come per altre voci simili: la nostra pagina /fotovoltaico/fotovoltaico-accumulo-pompa-di-calore/ tratta il coordinamento tra un impianto fotovoltaico e una pompa di calore GIA' INSTALLATI (centraline di gestione carichi, autoconsumo), un argomento completamente diverso dalla domanda (obbligo normativo D.Lgs 5/2026 quando si installa una pompa di calore nuova). Nessuna sezione della pagina attuale risponde alla domanda. Il Difensore deve valutare se: (a) aggiungere una sezione dedicata all'obbligo normativo su questa pagina (rischio: argomento normativo/legale che cambia spesso, serve verificare le fonti ufficiali con cura), oppure (b) lasciar perdere, visto che il mercato esterno (biblus.acca.it in testa) risponde gia' in modo autorevole e aggiornato e il nostro vantaggio competitivo sarebbe minimo.",
+   "stato": "trovata dal Cacciatore 24/12, da assegnare al Difensore (con dubbio esplicito sul fit editoriale e sulla convenienza, vista la SERP gia' molto forte): nessuna modifica fatta"
   }
  ]
 }

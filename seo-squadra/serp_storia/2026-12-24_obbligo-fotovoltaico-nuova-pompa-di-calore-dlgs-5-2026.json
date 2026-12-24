@@ -1,0 +1,19 @@
+{
+ "ricerca": "obbligo fotovoltaico nuova pompa di calore d.lgs 5/2026",
+ "data": "2026-12-24",
+ "origine": "domanda forum (domande_forum.json, raccolta 2026-12-22, forum.edilclima.it)",
+ "top10": [
+  {"posizione": 1, "dominio": "biblus.acca.it", "titolo": "Come cambiano le quote di integrazione FER negli edifici", "tipo": "portale tecnico edilizia molto grande, recente (8 giorni fa)"},
+  {"posizione": 2, "dominio": "robur.com", "titolo": "RED III e D.Lgs. 5/2026: novità per edifici, impianti e FER", "tipo": "marchio produttore (16/4/2026)"},
+  {"posizione": 3, "dominio": "one4green.it", "titolo": "Obbligo fotovoltaico nuove costruzioni 2026", "tipo": "editoriale specializzato (20/5/2026)"},
+  {"posizione": 4, "dominio": "rivaingegnere.it", "titolo": "RED III e Fotovoltaico Obbligatorio 2026: Cosa Cambia", "tipo": "editoriale tecnico, chiarisce un equivoco diffuso"},
+  {"posizione": 5, "dominio": "distrettocasa.com", "titolo": "Obbligo fotovoltaico 2026: cosa cambia per le nuove costruzioni", "tipo": "editoriale (11/8/2026)"},
+  {"posizione": 6, "dominio": "farelettric.it", "titolo": "Bonus caldaia 2026: dal 3 agosto 2026 scattano nuovi obblighi", "tipo": "editoriale (3/8/2026)"},
+  {"posizione": 7, "dominio": "edotto.com", "titolo": "Rinnovabili negli edifici, nuovi obblighi dal 3 agosto 2026", "tipo": "testata (3/8/2026)"},
+  {"posizione": 8, "dominio": "energiasolaresrl.com", "titolo": "Obbligo Fotovoltaico 2026: Guida al D.Lgs. 5/2026", "tipo": "editoriale installatore (6/6/2026)"},
+  {"posizione": 9, "dominio": "arkistudio.info", "titolo": "D.Lgs. 5/2026 e rinnovabili negli edifici", "tipo": "editoriale tecnico (29/7/2026)"},
+  {"posizione": 10, "dominio": "anit.it", "titolo": "DLgs 9 gennaio 2026, n.5", "tipo": "associazione tecnica di settore (20/1/2026)"}
+ ],
+ "punteggio_debolezza": 0,
+ "motivo": "Campo molto presidiato e aggiornato: biblus.acca.it (portale tecnico enorme) risponde già in modo diretto e recentissimo (8 giorni fa) proprio sull'estensione dell'obbligo alla ristrutturazione dell'impianto termico; robur.com (marchio) in 2a; tutti gli altri risultati nei primi 10 sono editoriali specializzati del 2026, nessuno vecchio, nessun forum. Scartata come nuova pagina. La nostra pagina fotovoltaico-accumulo-pompa-di-calore tratta un argomento diverso (coordinamento FV+PDC esistenti per autoconsumo, non l'obbligo normativo D.Lgs 5/2026): vedi backlog.json sezione difese per il mismatch."
+}

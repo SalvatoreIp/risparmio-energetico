@@ -1,0 +1,19 @@
+{
+ "ricerca": "quanto consumano le lucine di natale",
+ "data": "2026-12-24",
+ "origine": "candidata nuova del Cacciatore, stagionale (picco dicembre)",
+ "top10": [
+  {"posizione": 1, "dominio": "heracomm.gruppohera.it", "titolo": "Quanto consumano le luci di Natale? Consumi e risparmio", "tipo": "utility grande (Gruppo Hera), risponde con un numero (15 kWh, 7,5 euro)"},
+  {"posizione": 2, "dominio": "luminalpark.com", "titolo": "Quanto consumano le luci natalizie?", "tipo": "ecommerce/editoriale piccolo (12/9/2019, vecchio)"},
+  {"posizione": 3, "dominio": "4box.it", "titolo": "Quanto consumano le luci di Natale", "tipo": "editoriale piccolo (5/12/2025)"},
+  {"posizione": 4, "dominio": "agricolashop.it", "titolo": "Quanto costa tenere acceso l'albero di Natale?", "tipo": "ecommerce piccolo"},
+  {"posizione": 5, "dominio": "altroconsumo.it", "titolo": "Luci di Natale sicure: come sceglierle e quanto consumano", "tipo": "ente consumatori molto grande (2/12/2026)"},
+  {"posizione": 6, "dominio": "facile.it", "titolo": "Quanto consumano le luci di Natale? I vari tipi di lampadine", "tipo": "comparatore grande (28/2/2023)"},
+  {"posizione": 7, "dominio": "immobiliare.it", "titolo": "Quanto consumano le luci di Natale e come risparmiare", "tipo": "portale grande (9/12/2026)"},
+  {"posizione": 8, "dominio": "energit.it", "titolo": "Quanto consumano le luci di Natale?", "tipo": "comparatore (27/11/2023)"},
+  {"posizione": 9, "dominio": null, "titolo": "Lasci le lucine di Natale accese tutta la notte?", "tipo": "video breve"},
+  {"posizione": 10, "dominio": "geopop.it", "titolo": "Quanto consumano le luci di Natale a LED", "tipo": "editoriale grande/divulgativo (9/12/2026)"}
+ ],
+ "punteggio_debolezza": 0,
+ "motivo": "Nonostante il momento stagionale perfetto (oggi 24/12), il campo e' saturo: Hera (utility enorme) risponde gia' bene in 1a posizione con un conto preciso, Altroconsumo (ente consumatori) in 5a, Facile.it (comparatore grande) in 6a, Immobiliare.it e Geopop (grandi editoriali) in 7a e 10a. Solo 1 pagina vecchia (luminalpark.com 2019). Scartata, nessuna pagina nostra sul tema."
+}

@@ -1,0 +1,20 @@
+{
+ "ricerca": "pompa di calore arresto controllato pendolamento mandata",
+ "data": "2026-12-24",
+ "origine": "domanda forum (domande_forum.json, raccolta 2026-12-22, forum.edilclima.it)",
+ "top10": [
+  {"posizione": 1, "dominio": "energeticambiente.it", "titolo": "Impostazione circolatore PDC e andamento mandata/ritorno", "tipo": "forum (2020)"},
+  {"posizione": 2, "dominio": "carlomariamozza.com", "titolo": "Come regolare la pompa di calore: mandata e cicli brevi", "tipo": "blog, recente (14/12/2026)"},
+  {"posizione": 3, "dominio": "weishaupt.be", "titolo": "Manager della pompa di calore WPM 6.0", "tipo": "manuale tecnico produttore, sito belga"},
+  {"posizione": 4, "dominio": "technibel.com", "titolo": "F GB I E D P", "tipo": "manuale multilingua produttore francese"},
+  {"posizione": 5, "dominio": "ta.co.at", "titolo": "UVR 1611", "tipo": "manuale controllore, sito austriaco"},
+  {"posizione": 6, "dominio": "lavorincasa.it", "titolo": "Perché la pompa di calore si spegne dopo pochi minuti", "tipo": "editoriale, recente (8/12/2026)"},
+  {"posizione": 7, "dominio": "templari.com", "titolo": "Pompa di calore sempre accesa: perché non va spenta", "tipo": "blog (20/10/2026)"},
+  {"posizione": 8, "dominio": "riello.it", "titolo": "Problemi comuni delle pompe di calore e soluzioni efficaci", "tipo": "marchio grande (26/2/2025)"},
+  {"posizione": 9, "dominio": "ingenio-web.it", "titolo": "Le pompe di calore e la termoregolazione", "tipo": "portale tecnico (3/3/2022, vecchio)"},
+  {"posizione": 10, "dominio": "vaillant.it", "titolo": "Pompe di calore: problemi comuni, soluzioni e manutenzione", "tipo": "marchio grande"}
+ ],
+ "punteggio_debolezza": 8,
+ "motivo": "1 forum nei primi 5 (energeticambiente.it, 2020, vecchio) + 3 manuali tecnici di produttori esteri nei primi 5 (weishaupt.be Belgio, technibel.com Francia, ta.co.at Austria: tutti PDF/pagine manuale, non editoriali per consumatori) + il primo risultato (il forum) non risponde in modo chiaro al fenomeno descritto (arresto controllato per pendolamento mandata). Nessun grande marchio consumer-friendly nei primi 5 (Riello e Vaillant arrivano solo in 8a e 10a). Stesso cluster tematico della domanda 'pompa di calore non modula 1 kW costante' gia' valutata il 23/12 sulla stessa pagina nostra.",
+ "nostra_pagina": "/riscaldamento/pompa-di-calore-per-termosifoni/ (guida all'acquisto, non tratta modulazione/climatica/pendolamento: vedi backlog.json sezione difese per il giudizio di fit editoriale)"
+}

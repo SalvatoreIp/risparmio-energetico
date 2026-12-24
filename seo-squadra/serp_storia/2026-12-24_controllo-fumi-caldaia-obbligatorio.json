@@ -1,0 +1,19 @@
+{
+ "ricerca": "controllo fumi caldaia obbligatorio",
+ "data": "2026-12-24",
+ "origine": "candidata nuova del Cacciatore (riscaldamento/manutenzione)",
+ "top10": [
+  {"posizione": 1, "dominio": "eniplenitude.com", "titolo": "La manutenzione e il controllo obbligatorio della caldaia", "tipo": "utility enorme (Eni)"},
+  {"posizione": 2, "dominio": "vivienergia.it", "titolo": "Manutenzione caldaia: a chi spetta, obbligo e costi", "tipo": "comparatore"},
+  {"posizione": 3, "dominio": "innovasol.it", "titolo": "Controllo Fumi Caldaia: guida aggiornata 2026", "tipo": "editoriale piccolo (19/4/2023, vecchio)"},
+  {"posizione": 4, "dominio": "bosch-homecomfort.com", "titolo": "Manutenzione caldaia, quando e chi deve farla?", "tipo": "marchio grande"},
+  {"posizione": 5, "dominio": "servizicrm.comune.milano.it", "titolo": "Controlli e manutenzione impianti riscaldamento", "tipo": "ente pubblico (Comune di Milano), autorevole"},
+  {"posizione": 6, "dominio": "verti.it", "titolo": "Revisione caldaia: ogni quanto si fa, regole e Faq", "tipo": "assicurazione grande (18/6/2025)"},
+  {"posizione": 7, "dominio": null, "titolo": "Lo sapevi che la revisione della caldaia è obbligatoria", "tipo": "snippet/video"},
+  {"posizione": 8, "dominio": "berettaclima.it", "titolo": "Revisione della caldaia: è obbligatoria? Ogni quanto farla?", "tipo": "marchio grande (29/1/2025)"},
+  {"posizione": 9, "dominio": "accendilucegas.it", "titolo": "Manutenzione caldaia obbligatoria e ordinaria: cosa sapere", "tipo": "comparatore (5/10/2022)"},
+  {"posizione": 10, "dominio": "servi-tec.it", "titolo": "FAQ - SERVI-TEC centro assistenza caldaie e climatizzatori", "tipo": "centro assistenza piccolo"}
+ ],
+ "punteggio_debolezza": 0,
+ "motivo": "Campo presidiato: Eniplenitude (utility enorme, Eni) in 1a, Bosch in 4a, un ente pubblico (Comune di Milano) in 5a. Il primo risultato risponde gia' bene. Un solo punto debole (innovasol.it, 2023, vecchio, in 3a). Scartata, nessuna pagina nostra sul tema."
+}

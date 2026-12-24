@@ -22,3 +22,7 @@
 {"data": "2026-12-23", "n": 50.0, "motivo": "get_backlinks_overview dominio, domanda di Salvatore 23/12 sera (stima)"}
 {"data": "2026-12-24", "n": 3.0, "motivo": "difensore: SERP scaldasonno imetec si accende non scalda"}
 {"data": "2026-12-24", "n": 13.0, "motivo": "difensore: 6 scrape (plcforum, FB elettricisti, 4 pagine support Imetec)"}
+{"data": "2026-12-24", "n": 9.0, "motivo": "Cacciatore 24/12: get_serp_results 3 domande forum (pendolamento mandata, conto termico 3.0 FV ibrido, obbligo FV dlgs 5/2026) - creditsCharged reale"}
+{"data": "2026-12-24", "n": 13.0, "motivo": "Cacciatore 24/12: get_keyword_metrics 3 round su domande forum + candidate nuove (26 parole totali, in gran parte senza dati) - stima"}
+{"data": "2026-12-24", "n": 12.0, "motivo": "Cacciatore 24/12: get_serp_results bulk 4 candidate nuove (lucine di natale, termosifoni non scaldano, scaldacqua gas istantaneo, pavimento elettrico) - creditsCharged reale"}
+{"data": "2026-12-24", "n": 3.0, "motivo": "Cacciatore 24/12: get_serp_results controllo fumi caldaia obbligatorio - creditsCharged reale"}

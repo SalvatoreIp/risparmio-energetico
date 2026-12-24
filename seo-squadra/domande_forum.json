@@ -108,7 +108,7 @@
    "anno": "2026",
    "perche_debole": "Chi risponde non è d'accordo sulla causa: sovradimensionamento, dispersioni o abitudini d'uso. Si discute se tornare a 50 °C. Il centro assistenza ha dato un parere diverso.",
    "nostra_pagina": "/riscaldamento/pompa-di-calore-per-termosifoni/",
-   "stato": "da valutare"
+   "stato": "valutata 24/12 - SERP debole (punteggio 8: forum vecchio + 3 manuali tecnici esteri nei primi 5, primo risultato non risponde) ma stesso mismatch gia' segnalato il 23/12 per 'pompa di calore non modula 1 kW costante': informazione AGGIUNTA alla difesa gia' esistente in backlog.json per /riscaldamento/pompa-di-calore-per-termosifoni/ (non creata una seconda voce duplicata)"
   },
   {
    "raccolta": "2026-12-22",
@@ -119,7 +119,7 @@
    "anno": "2026",
    "perche_debole": "Una risposta dice che l'add-on bivalente è ammesso. Un'altra dice che gli impianti ibridi sono esclusi, citando il GSE. Il motivo della regola resta poco chiaro.",
    "nostra_pagina": "/incentivi/incentivi-pompe-di-calore-2026/",
-   "stato": "da valutare"
+   "stato": "valutata 24/12 - SERP in realta' gia' ben presidiata e convergente (punteggio 0: GSE/Viessmann/Riello nei primi 5, e due risultati rispondono gia' chiaramente che il fotovoltaico non e' ammesso come intervento trainante su un sistema ibrido), ma la nostra pagina non tratta affatto questo caso specifico: difesa aggiunta in backlog.json (rinforzo minore, priorita' bassa visto che il mercato esterno risponde gia' bene)"
   },
   {
    "raccolta": "2026-12-22",
@@ -130,7 +130,7 @@
    "anno": "2026",
    "perche_debole": "Non c'è accordo sul fatto che la sola sostituzione del generatore faccia scattare l'obbligo. Il caso di un edificio senza impianti non è chiarito. A ottobre 2026 il dubbio era ancora aperto.",
    "nostra_pagina": "/fotovoltaico/fotovoltaico-accumulo-pompa-di-calore/",
-   "stato": "da valutare"
+   "stato": "valutata 24/12 - SERP gia' ben presidiata e aggiornata (punteggio 0: biblus.acca.it molto autorevole e recentissimo, robur.com, nessun forum/pagina vecchia), ma la nostra pagina tratta un argomento del tutto diverso (coordinamento FV+PDC esistenti, non l'obbligo normativo): MISMATCH, difesa aggiunta in backlog.json per decidere se rinforzare o lasciar perdere"
   },
   {
    "raccolta": "2026-12-22",

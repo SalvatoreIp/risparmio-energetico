@@ -1,0 +1,19 @@
+{
+ "ricerca": "termosifoni non scaldano bene",
+ "data": "2026-12-24",
+ "origine": "candidata nuova del Cacciatore (riscaldamento)",
+ "top10": [
+  {"posizione": 1, "dominio": "ricambipercaldaie.it", "titolo": "Termosifoni non scaldano: perché accade e come risolvere", "tipo": "blog specializzato ricambi, risponde (bassa pressione, aria)"},
+  {"posizione": 2, "dominio": "leroymerlin.it", "titolo": "La caldaia funziona, ma i termosifoni non si scaldano", "tipo": "grande rivenditore (20/12/2022)"},
+  {"posizione": 3, "dominio": "energialternativa.info", "titolo": "un solo termosifone che non scalda (spurgo fatto)", "tipo": "forum (8/2/2019, vecchio)"},
+  {"posizione": 4, "dominio": null, "titolo": "Se i tuoi termosifoni non scaldano bene, il problema è l'aria", "tipo": "video breve"},
+  {"posizione": 5, "dominio": "bluenergygroup.it", "titolo": "Termosifone non scalda o è freddo: cosa sta succedendo", "tipo": "blog piccolo (4/6/2020)"},
+  {"posizione": 6, "dominio": "mdclima.it", "titolo": "Termosifoni che non scaldano: 7 cause e soluzioni", "tipo": "editoriale specializzato, completo"},
+  {"posizione": 7, "dominio": null, "titolo": "TERMOSIFONE NON SCALDA? Come SFIATARE", "tipo": "video YouTube"},
+  {"posizione": 8, "dominio": null, "titolo": "Se il mio termosifone non scalda cosa fare", "tipo": "snippet/video"},
+  {"posizione": 9, "dominio": "vivienergia.it", "titolo": "La caldaia funziona ma i termosifoni non si scaldano", "tipo": "comparatore"},
+  {"posizione": 10, "dominio": null, "titolo": "TERMOSIFONE FREDDO, NON SCALDA", "tipo": "video"}
+ ],
+ "punteggio_debolezza": 1,
+ "motivo": "Punteggio basso: Leroy Merlin (grande rivenditore specializzato) in 2a (-2), un forum vecchio in 3a (+2 forum +1 vecchio), ma il primo risultato (ricambipercaldaie.it) risponde gia' in modo chiaro e completo, e mdclima.it in 6a copre '7 cause e soluzioni' in modo esaustivo. Tema gia' ben presidiato da blog specializzati in ricambi/climatizzazione. Scartata, sotto soglia."
+}

@@ -1,0 +1,20 @@
+{
+ "ricerca": "riscaldamento a pavimento elettrico consumo",
+ "data": "2026-12-24",
+ "origine": "candidata nuova del Cacciatore (riscaldamento)",
+ "top10": [
+  {"posizione": 1, "dominio": "energit.it", "titolo": "Quanto consuma un riscaldamento a pavimento?", "tipo": "comparatore (18/10/2024, vecchio); riporta '10-20 Wh al giorno' per 100 mq, unita' di misura sospetta/poco chiara"},
+  {"posizione": 2, "dominio": "energreengate.com", "titolo": "Riscaldamento elettrico a pavimento", "tipo": "editoriale piccolo con esempio dettagliato"},
+  {"posizione": 3, "dominio": "forum.edilclima.it", "titolo": "Impianto radiante elettrico", "tipo": "forum (26/10/2024)"},
+  {"posizione": 4, "dominio": "nwgenergia.it", "titolo": "Riscaldamento elettrico a pavimento: consumi", "tipo": "comparatore"},
+  {"posizione": 5, "dominio": "innovasol.it", "titolo": "Riscaldamento a pavimento elettrico: guida completa 2026", "tipo": "editoriale piccolo (28/9/2021, vecchio)"},
+  {"posizione": 6, "dominio": "deentra.io", "titolo": "Riscaldamento elettrico: consumi, costi e modelli 100 mq", "tipo": "editoriale (3/5/2026)"},
+  {"posizione": 7, "dominio": "warmset.it", "titolo": "Riscaldamento elettrico a basso consumo", "tipo": "ecommerce/simulatore"},
+  {"posizione": 8, "dominio": null, "titolo": "Riscaldamento elettrico a pavimento (r/istrutturare)", "tipo": "forum reddit"},
+  {"posizione": 9, "dominio": "arredamento.it", "titolo": "Riscaldamento a pavimento e consumi", "tipo": "forum"},
+  {"posizione": 10, "dominio": "riscaldamentoelettrico.it", "titolo": "Il riscaldamento elettrico consuma davvero troppo?", "tipo": "editoriale piccolo"}
+ ],
+ "punteggio_debolezza": 7,
+ "motivo": "Punteggio alto (forum.edilclima.it nei primi 5 vecchio +2+1, innovasol.it vecchio +1, primo risultato energit.it con dato dubbio/poco chiaro +2, nessun grande marchio o utility nei primi 5), MA la nostra pagina gia' pubblicata copre questo esatto tema con un conto in euro chiaro (riscaldamento-a-pavimento-costi-consumi.md: 'impianto elettrico per tutta la casa non conviene... circa 3.200 euro/anno... conviene solo su piccole superfici'): non serve una pagina nuova. Da verificare con la Sorvegliante se la nostra pagina si posiziona bene per questa query esatta.",
+ "nostra_pagina": "/riscaldamento/riscaldamento-a-pavimento-costi-consumi/ (gia' copre bene il caso elettrico standalone con calcolo in euro)"
+}

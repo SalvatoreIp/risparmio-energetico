@@ -1,0 +1,19 @@
+{
+ "ricerca": "conto termico 3.0 fotovoltaico pompa di calore ibrido",
+ "data": "2026-12-24",
+ "origine": "domanda forum (domande_forum.json, raccolta 2026-12-22, forum.edilclima.it)",
+ "top10": [
+  {"posizione": 1, "dominio": "gse.it", "titolo": "Tipologie di interventi ammessi e incentivabili Conto Termico", "tipo": "ente pubblico (GSE), autorevole"},
+  {"posizione": 2, "dominio": "viessmann.it", "titolo": "Conto Termico 3.0: Guida Completa e Novità 2027", "tipo": "marchio grande"},
+  {"posizione": 3, "dominio": "naturalnzeb.it", "titolo": "Fotovoltaico nel Conto Termico 3.0: Guida Completa [2026]", "tipo": "editoriale specializzato, risponde chiaramente (niente sistemi ibridi, FV mai ammesso con caldaia a gas/biomassa)"},
+  {"posizione": 4, "dominio": "riello.it", "titolo": "Sistemi ibridi e pompe di calore: come sfruttare il Conto Termico", "tipo": "marchio grande (10/2/2026)"},
+  {"posizione": 5, "dominio": "eco-bonus.it", "titolo": "Fotovoltaico con Conto Termico 3.0: quando conviene e quando no", "tipo": "editoriale, risponde (abbinamento sistema ibrido non ammesso come intervento trainante)"},
+  {"posizione": 6, "dominio": "unoenergy.it", "titolo": "Pompa di calore ibrida con conto termico 3.0", "tipo": "editoriale installatore"},
+  {"posizione": 7, "dominio": "enel.it", "titolo": "Conto Termico 3.0: guida all'accesso e interventi ammessi", "tipo": "utility enorme"},
+  {"posizione": 8, "dominio": "veneco.it", "titolo": "Conto Termico 3.0: incentivi anche per impianti fotovoltaici", "tipo": "editoriale installatore (3/9/2025)"},
+  {"posizione": 9, "dominio": "fondital.com", "titolo": "Conto Termico 3.0", "tipo": "marchio produttore"},
+  {"posizione": 10, "dominio": "gse.it", "titolo": "Incentivi Conto Termico 3.0 | Percentuali, massimali e durata", "tipo": "ente pubblico (GSE)"}
+ ],
+ "punteggio_debolezza": 0,
+ "motivo": "Campo presidiato: GSE (ente pubblico) in 1a e 10a, Viessmann e Riello (marchi grandi) in 2a e 4a, Enel in 7a. Inoltre la domanda ha già risposte convergenti e recenti nei primi 5 (naturalnzeb.it e eco-bonus.it: il fotovoltaico aggiunto a un sistema ibrido con caldaia non e' ammesso come intervento trainante/abbinato). Nessun segnale di debolezza: scartata come nuova pagina, ma la nostra pagina incentivi-pompe-di-calore-2026 non tratta questo caso specifico (vedi backlog.json sezione difese)."
+}
