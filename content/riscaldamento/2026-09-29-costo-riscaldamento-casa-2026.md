@@ -78,6 +78,8 @@ Il risparmio annuo conta, ma va confrontato con quanto costa il cambio. Tre casi
 - le [valvole termostatiche](/smart-home/valvole-termostatiche-smart-2026/) sui radiatori permettono di scaldare meno le camere;
 - nelle case più vecchie cambiare gli infissi riduce le dispersioni in modo stabile, con il [bonus infissi 2026](/incentivi/bonus-infissi-2026/).
 
+<p class="prezzi-oggi"><strong>Prezzi di oggi su Amazon:</strong> <a href="https://www.amazon.it/s?k=termostato+smart+wifi+caldaia" rel="nofollow noopener" target="_blank">termostati smart</a> · <a href="https://www.amazon.it/s?k=valvole+termostatiche+smart+termosifoni" rel="nofollow noopener" target="_blank">valvole termostatiche smart</a>. Il link apre la ricerca; non riceviamo commissioni.</p>
+
 ## Pompa di calore o caldaia: quale conviene?
 
 Con i prezzi di ottobre 2026 un kWh di calore costa circa 0,12-0,15 € con una pompa di calore e 0,19-0,22 € con una caldaia a metano. Sull'uso la pompa di calore vince sempre; la domanda vera è se il risparmio ripaga la differenza di prezzo d'acquisto.

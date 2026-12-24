@@ -41,6 +41,8 @@ La sigla "a basso consumo" o "eco" sulla scatola si riferisce quasi sempre a una
 | [Dreo Atom One](https://www.dreo.com/products/dreo-atom-one-space-heater) | Termoventilatore PTC ceramico | 900/1000/1500 W | circa 60-70 € | Modalità ECO, 3 velocità, telecomando, oscillazione 70°, più economico di fascia |
 | Klarstein pannello a infrarossi 320W | Pannello radiante a infrarossi | 320 W | circa 95-110 € | Scalda le superfici non l'aria, app WiFi e timer, adatto a bagni e stanze piccole |
 
+<p class="prezzi-oggi"><strong>Prezzi di oggi su Amazon:</strong> <a href="https://www.amazon.it/s?k=De+Longhi+HFX65V20" rel="nofollow noopener" target="_blank">De'Longhi HFX65V20</a> · <a href="https://www.amazon.it/s?k=Dreo+Atom+One+termoventilatore" rel="nofollow noopener" target="_blank">Dreo Atom One</a> · <a href="https://www.amazon.it/s?k=Klarstein+pannello+infrarossi+320W" rel="nofollow noopener" target="_blank">Klarstein a infrarossi</a>. Il link apre la ricerca; non riceviamo commissioni.</p>
+
 Per uno spazio piccolo e ben isolato un pannello a infrarossi da 300-400 W consuma meno di un termoventilatore da 2000 W a parità di comfort percepito, perché scalda solo chi sta nel suo raggio d'azione invece di tutta l'aria della stanza. Per un bagno freddo al mattino, dove serve calore immediato per pochi minuti, il termoventilatore resta più pratico perché l'effetto si sente subito in tutto l'ambiente.
 
 ## Quanto si risparmia davvero

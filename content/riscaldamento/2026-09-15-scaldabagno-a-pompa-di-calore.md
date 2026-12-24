@@ -35,6 +35,8 @@ Il prezzo del prodotto non include l'installazione (collegamento idraulico ed el
 | [Ferroli EGEA LT 200](https://www.ferroli.com/it/prodotti/scaldacqua-a-pompa-di-calore) | 200 L | €1.400-1.500 | ~3,3 | Adatto a famiglie numerose, installazione a basamento più semplice | Serve più spazio, gas R134a con impatto ambientale maggiore | — |
 | [Immergas Rapax 100 V2](https://casa.immergas.com/pompa-di-calore-per-acqua-calda-sanitaria/) | 100 L | €1.550-1.650 | ~3,2 | Installazione murale compatta, buona qualità costruttiva | Prezzo più alto a parità di capacità | [Confronta prezzi](https://www.trovaprezzi.it/prezzo_caldaie-scaldabagni_scaldacqua_a_pompa_di_calore_ferroli_egea_120_lt.aspx) |
 
+<p class="prezzi-oggi"><strong>Prezzi di oggi su Amazon:</strong> <a href="https://www.amazon.it/s?k=Ariston+Nuos+Evo+110" rel="nofollow noopener" target="_blank">Ariston Nuos Evo</a> · <a href="https://www.amazon.it/s?k=Ferroli+EGEA+120+scaldacqua+pompa+di+calore" rel="nofollow noopener" target="_blank">Ferroli EGEA 120</a>. Il link apre la ricerca; non riceviamo commissioni.</p>
+
 *Prezzi indicativi settembre 2026, solo apparecchio, IVA inclusa; installazione esclusa e variabile in base al contesto impiantistico.*
 
 ### Quanto si risparmia davvero

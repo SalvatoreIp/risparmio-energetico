@@ -42,6 +42,8 @@ Tre piani a induzione da 60 cm con 4 zone, scelti tra i modelli segnalati da tes
 | Candy CITT642C/E1 | 4 | ~7,2 kW (1300-2300 W a zona) | fascia economica, power management incluso |
 | Bosch Serie 6 PIX631HC1E | 4 | fino a 7,4 kW con PowerBoost | buon rapporto qualità-prezzo per Altroconsumo, fascia 550-650 € |
 
+<p class="prezzi-oggi"><strong>Prezzi di oggi su Amazon:</strong> <a href="https://www.amazon.it/s?k=Electrolux+EIB60424CK" rel="nofollow noopener" target="_blank">Electrolux EIB60424CK</a> · <a href="https://www.amazon.it/s?k=Candy+CITT642C%2FE1" rel="nofollow noopener" target="_blank">Candy CITT642C/E1</a> · <a href="https://www.amazon.it/s?k=Bosch+PIX631HC1E" rel="nofollow noopener" target="_blank">Bosch PIX631HC1E</a>. Il link apre la ricerca; non riceviamo commissioni.</p>
+
 Questi piani da incasso si vendono soprattutto nei negozi di elettrodomestici e nella grande distribuzione. Verificare prezzo, disponibilità e misure del foro da incasso (varia tra 56 e 59 cm) prima dell'acquisto.
 
 ### Quanto si risparmia davvero

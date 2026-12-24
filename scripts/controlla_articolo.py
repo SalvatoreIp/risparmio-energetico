@@ -106,7 +106,12 @@ def controlla(file):
     # 19/11/2026: niente piu' link Amazon ne' riquadri (affiliazione chiusa, e su Google
     # fanno sembrare il sito un sito di affiliazione). Sono un ERRORE che blocca.
     if re.search(r"https?://(?:www\.)?(?:amazon\.[a-z.]+|amzn\.[a-z]+)/", corpo):
-        errori.append("link Amazon nell'articolo: dal 19/11/2026 non si mettono piu'")
+        # 24/12/2026 prova chiesta da Salvatore fino al 21/01/2027: solo queste pagine, solo link SENZA tag affiliato
+        PROVA_AMAZON = ["2026-10-01-stufa-elettrica-basso-consumo.md", "2026-11-01-quanto-consuma-piano-induzione.md", "2026-09-15-scaldabagno-a-pompa-di-calore.md", "2026-09-29-costo-riscaldamento-casa-2026.md", "2026-10-11-riscaldare-con-il-condizionatore.md"]
+        if not any(n in str(file) for n in PROVA_AMAZON):
+            errori.append("link Amazon nell'articolo: dal 19/11/2026 non si mettono piu' (tranne le 5 pagine della prova)")
+        elif re.search(r"amazon[^\s\"')]*[?&]tag=", corpo):
+            errori.append("link Amazon con tag affiliato: account chiuso, nella prova il tag non si usa")
     if 'class="cta-box"' in corpo:
         errori.append("riquadro arancione cta-box: dal 19/11/2026 non si mette piu'")
 

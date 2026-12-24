@@ -42,6 +42,8 @@ Per questo uso conviene guardare la classe energetica in riscaldamento (non solo
 | Samsung WindFree Elite AR12CXCAAWKNEU | 12000 BTU | A+++ freddo / A+++ caldo | variabile |
 | Diloc Over 12000 BTU D.OVER12W | 12000 BTU | A++ freddo / A+++ caldo (clima mite) | circa €700-800 |
 
+<p class="prezzi-oggi"><strong>Prezzi di oggi su Amazon:</strong> <a href="https://www.amazon.it/s?k=Daikin+Perfera+FTXM25A" rel="nofollow noopener" target="_blank">Daikin Perfera 9000</a> · <a href="https://www.amazon.it/s?k=Samsung+WindFree+Elite+12000" rel="nofollow noopener" target="_blank">Samsung WindFree Elite 12000</a> · <a href="https://www.amazon.it/s?k=Diloc+D.OVER12W" rel="nofollow noopener" target="_blank">Diloc Over 12000</a>. Il link apre la ricerca; non riceviamo commissioni.</p>
+
 *Prezzi indicativi ottobre 2026, variabili secondo il rivenditore: verifica sempre la classe energetica in riscaldamento sulla scheda prodotto, perché spesso compare solo quella in raffrescamento.*
 
 ## Quanto si risparmia davvero
