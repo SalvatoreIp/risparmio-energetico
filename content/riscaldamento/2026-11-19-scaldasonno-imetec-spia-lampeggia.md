@@ -45,15 +45,23 @@ Se l'etichetta non si legge più, guarda il comando:
 
 I codici qui sotto vengono dai manuali di quattro famiglie di prodotti Imetec.
 
-| Cosa vedi | Adapto (R1502, R1503, R1505, R1506, R1508, R1511) | L1635, L1640 (posizioni E, 1, 2) | Cosa fare |
-|---|---|---|---|
-| Tutte le luci si accendono in giro per circa 2 secondi | Controllo automatico quando inserisci la spina o accendi | Non previsto | Niente, è normale |
-| Blu fissa | Stand-by: spento, oppure timer finito | Accesa quando è in funzione | Niente, è normale |
-| Blu che lampeggia | Problema di collegamento | Contare i lampeggi | Connettore e spina, poi assistenza |
-| Blu, 2 lampeggi | Non previsto | Attacco del comando non inserito bene | Reinserirlo; se continua, assistenza |
-| Blu, 3 lampeggi | Non previsto | Tra i segnali di prodotto danneggiato | Assistenza |
-| Luce della temperatura 1 che lampeggia | Uso scorretto o danno interno | Non previsto | Assistenza |
-| Nessuna luce | Manca corrente o comando guasto | Non indicato nel manuale | Spina e presa, poi assistenza |
+**Adapto (R1502, R1503, R1505, R1506, R1508, R1511)**
+
+| Cosa vedi | Significato e cosa fare |
+|---|---|
+| Tutte le luci in giro per 2 secondi | Controllo automatico, è normale |
+| Blu fissa | Stand-by o timer finito, è normale |
+| Blu che lampeggia | Collegamento: connettore e spina, poi assistenza |
+| Luce 1 che lampeggia | Uso scorretto o danno: assistenza |
+| Nessuna luce | Spina e presa, poi assistenza |
+
+**L1635 e L1640 (posizioni 0, 1, 2, E)**
+
+| Cosa vedi | Significato e cosa fare |
+|---|---|
+| Spia accesa fissa | È in funzione, è normale |
+| Blu, 2 lampeggi | Attacco del comando: reinserirlo, poi assistenza |
+| Blu, 3 lampeggi | Tra i segnali di danno: assistenza |
 
 Il **termoforo** Imetec con lo stesso tipo di comando (R6701, R6703, R6706) usa gli stessi codici degli Adapto. Gli scaldaletto **H5605 e H5607** segnalano invece con 2 lampeggi, come gli L1635.
 

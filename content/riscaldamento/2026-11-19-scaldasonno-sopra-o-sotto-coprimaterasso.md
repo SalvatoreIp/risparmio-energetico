@@ -43,16 +43,16 @@ Dal basso verso l'alto:
 
 ## Il tuo caso in una tabella
 
-| Situazione | Dove va lo scaldasonno | A cosa stare attenti |
-|---|---|---|
-| Coprimaterasso normale in cotone | Sotto il coprimaterasso | Niente di particolare |
-| Coprimaterasso impermeabile | Sotto | Servono 25-30 minuti invece di 15-20 |
-| Coprimaterasso molto imbottito | Sotto | Il calore arriva più lentamente |
-| Topper | Sopra il topper, sotto il coprimaterasso | Mai sepolto sotto il topper |
-| Memory foam | Sopra, con livelli bassi | Spegnerlo prima di dormire |
-| Letto con rete regolabile | Sul materasso | Telo e cavo non devono restare presi nelle cerniere |
-| Letto matrimoniale con due materassi | Uno singolo per materasso | Un matrimoniale a cavallo della fessura fa pieghe |
-| Divano letto | Sul materasso aperto | Toglierlo sempre prima di richiudere |
+| Il tuo letto | Dove va lo scaldasonno |
+|---|---|
+| Coprimaterasso in cotone | Sotto il coprimaterasso |
+| Coprimaterasso impermeabile | Sotto, con 25-30 minuti di preriscaldamento |
+| Coprimaterasso molto imbottito | Sotto, il calore arriva più lentamente |
+| Topper | Sopra il topper, sotto il coprimaterasso |
+| Memory foam | Sopra, a livelli bassi e spento per dormire |
+| Rete regolabile | Sul materasso, con telo e cavo lontani dalle cerniere |
+| Due materassi affiancati | Uno singolo per materasso, per evitare pieghe |
+| Divano letto | Sul materasso aperto, da togliere prima di richiudere |
 
 ## Da che parte si mette: sopra, sotto e verso i piedi
 
