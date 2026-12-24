@@ -2,7 +2,7 @@
 title: "Scaldasonno sopra o sotto il coprimaterasso? Sopra il materasso, sotto il coprimaterasso"
 slug: "scaldasonno-sopra-o-sotto-coprimaterasso"
 date: 2026-11-19T09:20:00+01:00
-lastmod: 2026-12-20T10:00:00+01:00
+lastmod: 2026-12-24T12:00:00+01:00
 draft: false
 description: "Lo scaldasonno (scaldaletto) va steso direttamente sul materasso, sotto il coprimaterasso e il lenzuolo; con il topper va sopra il topper. L'ordine degli strati, cosa cambia con topper e memory foam e quanto costa preriscaldare il letto."
 categories: ["riscaldamento"]
@@ -15,7 +15,7 @@ cover:
 <p class="lead">Lo scaldasonno va steso direttamente sul materasso: sopra vanno il coprimaterasso e poi il lenzuolo. È l'ordine indicato nei manuali dei produttori, che chiedono di distenderlo partendo dal fondo del letto, senza pieghe, con il lato del connettore rivolto verso il materasso. Preriscaldare il letto per 20 minuti con un matrimoniale costa meno di 1 centesimo.</p>
 
 <div class="in-breve">
-<strong>In breve (aggiornato a novembre 2026)</strong>
+<strong>In breve (aggiornato a dicembre 2026)</strong>
 <ul>
 <li><strong>Ordine:</strong> materasso → scaldasonno → coprimaterasso → lenzuolo.</li>
 <li><strong>Coprimaterasso spesso o impermeabile:</strong> si può usare sopra, ma il calore arriva più lentamente.</li>
@@ -38,6 +38,30 @@ Dal basso verso l'alto:
 4. Coprimaterasso
 5. Lenzuolo
 6. Coperte o piumone
+
+![Schema degli strati del letto dall'alto in basso: piumone, lenzuolo, coprimaterasso, scaldasonno, topper, materasso](/immagini/schema-strati-scaldasonno.svg)
+
+## Il tuo caso in una tabella
+
+| Situazione | Dove va lo scaldasonno | A cosa stare attenti |
+|---|---|---|
+| Coprimaterasso normale in cotone | Sotto il coprimaterasso | Niente di particolare |
+| Coprimaterasso impermeabile | Sotto | Servono 25-30 minuti invece di 15-20 |
+| Coprimaterasso molto imbottito | Sotto | Il calore arriva più lentamente |
+| Topper | Sopra il topper, sotto il coprimaterasso | Mai sepolto sotto il topper |
+| Memory foam | Sopra, con livelli bassi | Spegnerlo prima di dormire |
+| Letto con rete regolabile | Sul materasso | Telo e cavo non devono restare presi nelle cerniere |
+| Letto matrimoniale con due materassi | Uno singolo per materasso | Un matrimoniale a cavallo della fessura fa pieghe |
+| Divano letto | Sul materasso aperto | Toglierlo sempre prima di richiudere |
+
+## Da che parte si mette: sopra, sotto e verso i piedi
+
+Due indicazioni dei manuali Imetec tolgono quasi tutti i dubbi:
+
+- **Il lato giusto è quello con il connettore verso il basso**, a contatto con il materasso. Così non lo senti sotto la schiena.
+- **Si comincia a stenderlo dal fondo del letto**, cioè dalla parte dei piedi, e si risale verso il cuscino.
+
+Il cavo deve scendere sul pavimento di fianco al letto, senza restare schiacciato tra materasso e struttura. Il comando resta fuori: mai sotto il cuscino o sotto le coperte. Nel matrimoniale i comandi sono due, uno per lato.
 
 ## Perché non sopra il coprimaterasso
 
@@ -88,6 +112,10 @@ Anche con un modello da 2 × 150 W acceso 20 minuti al massimo si spendono circa
 
 **Come si usa lo scaldasonno?** Distendilo senza pieghe, accendilo 15-20 minuti prima di coricarti e, per prudenza, spegnilo quando sei a letto. Il preriscaldamento costa meno di 1 centesimo a sera con un modello da 60 W.
 
+**Si può rimboccare sotto il materasso?** No, i manuali lo vietano. Se il modello ha gli angoli elastici si aggancia con quelli, altrimenti si appoggia e basta.
+
+**Scalda anche a letto scoperto?** Poco. Il manuale spiega che funziona bene solo dentro il letto e coperto con lenzuola, coperte o piumone, e che va giudicato sdraiandosi, non con la mano.
+
 **Si può usare sopra il lenzuolo?** Non è l'uso indicato dai manuali: a contatto con la pelle si sposta, fa pieghe e si sente di più. Se vuoi tenerlo pulito, proteggilo con il coprimaterasso.
 
 ## Incentivi
@@ -98,4 +126,4 @@ Non esistono bonus o detrazioni per scaldasonno e coperte elettriche: sono picco
 
 L'ordine è materasso, (topper), scaldasonno, coprimaterasso, lenzuolo. Lo scaldasonno deve essere sempre ben disteso e fermo con gli elastici. Coprimaterassi spessi e topper sopra lo scaldasonno funzionano, ma rallentano il calore. Se hai dubbi sulla sicurezza, leggi [lo scaldasonno fa male alla salute?](/riscaldamento/scaldasonno-fa-male-alla-salute/); per scegliere il modello, [miglior scaldasonno matrimoniale](/riscaldamento/miglior-scaldasonno-matrimoniale/).
 
-<p class="fonti">*Fonti: manuali d'uso Imetec degli scaldaletto H5605/H5607 e Adapto (posizionamento, pieghe, età d'uso), [Altroconsumo - termocoperte e scaldaletto](https://www.altroconsumo.it/casa-energia/materassi/consigli/termocoperte), Qualescegliere.it (uso con coprimaterasso impermeabile), GreenMe (memory foam e surriscaldamento). Prezzo dell'energia 0,32 €/kWh, prezzo medio tutto compreso settembre 2026.*</p>
+<p class="fonti">*Fonti: manuali d'uso Imetec degli scaldaletto H5605/H5607, L1635/L1640 e [Adapto R1502-R1508](https://www.trovaprezzi.it/manuali/imetec_16631.pdf) (posizionamento, connettore, pieghe, letti regolabili, età d'uso), [Altroconsumo - termocoperte e scaldaletto](https://www.altroconsumo.it/casa-energia/materassi/consigli/termocoperte), Qualescegliere.it (uso con coprimaterasso impermeabile), GreenMe (memory foam e surriscaldamento). Prezzo dell'energia 0,32 €/kWh, prezzo medio tutto compreso settembre 2026.*</p>

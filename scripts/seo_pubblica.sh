@@ -13,6 +13,6 @@ python3 scripts/indexnow.py | tail -1
 git add content static public seo-squadra "$@" 2>/dev/null || true
 git commit -q -m "$MSG
 
-Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
+Co-Authored-By: Claude Code <noreply@anthropic.com>"
 git push -q
 echo "pubblicato: $MSG"

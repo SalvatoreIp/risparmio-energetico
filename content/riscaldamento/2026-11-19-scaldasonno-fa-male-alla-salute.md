@@ -62,7 +62,7 @@ Per loro vale la regola più stretta: solo preriscaldamento, spina staccata quan
 
 ## Allergie, acari e surriscaldamento
 
-Gli scaldasonno non si lavano spesso: molti modelli solo a 30 °C, a mano o in lavatrice senza centrifuga, e con il comando staccato. Polvere e acari si accumulano. Chi è allergico può scegliere un modello lavabile e proteggerlo con un coprimaterasso sopra (vedi [l'ordine giusto degli strati](/riscaldamento/scaldasonno-sopra-o-sotto-coprimaterasso/)). Dormire con il calore acceso tutta la notte può anche disturbare il sonno: il corpo, per addormentarsi, abbassa la propria temperatura.
+Gli scaldasonno non si lavano spesso: molti modelli solo a 30 °C, con il programma delicato e senza un ciclo di centrifuga in più, e con il comando staccato. Polvere e acari si accumulano. Chi è allergico può scegliere un modello lavabile e proteggerlo con un coprimaterasso sopra (vedi [l'ordine giusto degli strati](/riscaldamento/scaldasonno-sopra-o-sotto-coprimaterasso/)). Dormire con il calore acceso tutta la notte può anche disturbare il sonno: il corpo, per addormentarsi, abbassa la propria temperatura.
 
 ## Incendi e guasti
 

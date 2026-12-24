@@ -57,3 +57,5 @@
 {"t": "2026-12-24 07:47", "agente": "revisore", "stato": "fatto", "cosa": "APPROVATA al 2 giro", "dettaglio": "2 correzioni confermate (ragionamento comando/telo, ricambi)"}
 {"t": "2026-12-24 07:47", "agente": "pubblicatore", "stato": "fatto", "cosa": "comando-scaldasonno-imetec-non-funziona pubblicata", "dettaglio": "difesa calo di posizione, revisore 2 giri"}
 {"t": "2026-12-24 07:47", "agente": "cacciatore", "stato": "in-corso", "cosa": "Valuta domande forum + nuove candidate", "dettaglio": "3 domande da valutare, poi 3-5 nuove ricerche"}
+{"t": "2026-12-24 07:57", "agente": "cacciatore", "stato": "fatto", "cosa": "3 domande forum valutate, 5 nuove candidate", "dettaglio": "nessuna >=5, 53 crediti spesi"}
+{"t": "2026-12-24 07:57", "agente": "pubblicatore", "stato": "fatto", "cosa": "Giro 24/12 concluso", "dettaglio": "1 pagina rinforzata e pubblicata, 53/300 crediti"}
