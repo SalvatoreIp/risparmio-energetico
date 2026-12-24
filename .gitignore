@@ -2,3 +2,8 @@
 .hugo_build.lock
 blocco4-setup.sh
 logs/
+
+# contatti e bozze di mail: il repository e pubblico
+seo-squadra/contatti.json
+seo-squadra/.postino.lock
+scripts/__pycache__/

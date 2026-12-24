@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """AMBASCIATORE (23/12/2026, approvato da Salvatore): cerca siti italiani che potrebbero linkare guida-energia.com e prepara BOZZE.
-NON INVIA NULLA: non esiste nessun codice di invio qui, e nessuna casella e' collegata. Decide Salvatore, bozza per bozza.
+NON INVIA NULLA qui: dal 24/12 spedisce scripts/seo_postino.py, con 24 ore di preavviso su Telegram e il pulsante "Non mandare".
 Due passaggi Opus separati (chi propone e chi controlla), tutti e due con SOLO WebSearch e WebFetch: niente file, comandi, chiavi o
 connettori, perche' una pagina web puo' contenere istruzioni ingannevoli. Poi il programma controlla e salva in seo-squadra/contatti.json.
 Uso: seo_ambasciatore.py [--prova]   (--prova: stampa, non salva e non avvisa)"""
@@ -113,12 +113,15 @@ Rispondi SOLO con un array JSON, un oggetto per voce: {{"n": numero, "ok": true 
     print(f"{D.datetime.now():%F %T} {len(buoni)} bozze, {len(scarti)} scartate, {n} usi del web, {costo:.2f} $ teorici")
     for s in scarti: print("  scartato -", s)
     if PROVA: print(json.dumps(buoni, ensure_ascii=False, indent=1)); return
-    archivio["contatti"] += buoni
+    import fcntl   # 24/12: il postino puo' aver cambiato gli stati durante la ricerca: si rilegge il file prima di salvare
+    lucchetto = open(f"{R}/seo-squadra/.postino.lock", "w"); fcntl.flock(lucchetto, fcntl.LOCK_EX)
+    if os.path.exists(FILE): archivio = json.load(open(FILE))
+    archivio["contatti"] += [b for b in buoni if b["sito"] not in {x["sito"] for x in archivio["contatti"]}]
     archivio["giri"] = (archivio["giri"] + [{"quando": f"{D.datetime.now():%Y-%m-%d %H:%M}", "bozze": len(buoni), "scartati": scarti, "usi_web": n}])[-30:]
     json.dump(archivio, open(FILE + ".tmp", "w"), ensure_ascii=False, indent=1); os.replace(FILE + ".tmp", FILE)
     attivita("fatto" if buoni else "scartato", f"{len(buoni)} bozze da approvare" if buoni else "Nessun sito adatto trovato", "niente e' stato inviato")
     if buoni:
         sys.path.insert(0, "/home/salvatore/centro-comando"); import posta_uscita
         posta_uscita._tg("sendMessage", {"disable_web_page_preview": "true", "text": "🤝 Ambasciatore: siti che potrebbero linkarci\n\n" + "\n\n".join(f"• {b['sito']} ({b['tipo']})\n{b['perche']}" for b in buoni)[:3300]
-            + "\n\nI messaggi completi sono nella SEO room, computer dell'Ambasciatore. Non e' stato inviato niente."})
+            + "\n\nPrima di spedire, il postino ti manda ogni messaggio intero con 24 ore di preavviso."})
 main()
