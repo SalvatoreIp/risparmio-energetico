@@ -2,7 +2,7 @@
 title: "Pompa di calore per termosifoni: funziona? Guida 2026"
 slug: "pompa-di-calore-per-termosifoni"
 date: 2026-09-13T10:00:00+02:00
-lastmod: 2026-11-14T12:00:00+01:00
+lastmod: 2026-12-25T10:00:00+01:00
 draft: false
 description: "Pompa di calore con termosifoni esistenti: funziona davvero? Guida 2026 su compatibilità, modelli alta temperatura, costi e incentivi reali."
 categories: ["riscaldamento"]
@@ -70,6 +70,8 @@ Ipotesi: appartamento di 100 m² che ha bisogno di circa 10.000 kWh di calore l'
 - **Per chi usa il metano ci sono due alternative da valutare.** Un **sistema ibrido** (pompa di calore più caldaia a condensazione, incentivato) lascia lavorare la pompa di calore nelle mezze stagioni e la caldaia nei giorni più freddi. Oppure si può chiedere a un tecnico se, sostituendo i 2-3 radiatori delle stanze più fredde, basta una pompa di calore standard: lo SCOP sale a 3,5 e il risparmio sale di conseguenza.
 
 Con un impianto fotovoltaico una parte dell'elettricità costa meno, ma d'inverno la produzione è bassa: non va contata come se coprisse il riscaldamento.
+
+**Se consuma più del previsto.** Il conto sopra vale con uno SCOP reale di 2,9. Se scende a 2,5, la spesa passa da circa 1.480 a circa 1.720 € l'anno (10.000 ÷ 2,5 = 4.000 kWh a 0,43 €). Dal metano il risparmio scende da circa 540 a circa 300 € l'anno e il rientro passa da 10-11 a circa 19 anni (5.750 ÷ 300); dal gasolio scende da circa 920 a circa 680 € l'anno, con rientro in circa 8-9 anni. Le cause più comuni non dipendono dal modello: la regolazione che decide quanto scaldare l'acqua in base alla temperatura esterna (la "curva climatica") impostata male, una macchina più potente del necessario, dispersioni della casa. Per questo nel preventivo conviene chiedere il calcolo del fabbisogno stanza per stanza e la taratura di quella regolazione al collaudo. Se poi la pompa si accende e spegne di continuo, o la bolletta della luce è molto più alta di quanto indicato nel preventivo, chiedi all'installatore di ricontrollare regolazione e potenza della macchina.
 
 ## Incentivi disponibili 2026
 
