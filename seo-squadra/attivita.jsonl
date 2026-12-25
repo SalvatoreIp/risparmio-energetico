@@ -76,3 +76,11 @@
 {"t": "2026-12-25 07:31", "agente": "revisore", "stato": "in-corso", "cosa": "2 giro: ricontrolla pompa-di-calore-per-termosifoni", "dettaglio": "verifica correzioni"}
 {"t": "2026-12-25 07:32", "agente": "revisore", "stato": "fatto", "cosa": "Pompa di calore per termosifoni", "dettaglio": "APPROVATA 2 giro"}
 {"t": "2026-12-25 07:32", "agente": "pubblicatore", "stato": "in-corso", "cosa": "Pubblica pompa-di-calore-per-termosifoni", "dettaglio": "difesa: paragrafo regolazione/curva climatica"}
+{"t": "2026-12-25 07:32", "agente": "pubblicatore", "stato": "fatto", "cosa": "Pubblicata pompa-di-calore-per-termosifoni", "dettaglio": "paragrafo regolazione/SCOP approvato"}
+{"t": "2026-12-25 07:33", "agente": "cacciatore", "stato": "in-corso", "cosa": "Valuta domande forum + 3-5 candidate nuove", "dettaglio": "fotovoltaico/split/conto termico/ripartitori/batteria/cloud"}
+{"t": "2026-12-25 07:42", "agente": "cacciatore", "stato": "fatto", "cosa": "3 domande forum valutate, 2 candidate nuove", "dettaglio": "termosifoni ghisa/alluminio p6, termoarredo elettrico p5"}
+{"t": "2026-12-25 07:42", "agente": "scrittore", "stato": "in-corso", "cosa": "Scrive termosifoni in ghisa o alluminio", "dettaglio": "buco: forum/vecchie, nessun marchio forte"}
+{"t": "2026-12-25 07:51", "agente": "scrittore", "stato": "fatto", "cosa": "Termosifoni in ghisa o alluminio", "dettaglio": "~1090 parole, conto in euro, copertina ElevenLabs"}
+{"t": "2026-12-25 07:51", "agente": "revisore", "stato": "in-corso", "cosa": "Controlla termosifoni-ghisa-o-alluminio", "dettaglio": "fatti, conto euro, tono, regole sito"}
+{"t": "2026-12-25 07:54", "agente": "revisore", "stato": "fatto", "cosa": "Termosifoni in ghisa o alluminio", "dettaglio": "APPROVATA 1 giro, piccola correzione arrotondamento"}
+{"t": "2026-12-25 07:54", "agente": "pubblicatore", "stato": "in-corso", "cosa": "Pubblica termosifoni-ghisa-o-alluminio", "dettaglio": "pagina nuova, buco confermato dal Cacciatore"}

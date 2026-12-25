@@ -1,0 +1,19 @@
+{
+  "data": "2026-12-25",
+  "ricerca": "conguaglio riscaldamento condominio raddoppiato perche' ripartitori",
+  "origine": "domanda forum (domande_forum.json, raccolta 2026-12-23, forum.edilclima.it): conguaglio raddoppiato rispetto al solito, puo' dipendere da termosifoni non sfiatati, letture errate o manomissioni dei ripartitori?",
+  "nostra_pagina": "nessuna",
+  "top10": [
+    {"pos": 1, "dominio": "amministrazionibruno.com", "titolo": "Chi paga il conguaglio condominiale", "tipo": "editoriale, risponde al tema generico 'chi paga', non al raddoppio/ripartitori"},
+    {"pos": 2, "dominio": null, "titolo": "Conguaglio spese riscaldamento centralizzato", "tipo": "forum/Q&A (risposta in prima persona, incompleta)"},
+    {"pos": 3, "dominio": "edisonenergia.it", "titolo": "Riscaldamento condominio: guida al calcolo e ripartizione", "tipo": "utility grande (Edison)"},
+    {"pos": 4, "dominio": "livia.it", "titolo": "Conguaglio condominiale: perche' arriva e come verificarlo", "tipo": "editoriale, 9 ott 2026"},
+    {"pos": 5, "dominio": "biblus.acca.it", "titolo": "Esempio ripartizione spese riscaldamento centralizzato", "tipo": "portale tecnico grande"},
+    {"pos": 6, "dominio": "lastapartment.it", "titolo": "Conguaglio Condominiale: guida per comprendere i dati", "tipo": "editoriale, 12 lug 2025"},
+    {"pos": 7, "dominio": "condominioweb.com", "titolo": "AIUTO CONGUAGLIO Riscaldamento", "tipo": "forum, 27 giu 2022 (vecchio)"},
+    {"pos": 8, "dominio": "aniainquilini.it", "titolo": "Riscaldamento", "tipo": "associazione inquilini"},
+    {"pos": 9, "dominio": "amministratoreprocondominio.it", "titolo": "Spese di riscaldamento in condominio: come si ripartiscono", "tipo": "editoriale, 10 nov 2026, parla di ripartitori"},
+    {"pos": 10, "dominio": "immobiliare.it", "titolo": "Conguaglio condominiale a credito: cos'e' e come funziona", "tipo": "grande portale"}
+  ],
+  "nota": "Punteggio 0: nessuno dei primi 5 risponde esattamente alla domanda del raddoppio/manomissione ripartitori, e c'e' un forum/Q&A in posizione 2, ma Edison (utility grande) e biblus.acca.it (portale tecnico grande) nei primi 5 pesano piu' dei segnali di debolezza. Scartata, nessuna pagina nostra pertinente da difendere (fuori dal taglio editoriale energetico/casa del sito: e' un tema di amministrazione condominiale)."
+}

@@ -1,0 +1,20 @@
+{
+  "data": "2026-12-25",
+  "ricerca": "ritiro dedicato gse quanto paga",
+  "volume": 70,
+  "nostra_pagina": "nessuna",
+  "top10": [
+    {"pos": 1, "dominio": "gse.it", "titolo": "Pagamenti Ritiro Dedicato: calcolo, fatture e dichiarazioni", "tipo": "ente pubblico (grande), non da' subito il numero richiesto"},
+    {"pos": 2, "dominio": "one4green.it", "titolo": "Ritiro Dedicato 2026: quanto e quando paga il GSE", "tipo": "editoriale, 27 apr 2026, risponde (0,10-0,12 euro/kWh media)"},
+    {"pos": 3, "dominio": "gse.it", "titolo": "Ritiro Dedicato: cosa e', requisiti e quanto viene pagato", "tipo": "ente pubblico (grande)"},
+    {"pos": 4, "dominio": "enpal.com", "titolo": "Ritiro Dedicato GSE 2026: quanto paga e quando", "tipo": "marchio installatore grande (Enpal), 7 ott 2026, da' un numero diverso (0,0475 euro/kWh, Prezzo Minimo Garantito)"},
+    {"pos": 5, "dominio": "arera.it", "titolo": "Ritiro dedicato e prezzi minimi garantiti", "tipo": "ente regolatore pubblico (grande)"},
+    {"pos": 6, "dominio": "gse.it", "titolo": "Contratto Ritiro Dedicato GSE: guida alla gestione post", "tipo": "ente pubblico (grande)"},
+    {"pos": 7, "dominio": "gse.it", "titolo": "Prezzi medi mensili per fascia oraria e zona di mercato", "tipo": "ente pubblico (grande)"},
+    {"pos": 8, "dominio": "mrkilowatt.it", "titolo": "Ritiro Dedicato GSE: cos'e', come funziona, prezzi 2026", "tipo": "editoriale"},
+    {"pos": 9, "dominio": "sveasolar.it", "titolo": "Quanto paga il GSE nel 2026? Prezzi al kWh", "tipo": "marchio installatore grande, 10 mar 2026"},
+    {"pos": 10, "dominio": "biblus.acca.it", "titolo": "Ritiro dedicato 2026: cos'e', come funziona, quanto paga", "tipo": "portale tecnico grande, 11 mag 2026"}
+  ],
+  "punteggio": 0,
+  "motivo": "GSE.it (ente pubblico) compare due volte nei primi 5, piu' Enpal (marchio grande) e Arera.it (ente regolatore): quattro siti molto grandi/ufficiali nei primi 5 (-2 ciascuno = -8), nessun forum ne' pagina vecchia a compensare. C'e' una vera incoerenza tra le fonti (one4green parla di 0,10-0,12 euro/kWh 'media', Enpal di 0,0475 euro/kWh 'Prezzo Minimo Garantito': due valori diversi per concetti diversi, che potrebbe confondere il lettore), ma il campo resta troppo presidiato da enti/marchi per un punteggio sopra soglia. Scartata."
+}

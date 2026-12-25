@@ -294,6 +294,66 @@
    "copre": "non applicabile: campo presidiato da Eni/Bosch/ente pubblico",
    "nostra_pagina": "nessuna",
    "stato": "scartata (punteggio 0, dominata da Eniplenitude/Bosch)"
+  },
+  {
+   "ricerca": "conguaglio riscaldamento condominio raddoppiato perche' ripartitori",
+   "volume": "non disponibile (keyword esatta senza dati)",
+   "punteggio": 0,
+   "top": "amministrazionibruno.com (editoriale, risponde al tema generico 'chi paga' non al raddoppio/ripartitori) in 1a, un forum/Q&A in 2a, edisonenergia.it (utility grande) in 3a, livia.it (editoriale, 9/10/2026) in 4a, biblus.acca.it (portale tecnico grande) in 5a",
+   "motivo_buco": "domanda forum (domande_forum.json, raccolta 23/12): nessuno dei primi 5 risponde esattamente al raddoppio/manomissione ripartitori, ma Edison e biblus.acca.it (due siti grandi) pesano piu' del forum: punteggio netto 0",
+   "copre": "non applicabile: campo presidiato e comunque fuori dal taglio editoriale del sito (amministrazione condominiale, non risparmio energetico)",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 0, dominata da Edison/biblus.acca.it, e comunque fuori tema editoriale)"
+  },
+  {
+   "ricerca": "caldaia pressione bassa",
+   "volume": 720,
+   "punteggio": 0,
+   "top": "desivero.com (piccolo, risponde bene) in 1a, vaillant.it (marchio grande) in 2a, climamarket.it (ecommerce, 6/5/2025, vecchio) in 3a, acquaclick.com (ecommerce, 7/10/2025) in 4a, enel.it (utility enorme) in 5a",
+   "motivo_buco": "nessuno: Vaillant ed Enel nei primi 5 pesano piu' della pagina vecchia, e il primo risultato risponde gia' con la soglia esatta (0,5 bar)",
+   "copre": "non applicabile: campo presidiato, stesso schema di 'caldaia non si accende' e 'caldaia perde acqua dal vaso di espansione'",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 0, dominata da Vaillant/Enel)"
+  },
+  {
+   "ricerca": "caldaia perde pressione",
+   "volume": 480,
+   "punteggio": 0,
+   "top": "irsap.com (marchio grande, risponde bene) in 1a, leroymerlin.it (grande rivenditore) in 2a, berettaclima.it (marchio grande) in 3a, un forum/Q&A in 4a, un clip social in 5a",
+   "motivo_buco": "nessuno: tre siti grandi (Irsap, Leroy Merlin, Beretta) nei primi 5 pesano piu' del forum e del clip social",
+   "copre": "non applicabile: campo presidiato",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 0, dominata da Irsap/Leroy Merlin/Beretta)"
+  },
+  {
+   "ricerca": "ritiro dedicato gse quanto paga",
+   "volume": 70,
+   "punteggio": 0,
+   "top": "gse.it (ente pubblico) in 1a e 3a, one4green.it (editoriale) in 2a, enpal.com (marchio installatore grande) in 4a, arera.it (ente regolatore) in 5a",
+   "motivo_buco": "nessuno: GSE compare due volte nei primi 5 insieme a Enpal e Arera (quattro siti molto grandi/ufficiali su 5 posizioni), nonostante una vera incongruenza tra le fonti sul valore esatto (0,10-0,12 euro/kWh 'medio' contro 0,0475 euro/kWh 'minimo garantito', due concetti diversi non spiegati chiaramente da nessuno)",
+   "copre": "non applicabile: campo troppo presidiato da GSE/Enpal/Arera",
+   "nostra_pagina": "nessuna",
+   "stato": "scartata (punteggio 0, dominata da GSE/Enpal/Arera)"
+  },
+  {
+   "ricerca": "termosifoni in ghisa o alluminio",
+   "volume": 110,
+   "punteggio": 6,
+   "top": "sorgenia.it (utility grande, 16/2/2022, vecchio, risponde solo su inerzia termica) in 1a, arredamento.it (forum, 11/12/2016, molto vecchio) in 2a, facile.it (comparatore grande, 24/1/2023, vecchio) in 3a, una pagina sottile senza descrizione in 4a, forum.edilclima.it (forum, 1/2/2007, molto vecchio) in 5a",
+   "motivo_buco": "due forum nei primi 5 (arredamento.it, forum.edilclima.it) e quattro pagine vecchie oltre 18 mesi, contro due siti grandi (sorgenia.it, facile.it). Nessuno dei primi 10 fa un conto in euro/kWh a parita' di resa tra ghisa e alluminio: tutti si fermano all'inerzia termica (velocita' di riscaldamento) senza tradurla in un consumo energetico reale",
+   "copre": "confronto diretto ghisa vs alluminio su inerzia termica e velocita' di riscaldamento, un conto in euro a parita' di resa (cicli di accensione/spegnimento con caldaia a condensazione o pompa di calore), durata/manutenzione, quando conviene l'uno o l'altro",
+   "nostra_pagina": "nessuna (solo menzioni marginali in pompa-di-calore-per-termosifoni e temperatura-acqua-termosifoni-caldaia)",
+   "stato": "da scrivere"
+  },
+  {
+   "ricerca": "termoarredo elettrico consumo",
+   "volume": 90,
+   "punteggio": 5,
+   "top": "ceramicstore.eu (piccolo, 9/3/2026, risponde con un conto euro/ora per fascia di potenza) in 1a, demshop.it (piccolo, 2/10/2019, vecchio) in 2a, forum.edilclima.it (forum, 3/8/2015, molto vecchio) in 3a, exagonshop.it (piccolo, 10/8/2026) in 4a, pisanews.net (editoriale locale, 10/11/2024, vecchio) in 5a",
+   "motivo_buco": "un forum nei primi 5 e tre pagine vecchie oltre 18 mesi, nessun grande marchio/utility nei primi 5 (Irsap arriva solo in 6a). Il primo risultato da' solo un conto orario per fascia di potenza: nessuno dei primi 10 fa un conto annuo realistico (ore/giorno x giorni di uso invernale) ne' confronta il modello elettrico standalone con quello idraulico collegato alla caldaia/pompa di calore",
+   "copre": "un conto annuo in euro per un uso realistico in bagno nei mesi freddi, confronto tra termoarredo elettrico standalone e termoarredo idraulico collegato all'impianto, quando conviene installarne uno elettrico",
+   "nostra_pagina": "nessuna",
+   "stato": "da scrivere"
   }
  ],
  "difese": [
@@ -427,6 +487,24 @@
    "chi_ci_supera": "SERP molto presidiata e aggiornata (punteggio 0, vedi seo-squadra/serp_storia/2026-12-24_obbligo-fotovoltaico-nuova-pompa-di-calore-dlgs-5-2026.json): biblus.acca.it (portale tecnico enorme, aggiornato a 8 giorni fa) risponde gia' in modo diretto, robur.com (marchio) in 2a, tutti gli altri risultati nei primi 10 sono editoriali 2026 aggiornati, nessun forum ne' pagina vecchia.",
    "causa_probabile": "ATTENZIONE MISMATCH, come per altre voci simili: la nostra pagina /fotovoltaico/fotovoltaico-accumulo-pompa-di-calore/ tratta il coordinamento tra un impianto fotovoltaico e una pompa di calore GIA' INSTALLATI (centraline di gestione carichi, autoconsumo), un argomento completamente diverso dalla domanda (obbligo normativo D.Lgs 5/2026 quando si installa una pompa di calore nuova). Nessuna sezione della pagina attuale risponde alla domanda. Il Difensore deve valutare se: (a) aggiungere una sezione dedicata all'obbligo normativo su questa pagina (rischio: argomento normativo/legale che cambia spesso, serve verificare le fonti ufficiali con cura), oppure (b) lasciar perdere, visto che il mercato esterno (biblus.acca.it in testa) risponde gia' in modo autorevole e aggiornato e il nostro vantaggio competitivo sarebbe minimo.",
    "stato": "trovata dal Cacciatore 24/12, da assegnare al Difensore (con dubbio esplicito sul fit editoriale e sulla convenienza, vista la SERP gia' molto forte): nessuna modifica fatta"
+  },
+  {
+   "pagina": "/incentivi/incentivi-pompe-di-calore-2026/",
+   "ricerca": "split affiancato caldaia detrazione bonus casa 2026 (domanda forum, forum.edilclima.it, raccolta 2026-12-23)",
+   "data_rilevazione": "2026-12-25",
+   "origine": "domanda forum (domande_forum.json, raccolta 2026-12-23): si puo' installare uno split come integrazione a caldaia e radiatori e detrarlo col Bonus Casa, dopo il D.Lgs. 5/2026? Gli utenti leggono l'art. 30 in modo opposto (add-on con vincoli o libero), ENEA risponde per email in modo favorevole ma non ufficiale",
+   "chi_ci_supera": "SERP dominata da tre marchi produttori di caldaie (bosch-homecomfort.com 1a, vaillant.it 2a, immergas.com 5a) e un ente pubblico (agenziaentrate.gov.it 8a), punteggio 0 (vedi seo-squadra/serp_storia/2026-12-25_split-affiancato-caldaia-detrazione-bonus-casa-2026.json). Nessuno dei primi 10 tratta pero' lo split come integrazione: tutti parlano di 'bonus caldaia' in generale",
+   "causa_probabile": "buco di contenuto reale ma non di mercato (il mercato non risponde comunque bene): la nostra pagina /incentivi/incentivi-pompe-di-calore-2026/ copre Ecobonus/Conto Termico/Bonus Ristrutturazioni SOLO per la pompa di calore che sostituisce l'impianto, non il caso di uno split aggiunto come integrazione a una caldaia esistente (un intervento diverso, con regole diverse sull'art. 30 del D.Lgs. 5/2026). PRIORITA' BASSA: la domanda normativa e' controversa anche tra gli esperti (pareri opposti su add-on con vincoli o libero) e la fonte piu' solida (ENEA) ha risposto solo in modo informale/non ufficiale secondo il forum: verificare su fonte ufficiale (ENEA/Agenzia delle Entrate) prima di scrivere qualunque regola, non inventare l'interpretazione dell'art. 30",
+   "stato": "trovata dal Cacciatore 25/12, da assegnare al Difensore (priorita' bassa, verificare interpretazione art. 30 su fonte ufficiale prima di scrivere): nessuna modifica fatta"
+  },
+  {
+   "pagina": "/incentivi/incentivi-pompe-di-calore-2026/",
+   "ricerca": "conto termico 3.0 fondi esauriti privati riapertura (domanda forum, forum.edilclima.it, raccolta 2026-12-23)",
+   "data_rilevazione": "2026-12-25",
+   "origine": "domanda forum (domande_forum.json, raccolta 2026-12-23): i fondi del Conto Termico 3.0 sono davvero finiti dopo pochi giorni? Vale la pena prevedere interventi per i privati o conviene la detrazione?",
+   "chi_ci_supera": "SERP gia' ben presidiata e convergente (punteggio 0, vedi seo-squadra/serp_storia/2026-12-25_conto-termico-3-0-fondi-esauriti-privati-riapertura.json): fiscoetasse.com (1a) risponde gia' con chiarezza (riapertura 13 aprile 2026), confermato da ri-esco.it (3a, 'i fondi si sono esauriti in pochissimo tempo'); GSE.it (ente pubblico) in 4a",
+   "causa_probabile": "buco nella NOSTRA pagina, non nel mercato: /incentivi/incentivi-pompe-di-calore-2026/ (lastmod 14/11/2026) spiega le regole del Conto Termico 3.0 ma non menziona affatto la sospensione del portale ne' la sua riapertura del 13/4/2026 per saturazione fondi, un fatto gia' avvenuto prima dell'ultimo aggiornamento della pagina. PRIORITA' BASSA: il mercato esterno risponde gia' bene, quindi questo e' solo un rinforzo per chi arriva gia' sulla nostra pagina, non un'opportunita' di posizionamento. Verificare la situazione attuale dei fondi (aperti/esauriti/nuova scadenza) su gse.it prima di scrivere qualunque numero",
+   "stato": "trovata dal Cacciatore 25/12, da assegnare al Difensore (priorita' bassa, verificare stato aggiornato dei fondi su gse.it prima di scrivere): nessuna modifica fatta"
   }
  ]
 }

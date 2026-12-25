@@ -1,0 +1,20 @@
+{
+  "data": "2026-12-25",
+  "ricerca": "caldaia pressione bassa",
+  "volume": 720,
+  "nostra_pagina": "nessuna",
+  "top10": [
+    {"pos": 1, "dominio": "desivero.com", "titolo": "Cosa fare se la pressione della caldaia e' bassa", "tipo": "editoriale piccolo, risponde bene (soglia 0,5 bar, blocco)"},
+    {"pos": 2, "dominio": "vaillant.it", "titolo": "Pressione caldaia ideale: come aumentarla o abbassarla", "tipo": "marchio produttore (grande)"},
+    {"pos": 3, "dominio": "climamarket.it", "titolo": "Pressione della caldaia bassa: ecco cosa fare", "tipo": "ecommerce, 6 mag 2025 (vecchio)"},
+    {"pos": 4, "dominio": "acquaclick.com", "titolo": "Pressione bassa della caldaia: cause e come risolvere", "tipo": "ecommerce, 7 ott 2025"},
+    {"pos": 5, "dominio": "enel.it", "titolo": "Come risolvere il blocco della caldaia per problemi di pressione", "tipo": "utility enorme"},
+    {"pos": 6, "dominio": null, "titolo": "Come caricare la Caldaia - Pressione impianto 0", "tipo": "video/clip social"},
+    {"pos": 7, "dominio": "berettaclima.it", "titolo": "Pressione Caldaia Alta o Bassa Cause e Rimedi", "tipo": "marchio produttore (grande), 11 giu 2026"},
+    {"pos": 8, "dominio": "tavolla.com", "titolo": "Come alzare la pressione della caldaia", "tipo": "editoriale"},
+    {"pos": 9, "dominio": "leroymerlin.it", "titolo": "Perche' la caldaia perde pressione senza perdite visibili?", "tipo": "grande rivenditore, 8 giorni fa"},
+    {"pos": 10, "dominio": "ricambiocaldaia.it", "titolo": "Pressione caldaia bassa: guida rapida e soluzioni sicure", "tipo": "editoriale ricambi, 29 set 2025"}
+  ],
+  "punteggio": 0,
+  "motivo": "Il primo risultato (desivero.com) risponde gia' in modo chiaro. Vaillant ed Enel (grandi, -2 ciascuno) nei primi 5 pesano piu' della pagina vecchia (climamarket.it, 2025, +1). Campo presidiato come gli altri guasti caldaia gia' scartati (caldaia non si accende, vaso di espansione). Scartata."
+}

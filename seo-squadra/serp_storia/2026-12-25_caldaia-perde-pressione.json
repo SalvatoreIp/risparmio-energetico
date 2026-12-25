@@ -1,0 +1,20 @@
+{
+  "data": "2026-12-25",
+  "ricerca": "caldaia perde pressione",
+  "volume": 480,
+  "nostra_pagina": "nessuna",
+  "top10": [
+    {"pos": 1, "dominio": "irsap.com", "titolo": "Perche' la caldaia scende di pressione? Cause, rischi", "tipo": "marchio produttore (grande), 24 mar 2026, risponde bene"},
+    {"pos": 2, "dominio": "leroymerlin.it", "titolo": "Perche' la caldaia perde pressione senza perdite visibili?", "tipo": "grande rivenditore, 8 giorni fa"},
+    {"pos": 3, "dominio": "berettaclima.it", "titolo": "Pressione Caldaia Alta o Bassa Cause e Rimedi", "tipo": "marchio produttore (grande), 11 giu 2026"},
+    {"pos": 4, "dominio": null, "titolo": "li hai detti tutti meno quello piu' frequente...", "tipo": "forum/Q&A"},
+    {"pos": 5, "dominio": null, "titolo": "mocaclima - La pressione scende sempre a zero", "tipo": "clip social/video, hashtag"},
+    {"pos": 6, "dominio": "ricambipercaldaie.it", "titolo": "Caldaia perde pressione con riscaldamento spento", "tipo": "editoriale ricambi"},
+    {"pos": 7, "dominio": "powergas-italia.it", "titolo": "Caldaia perde pressione? Cause e cosa controllare", "tipo": "editoriale installatore"},
+    {"pos": 8, "dominio": "itrnet.it", "titolo": "Caldaia a condensazione non tiene pressione", "tipo": "editoriale"},
+    {"pos": 9, "dominio": "bluenergygroup.it", "titolo": "Problemi alla caldaia? Ecco cosa fare", "tipo": "editoriale, 20 feb 2019 (molto vecchio)"},
+    {"pos": 10, "dominio": "officinaidraulica.it", "titolo": "Perche' la caldaia perde pressione? Cause, sintomi", "tipo": "editoriale, 4 nov 2026"}
+  ],
+  "punteggio": 0,
+  "motivo": "Irsap, Leroy Merlin e Beretta (tre siti grandi, -2 ciascuno) nei primi 5 pesano piu' del forum/Q&A e del clip social in posizione 4-5 (+2+1). Il primo risultato (Irsap) risponde comunque in modo ragionevole. Scartata."
+}

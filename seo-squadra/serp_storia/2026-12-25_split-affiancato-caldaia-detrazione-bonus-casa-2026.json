@@ -1,0 +1,19 @@
+{
+  "data": "2026-12-25",
+  "ricerca": "split affiancato caldaia detrazione bonus casa 2026",
+  "origine": "domanda forum (domande_forum.json, raccolta 2026-12-23, forum.edilclima.it): installare uno split come integrazione a caldaia e radiatori e detrarlo col Bonus Casa dopo il D.Lgs. 5/2026",
+  "nostra_pagina": "/incentivi/incentivi-pompe-di-calore-2026/",
+  "top10": [
+    {"pos": 1, "dominio": "bosch-homecomfort.com", "titolo": "Bonus caldaie 2026: com'e' cambiato l'incentivo", "tipo": "marchio produttore (grande) - parla di caldaie a gas, non di split"},
+    {"pos": 2, "dominio": "vaillant.it", "titolo": "Bonus Casa 2026: come funziona, detrazioni e lavori", "tipo": "marchio produttore (grande)"},
+    {"pos": 3, "dominio": "idrocostruzioni.com", "titolo": "Detrazioni Fiscali Caldaie e Condizionatori 2026: La Guida", "tipo": "editoriale installatore, generico su aliquote"},
+    {"pos": 4, "dominio": "climaprice.it", "titolo": "Bonus caldaia 2026: detrazioni, ibridi e pompe di calore", "tipo": "editoriale, 1 gen 2025"},
+    {"pos": 5, "dominio": "immergas.com", "titolo": "Agevolazioni fiscali per sostituzione caldaia", "tipo": "marchio produttore (grande)"},
+    {"pos": 6, "dominio": "infobuild.it", "titolo": "Bonus Caldaie 2026: incentivi, detrazioni, regole aggiornate", "tipo": "editoriale, 19 feb 2026"},
+    {"pos": 7, "dominio": "tavolla.com", "titolo": "Bonus Caldaia 2026", "tipo": "editoriale"},
+    {"pos": 8, "dominio": "agenziaentrate.gov.it", "titolo": "Aree tematiche - Risparmio energetico", "tipo": "ente pubblico (grande)"},
+    {"pos": 9, "dominio": "incentivi.it", "titolo": "Bonus caldaia 2026: cosa e' detraibile, Conto Termico e 2027", "tipo": "editoriale, 16 dic 2026"},
+    {"pos": 10, "dominio": "enel.it", "titolo": "Bonus caldaie: incentivi attivi e come richiederli", "tipo": "utility enorme"}
+  ],
+  "nota": "Nessuno dei primi 10 tratta lo split/climatizzatore come integrazione a una caldaia esistente (il tema reale della domanda, art. 30 del D.Lgs. 5/2026): tutti parlano di 'bonus caldaia' in generale. Punteggio pero' sotto soglia per la dominanza di marchi (Bosch, Vaillant, Immergas) ed ente pubblico nei primi 5. Nostra pagina non tratta affatto il caso split+caldaia: vedi difesa in backlog.json."
+}

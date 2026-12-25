@@ -1,0 +1,19 @@
+{
+  "data": "2026-12-25",
+  "ricerca": "conto termico 3.0 fondi esauriti privati riapertura",
+  "origine": "domanda forum (domande_forum.json, raccolta 2026-12-23, forum.edilclima.it): i fondi del Conto Termico 3.0 sono finiti dopo pochi giorni, vale la pena prevedere interventi per i privati o conviene la detrazione?",
+  "nostra_pagina": "/incentivi/incentivi-pompe-di-calore-2026/",
+  "top10": [
+    {"pos": 1, "dominio": "fiscoetasse.com", "titolo": "Conto termico 3.0: riapertura domande dal 13 aprile", "tipo": "editoriale, risponde bene (data di riapertura)"},
+    {"pos": 2, "dominio": "grifofinance.com", "titolo": "Conto Termico 3.0 sospeso: cosa fare adesso", "tipo": "editoriale, 13 mar 2026"},
+    {"pos": 3, "dominio": "ri-esco.it", "titolo": "Conto Termico 3.0 riapre: come ottenere l'incentivo", "tipo": "editoriale, 3 apr 2026, risponde bene (fondi esauriti in poco tempo)"},
+    {"pos": 4, "dominio": "gse.it", "titolo": "CONTO TERMICO 3.0: SOSPENSIONE TEMPORANEA", "tipo": "ente pubblico (grande), 3 mar 2026"},
+    {"pos": 5, "dominio": "fondamenta.edilizianamirial.it", "titolo": "Conto Termico 3.0: dopo lo stop il Portale GSE riapre il 13 apr", "tipo": "editoriale, 30 mar 2026"},
+    {"pos": 6, "dominio": "ance.it", "titolo": "Conto Termico 3.0: riapertura del portale per la richiesta", "tipo": "associazione di categoria (grande), 13 apr 2026"},
+    {"pos": 7, "dominio": "solarplace.net", "titolo": "Conto Termico 3.0: riapertura in arrivo dopo lo stop", "tipo": "editoriale, 29 mar 2026"},
+    {"pos": 8, "dominio": "rinnovabili.it", "titolo": "Conto termico 3.0, portale aperto rimodulando i limiti di spesa", "tipo": "testata settore (grande), 13 apr 2026"},
+    {"pos": 9, "dominio": "demasi.biz", "titolo": "Conto Termico 3.0 stop domande", "tipo": "editoriale installatore"},
+    {"pos": 10, "dominio": "ilfattoquotidiano.it", "titolo": "Rinnovabili, valanga di 85 mila domande sul Gse", "tipo": "grande testata, 12 ago 2026"}
+  ],
+  "nota": "SERP gia' ben presidiata e aggiornata (tutti risultati 2026): il primo risultato (fiscoetasse.com) risponde gia' chiaramente con la data di riapertura (13 aprile). GSE.it nei primi 5: punteggio 0, nessun buco di mercato. Ma la nostra pagina non tratta affatto la sospensione/riapertura dei fondi del Conto Termico 3.0: vedi difesa in backlog.json (rinforzo minore sulla nostra pagina, non pagina nuova)."
+}

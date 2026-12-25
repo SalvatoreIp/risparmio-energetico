@@ -152,7 +152,7 @@
    "anno": "2026",
    "perche_debole": "Gli utenti leggono l'art. 30 in modo opposto (add-on con vincoli o libero). ENEA risponde per email in modo favorevole ma non ufficiale, e mancano linee guida aggiornate.",
    "nostra_pagina": "/incentivi/incentivi-pompe-di-calore-2026/",
-   "stato": "da valutare"
+   "stato": "valutata 25/12 - SERP dominata da marchi (bosch-homecomfort.com, vaillant.it, immergas.com nei primi 5) ed ente pubblico, punteggio 0, nessuno tratta comunque lo split abbinato a caldaia; nostra_pagina non copre affatto il caso split+caldaia esistente: difesa aggiunta in backlog.json (rinforzo pagina esistente, non pagina nuova)"
   },
   {
    "raccolta": "2026-12-23",
@@ -163,7 +163,7 @@
    "anno": "2026",
    "perche_debole": "Si discute senza dati certi su quanto resta e su un eventuale rifinanziamento. Non c'è una data di riapertura del portale per i privati e i pareri sui fondi sono opposti.",
    "nostra_pagina": "/incentivi/incentivi-pompe-di-calore-2026/",
-   "stato": "da valutare"
+   "stato": "valutata 25/12 - SERP gia' ben presidiata e convergente (punteggio 0: fiscoetasse.com risponde gia' bene con la data di riapertura 13 aprile, GSE.it nei primi 5), ma la nostra pagina non tratta affatto la sospensione/riapertura dei fondi: difesa aggiunta in backlog.json (rinforzo minore, priorita' bassa)"
   },
   {
    "raccolta": "2026-12-23",
@@ -174,7 +174,7 @@
    "anno": "2025",
    "perche_debole": "Si risponde solo di chiamare un tecnico. Sulla manomissione dei ripartitori gli utenti si contraddicono e il thread si chiude senza una verifica pratica per chi paga.",
    "nostra_pagina": "nessuna",
-   "stato": "da valutare"
+   "stato": "valutata 25/12 - scartata, punteggio 0 (Edison e biblus.acca.it, due siti grandi, nei primi 5 pesano piu' del forum in 2a posizione); anche a punteggio piu' alto il tema (amministrazione condominiale, chi manomette i ripartitori) e' fuori dal taglio editoriale energetico del sito, nessuna pagina pertinente da difendere"
   },
   {
    "raccolta": "2026-12-23",

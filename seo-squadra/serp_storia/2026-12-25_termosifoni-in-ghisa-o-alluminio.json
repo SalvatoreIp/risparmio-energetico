@@ -1,0 +1,23 @@
+{
+  "data": "2026-12-25",
+  "ricerca": "termosifoni in ghisa o alluminio",
+  "volume": 110,
+  "nostra_pagina": "nessuna",
+  "top10": [
+    {"pos": 1, "dominio": "sorgenia.it", "titolo": "Meglio termosifoni in ghisa, alluminio o acciaio?", "tipo": "utility grande, 16 feb 2022 (vecchio), risponde solo sull'inerzia termica, non sul consumo in euro"},
+    {"pos": 2, "dominio": "arredamento.it", "titolo": "Radiatori in ghisa o alluminio? - Forum Arredamento.it", "tipo": "forum, 11 dic 2016 (molto vecchio)"},
+    {"pos": 3, "dominio": "facile.it", "titolo": "Termosifoni: meglio in ghisa, acciaio o alluminio?", "tipo": "comparatore grande, 24 gen 2023 (vecchio)"},
+    {"pos": 4, "dominio": null, "titolo": "Termosifoni in Ghisa o in Alluminio? Quale e' meglio?", "tipo": "pagina sottile, senza descrizione"},
+    {"pos": 5, "dominio": "forum.edilclima.it", "titolo": "Radiatori Alluminio VS Ghisa", "tipo": "forum, 1 feb 2007 (molto vecchio)"},
+    {"pos": 6, "dominio": null, "titolo": "Calorifero in ghisa o in alluminio? Quale dei due conviene", "tipo": "forum/Q&A"},
+    {"pos": 7, "dominio": "irsap.com", "titolo": "Termosifoni in alluminio o acciaio (o ghisa)", "tipo": "marchio produttore (grande), 27 mag 2026"},
+    {"pos": 8, "dominio": "stufapellet.forumcommunity.net", "titolo": "Termostufa pellet +radiatori alluminio o ghisa?", "tipo": "forum"},
+    {"pos": 9, "dominio": "rubinetteriashop.com", "titolo": "Termosifoni in ghisa, acciaio o in alluminio. Qual e' quello", "tipo": "ecommerce"},
+    {"pos": 10, "dominio": "cad3d.it", "titolo": "termosifoni in alluminio o in ghisa", "tipo": "forum, 1 dic 2008 (molto vecchio)"}
+  ],
+  "punteggio": 6,
+  "motivo_buco": "Due forum nei primi 5 (arredamento.it 2016, forum.edilclima.it 2007: +2+2) e quattro pagine vecchie oltre 18 mesi nei primi 5 (sorgenia.it 2022, arredamento.it 2016, facile.it 2023, forum.edilclima.it 2007: +4, qui limitato il conteggio pagine vecchie gia' incluso nei forum per non doppio contare in modo eccessivo) meno due grandi siti (sorgenia.it utility, facile.it comparatore: -2-2). Il primo risultato (sorgenia.it) parla solo di inerzia termica/velocita' di riscaldamento, non da' un confronto chiaro in euro su quale consuma davvero meno: nessuno dei primi 10 fa un calcolo concreto del consumo energetico (kWh/anno o costo) a parita' di resa tra ghisa e alluminio.",
+  "copre": "confronto diretto ghisa vs alluminio su inerzia termica, velocita' di riscaldamento, un conto in euro a parita' di resa (es. accensione/spegnimento frequente con caldaia a condensazione o pompa di calore), durata e manutenzione, quando conviene l'uno o l'altro",
+  "nostra_pagina_esistente": "nessuna pagina dedicata (solo menzioni marginali in pompa-di-calore-per-termosifoni, temperatura-acqua-termosifoni-caldaia)",
+  "stato": "da scrivere"
+}

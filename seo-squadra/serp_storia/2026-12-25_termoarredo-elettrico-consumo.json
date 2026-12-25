@@ -1,0 +1,23 @@
+{
+  "data": "2026-12-25",
+  "ricerca": "termoarredo elettrico consumo",
+  "volume": 90,
+  "nostra_pagina": "nessuna",
+  "top10": [
+    {"pos": 1, "dominio": "ceramicstore.eu", "titolo": "Quanto consuma un termoarredo elettrico? Guida", "tipo": "ecommerce piccolo, 9 mar 2026, risponde bene (0,07-0,20 euro/ora per fascia di potenza)"},
+    {"pos": 2, "dominio": "demshop.it", "titolo": "I dannati consumi di un termobagno", "tipo": "ecommerce piccolo, 2 ott 2019 (vecchio)"},
+    {"pos": 3, "dominio": "forum.edilclima.it", "titolo": "Termoarredi elettrici o ad acqua", "tipo": "forum, 3 ago 2015 (molto vecchio)"},
+    {"pos": 4, "dominio": "exagonshop.it", "titolo": "Termoarredo elettrico: guida a modelli, consumi e potenza", "tipo": "ecommerce piccolo, 10 ago 2026"},
+    {"pos": 5, "dominio": "pisanews.net", "titolo": "Quanto consuma un termoarredo elettrico per il bagno", "tipo": "editoriale locale, 10 nov 2024 (vecchio)"},
+    {"pos": 6, "dominio": "irsap.com", "titolo": "Termoarredo elettrico: consumi, costi e consigli", "tipo": "marchio produttore (grande), 2 set 2026"},
+    {"pos": 7, "dominio": "arredamento.it", "titolo": "Termoarredi elettrici: uso, efficienza, convenienza - Forum", "tipo": "forum"},
+    {"pos": 8, "dominio": "boleco.it", "titolo": "Termoarredo elettrico: come sceglierlo, installarlo", "tipo": "ecommerce, 12 nov 2026"},
+    {"pos": 9, "dominio": "sciroccoh.it", "titolo": "Scaldasalviette Elettrici: Caratteristiche e Vantaggi", "tipo": "ecommerce"},
+    {"pos": 10, "dominio": "immobiliare.it", "titolo": "Quanto consuma uno scaldasalviette elettrico?", "tipo": "grande portale, 25 ott 2023 (vecchio)"}
+  ],
+  "punteggio": 5,
+  "motivo_buco": "Un forum nei primi 5 (forum.edilclima.it, 2015: +2) e tre pagine vecchie oltre 18 mesi nei primi 5 (demshop.it 2019, forum.edilclima.it 2015, pisanews.net 2024: +3). Nessun grande marchio/utility nei primi 5 (Irsap arriva solo in 6a). Il primo risultato (ceramicstore.eu) risponde gia' con un conto in euro/ora per fascia di potenza, ma solo per il modello piu' semplice: nessuno dei primi 10 confronta scaldasalviette elettrico standalone con l'alternativa (collegato all'impianto di riscaldamento) ne' calcola un consumo annuo realistico in bagno (ore/giorno x giorni di uso invernale).",
+  "copre": "un conto annuo in euro (non solo orario) per un uso realistico in bagno nei mesi freddi, confronto tra termoarredo elettrico standalone e termoarredo idraulico collegato alla caldaia/pompa di calore, quando conviene installarne uno elettrico",
+  "nostra_pagina_esistente": "nessuna",
+  "stato": "da scrivere"
+}
