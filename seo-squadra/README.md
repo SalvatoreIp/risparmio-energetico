@@ -18,3 +18,5 @@ Regole fisse
 Ascolto dei forum (dal 21/12/2026): lunedi', mercoledi' e venerdi' alle 06:41 scripts/seo_ascolto.py raccoglie 5-10 domande vere in domande_forum.json. SOLO LETTURA: nessuna iscrizione e nessun messaggio nei forum (decisione di Salvatore). L'agente che legge il web non ha accesso a file, comandi o chiavi.
 
 Ambasciatore (dal 23/12/2026, approvato da Salvatore): martedi' e venerdi' alle 06:41 scripts/seo_ambasciatore.py cerca siti italiani che potrebbero linkarci e prepara bozze in contatti.json. NON INVIA NULLA. Due Opus separati (chi propone, chi controlla) con solo WebSearch e WebFetch: niente file, comandi, chiavi o posta. Ogni invio lo decide Salvatore; mai il suo nome ne' la sua mail; serve prima una casella dedicata (non esiste ancora). Niente link a pagamento, scambi, forum o commenti.
+
+Le 5 piu' lette (25/12/2026 - 08/01/2027, ok di Salvatore): niente pagine nuove, il Difensore rinforza una al giorno le 5 pagine con piu' visite vere (scripts/seo_piu_lette.py, piu_lette.json). Escluse le 4 della prova Aranzulla; nella pagina costo-riscaldamento la riga con i link Amazon resta com'e'.

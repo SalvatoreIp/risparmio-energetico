@@ -1,0 +1,768 @@
+{
+ "aggiornato": "2026-12-25 15:16",
+ "regola": "dal 25/12/2026 all'08/01/2027 la squadra lavora su queste 5 pagine, niente pagine nuove",
+ "pagine": {
+  "/riscaldamento/costo-riscaldamento-casa-2026/": {
+   "visite_14g_prima": 39,
+   "visite_dal_25_12": 0,
+   "giorni_contati": 0,
+   "fonti": {
+    "bing.com": 29,
+    "duckduckgo.com": 24,
+    "it.search.yahoo.com": 7,
+    "diretto": 4,
+    "chatgpt.com": 3,
+    "interno": 3
+   },
+   "bing": [
+    {
+     "ricerca": "costa meno condizionatore o caldaia 2026",
+     "impressioni": 2,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "costo metano riscaldamento al tarvisio",
+     "impressioni": 2,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "quanto costa riscaldare 100 mq",
+     "impressioni": 2,
+     "clic": 1,
+     "posizione": 4.0
+    },
+    {
+     "ricerca": "1000 metano per riscaldament0 prezz0",
+     "impressioni": 2,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "cost of heating per cubic meter in lombardy",
+     "impressioni": 2,
+     "clic": 1,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "costo combustibile metano riscaldamento €/kwh per compilazione docet",
+     "impressioni": 2,
+     "clic": 1,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "caldaia metano   costo orario riscaldamento 2026",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "caldaia metano ferroli  costo orario riscaldamento 2026",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 4.0
+    },
+    {
+     "ricerca": "differenze costo legna pellet metano appartamento 100 mq",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 10.0
+    },
+    {
+     "ricerca": "quanto si risparmia a riscaldare con pompa di calore anziche metano",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "costo riscaldamento a metano casa 120 mq",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "prezzi pellet vs metano",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 4.0
+    },
+    {
+     "ricerca": "per i costi di riscaldamento conviene usare pellet o condizionatore con pompa di calore?",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "piu la casa è grande è piu costa riscaldare?",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "costi gestione caldaia a pellet e ametano",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "caldaia legna pellet costo annuo",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "quanto costa a riscaldare con una stufa a pellet",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 3.0
+    },
+    {
+     "ricerca": "prezzo caldaia metano per mq. 120,00",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "costo metano per riscaldamento casa",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "costo attuale metano riscaldamento",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "+osto attuale del metano per riscaldamento",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 4.0
+    },
+    {
+     "ricerca": "costo riscaldamento a metano 206-2027",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "costo medio riscaldamento 2026",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "costo kwh metano riscaldamento",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "prezzi riscaldamenti 2026",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    }
+   ],
+   "stato": "da rinforzare"
+  },
+  "/fotovoltaico/tesla-powerwall-3/": {
+   "visite_14g_prima": 18,
+   "visite_dal_25_12": 0,
+   "giorni_contati": 0,
+   "fonti": {
+    "duckduckgo.com": 19,
+    "bing.com": 14,
+    "ecosia.org": 1,
+    "noai.duckduckgo.com": 1,
+    "it.search.yahoo.com": 1
+   },
+   "bing": [
+    {
+     "ricerca": "powerwall tesla prezzo",
+     "impressioni": 3,
+     "clic": 2,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "prezzo backup gateway permette alla powerwall 3",
+     "impressioni": 1,
+     "clic": 2,
+     "posizione": 4.0
+    },
+    {
+     "ricerca": "tesla powerwall",
+     "impressioni": 8,
+     "clic": 1,
+     "posizione": 4.0
+    },
+    {
+     "ricerca": "tesla powerwall 3 prezzo",
+     "impressioni": 7,
+     "clic": 1,
+     "posizione": 3.9
+    },
+    {
+     "ricerca": "batteria tesla powerwall 3 prezzo",
+     "impressioni": 2,
+     "clic": 1,
+     "posizione": 1.5
+    },
+    {
+     "ricerca": "tesla prezzi power bankpowerwall",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "tesla powerwall 3 senza inverter",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "invertire tesla da 6 kw + batteria tesla prezzo",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 3.0
+    },
+    {
+     "ricerca": "quanto costa il power wall tesla",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "powerwall costo e come si interfaccia all'impianto elettrico di casa",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "sistema fotovoltaico all in one di tesla prezzo",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "tesla pwoverwall3 13,5 kw",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "tesla battery powerwall 3 price",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "garanzia tesla powerwall3",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 5.0
+    },
+    {
+     "ricerca": "costo accumulo energia tesla",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "costo batteria tesla accumulo",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "batteria di accumulo tesla prezzi 13kw scheda tecnica",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 3.0
+    },
+    {
+     "ricerca": "costo powerwall 3",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "comparer batterie tesla powerwall 3 avec saj hs3 et sav pour l'italie",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "aspetto negativo di powerwall",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 5.0
+    },
+    {
+     "ricerca": "tipologia elettrica tesla power wall3 e-distrizione",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "tesla powerwall 3",
+     "impressioni": 32,
+     "clic": 0,
+     "posizione": 5.1
+    },
+    {
+     "ricerca": "scheda tecnica powerwall 3",
+     "impressioni": 10,
+     "clic": 0,
+     "posizione": 4.4
+    },
+    {
+     "ricerca": "tesla powerwall 3 recensione",
+     "impressioni": 8,
+     "clic": 0,
+     "posizione": 4.2
+    },
+    {
+     "ricerca": "scheda tecnica tesla powerwall 3",
+     "impressioni": 6,
+     "clic": 0,
+     "posizione": 5.7
+    }
+   ],
+   "stato": "da rinforzare"
+  },
+  "/incentivi/bonus-infissi-2026/": {
+   "visite_14g_prima": 19,
+   "visite_dal_25_12": 0,
+   "giorni_contati": 0,
+   "fonti": {
+    "bing.com": 15,
+    "it.search.yahoo.com": 7,
+    "diretto": 2,
+    "ecosia.org": 2,
+    "interno": 1,
+    "duckduckgo.com": 1
+   },
+   "bing": [
+    {
+     "ricerca": "bonus finestre 2026",
+     "impressioni": 17,
+     "clic": 3,
+     "posizione": 3.8
+    },
+    {
+     "ricerca": "cc 2026 cambio finestre scale come si paga?",
+     "impressioni": 3,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "finestre in pvc detrazione a quanto",
+     "impressioni": 2,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "bonus ristrutturazione per finestre come funziona ?",
+     "impressioni": 2,
+     "clic": 1,
+     "posizione": 4.0
+    },
+    {
+     "ricerca": "bonus finestre 2026 comefunziona",
+     "impressioni": 2,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "quanto si risparmia cambiando le finestre di casa?",
+     "impressioni": 2,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "detrazione infissi 2026 risparmio energ",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "incentivi finestre e infissi 2026 aziende napoli e caserta",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "come funziona il bonus finestre",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 5.0
+    },
+    {
+     "ricerca": "finestre in legno o pvc differenza incentivi di stato",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "sito idealista bonus infissi",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 7.0
+    },
+    {
+     "ricerca": "bonus finestre 2026 tuttora valido",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 4.0
+    },
+    {
+     "ricerca": "sostituzione di scuri in alluminio anzichè in legno si detrae?",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 10.0
+    },
+    {
+     "ricerca": "cedimento soglia superiore finestre",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 8.0
+    },
+    {
+     "ricerca": "detrazione  montaggio nuovi infissi 2026 come funziona",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 3.0
+    },
+    {
+     "ricerca": "la sostituzione finestre per la seconda casa è detraibile?",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 6.0
+    },
+    {
+     "ricerca": "infissi rehau pvc sono di buona fattura?",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 3.0
+    },
+    {
+     "ricerca": "quanto si risparmia con gli infissi?",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "bonus infissi conviene? o no",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "detrazioni fiscali per cambio infissi",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 7.0
+    },
+    {
+     "ricerca": "come risparmiare sull'acquisto sugli infissi",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "i)nfissi costruiti prima del 91 che sconti ci sono per montare i nuovi?",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "finestre bonus 2026",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "detrazione spese sostituzione infissi",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 4.0
+    },
+    {
+     "ricerca": "bonus fiscale finestre 2026 age",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 2.0
+    }
+   ],
+   "stato": "da rinforzare"
+  },
+  "/riscaldamento/pompa-di-calore-prezzi-2026-costi-incentivi-e-risparmio-reale/": {
+   "visite_14g_prima": 15,
+   "visite_dal_25_12": 0,
+   "giorni_contati": 0,
+   "fonti": {
+    "bing.com": 7,
+    "it.search.yahoo.com": 6,
+    "duckduckgo.com": 3,
+    "diretto": 3,
+    "interno": 1
+   },
+   "bing": [
+    {
+     "ricerca": "pompa di calore costo al kwh",
+     "impressioni": 3,
+     "clic": 1,
+     "posizione": 3.0
+    },
+    {
+     "ricerca": "+prezzo pompa di calore per impianto da 120kw",
+     "impressioni": 2,
+     "clic": 1,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "prezzo tubazioni p0mpa di calore prezzo",
+     "impressioni": 2,
+     "clic": 1,
+     "posizione": 3.0
+    },
+    {
+     "ricerca": "riscaldamento acqua sanitari pompa di calore costi",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 6.0
+    },
+    {
+     "ricerca": "prezzo indicativo pompa di calore solo per riscaldamento di condominiom di 100m alloggi",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 4.0
+    },
+    {
+     "ricerca": "che costi a annualmente intervento alla pompa di calore",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "costo per impianto caldo freddo, fancoil, pompa calore boiler",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 1.0
+    },
+    {
+     "ricerca": "pompa di calore per riscaldamento a radiatori prezzi",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 5.0
+    },
+    {
+     "ricerca": "x capannone da 800 m22 pompa di calore prezzo",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 10.0
+    },
+    {
+     "ricerca": "pompa di calore a scomparsa da controsoffitto prezzo",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 3.0
+    },
+    {
+     "ricerca": "prezzo pompa calore 2 kw",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 10.0
+    },
+    {
+     "ricerca": "prezzo pompa di calore geotermica hautec hcs pn 232k",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 4.0
+    },
+    {
+     "ricerca": "pompe calore mirai 07248136 prezzo",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 6.0
+    },
+    {
+     "ricerca": "quanto costa un sistema  a pompa di calore",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 9.0
+    },
+    {
+     "ricerca": "pompa di calore costi impianto",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 5.0
+    },
+    {
+     "ricerca": "costo del ventilatore della poma di calore",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "costo pompe di calore aria acqua ad alta temperatura",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 3.0
+    },
+    {
+     "ricerca": "pompa di calore costi",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 5.0
+    },
+    {
+     "ricerca": "pompa di calore prezzo",
+     "impressioni": 51,
+     "clic": 0,
+     "posizione": 7.6
+    },
+    {
+     "ricerca": "pompa di calore prezzi 2026",
+     "impressioni": 16,
+     "clic": 0,
+     "posizione": 3.5
+    },
+    {
+     "ricerca": "costo pompa di calore a gas con installazione e accumulo",
+     "impressioni": 6,
+     "clic": 0,
+     "posizione": 6.7
+    },
+    {
+     "ricerca": "pompe di calore prezzi 2026",
+     "impressioni": 5,
+     "clic": 0,
+     "posizione": 4.6
+    },
+    {
+     "ricerca": "costo pompa di calore installata",
+     "impressioni": 5,
+     "clic": 0,
+     "posizione": 5.0
+    },
+    {
+     "ricerca": "pompe acqua caldaie riscaldamento riscaldamento costo",
+     "impressioni": 4,
+     "clic": 0,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "pompe di calore installazione costi",
+     "impressioni": 4,
+     "clic": 0,
+     "posizione": 4.5
+    }
+   ],
+   "stato": "da rinforzare"
+  },
+  "/riscaldamento/temperatura-acqua-termosifoni-caldaia/": {
+   "visite_14g_prima": 10,
+   "visite_dal_25_12": 0,
+   "giorni_contati": 0,
+   "fonti": {
+    "google.com": 9,
+    "duckduckgo.com": 4,
+    "search.brave.com": 3,
+    "bing.com": 2,
+    "it.search.yahoo.com": 2,
+    "interno": 1
+   },
+   "bing": [
+    {
+     "ricerca": "riscaldamento termosifoni caldaia condensazione risparmio",
+     "impressioni": 2,
+     "clic": 1,
+     "posizione": 3.0
+    },
+    {
+     "ricerca": "a quanti gradi acqua caldaia a meno treccani",
+     "impressioni": 1,
+     "clic": 1,
+     "posizione": 2.0
+    },
+    {
+     "ricerca": "consiglio a che temperatura impostare caldaia a condensazione",
+     "impressioni": 2,
+     "clic": 0,
+     "posizione": 8.0
+    },
+    {
+     "ricerca": "a quanti gradi inpostare la caldaia a due livelli",
+     "impressioni": 2,
+     "clic": 0,
+     "posizione": 3.0
+    },
+    {
+     "ricerca": "temperatura ideale aqcua caldaia per termosifoni per risparmiare gas",
+     "impressioni": 1,
+     "clic": 0,
+     "posizione": 6.0
+    },
+    {
+     "ricerca": "caldaia a condensazione ariston a quanti gradi acqua nei caloriferi in alluninio",
+     "impressioni": 1,
+     "clic": 0,
+     "posizione": 4.0
+    },
+    {
+     "ricerca": "temperatura acqua nei termosifoni",
+     "impressioni": 1,
+     "clic": 0,
+     "posizione": 7.0
+    },
+    {
+     "ricerca": "temperatura della caldaia per i termosifoni",
+     "impressioni": 1,
+     "clic": 0,
+     "posizione": 4.0
+    },
+    {
+     "ricerca": "come impostare temperatura termosifoni acqua calda",
+     "impressioni": 1,
+     "clic": 0,
+     "posizione": 8.0
+    },
+    {
+     "ricerca": "a quanto gradi bisogna impostare la temperatura acqua termosifoni in caldaia",
+     "impressioni": 1,
+     "clic": 0,
+     "posizione": 9.0
+    },
+    {
+     "ricerca": "caldaia chaffoteaux temperatura ideale per il riscaldamento (termosifoni) da impostare",
+     "impressioni": 1,
+     "clic": 0,
+     "posizione": 5.0
+    },
+    {
+     "ricerca": "termosifoni con temperatura mandata a bassa temperatura0 gradi",
+     "impressioni": 1,
+     "clic": 0,
+     "posizione": 3.0
+    },
+    {
+     "ricerca": "acqua termosifoni temperatura",
+     "impressioni": 1,
+     "clic": 0,
+     "posizione": 6.0
+    },
+    {
+     "ricerca": "temperatura termosifoni caldaia a condensazione",
+     "impressioni": 1,
+     "clic": 0,
+     "posizione": 6.0
+    }
+   ],
+   "stato": "da rinforzare"
+  }
+ }
+}
