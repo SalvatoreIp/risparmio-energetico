@@ -84,3 +84,13 @@
 {"t": "2026-12-25 07:51", "agente": "revisore", "stato": "in-corso", "cosa": "Controlla termosifoni-ghisa-o-alluminio", "dettaglio": "fatti, conto euro, tono, regole sito"}
 {"t": "2026-12-25 07:54", "agente": "revisore", "stato": "fatto", "cosa": "Termosifoni in ghisa o alluminio", "dettaglio": "APPROVATA 1 giro, piccola correzione arrotondamento"}
 {"t": "2026-12-25 07:54", "agente": "pubblicatore", "stato": "in-corso", "cosa": "Pubblica termosifoni-ghisa-o-alluminio", "dettaglio": "pagina nuova, buco confermato dal Cacciatore"}
+{"t": "2026-12-25 07:55", "agente": "pubblicatore", "stato": "fatto", "cosa": "Pubblicata termosifoni-ghisa-o-alluminio", "dettaglio": "pagina nuova, conto in euro, copertina ElevenLabs"}
+{"t": "2026-12-26 07:21", "agente": "sorvegliante", "stato": "in-corso", "cosa": "Giro 26/12", "dettaglio": "Search Console, esiti modifiche 4gg, classifica pagine"}
+{"t": "2026-12-26 07:27", "agente": "sorvegliante", "stato": "fatto", "cosa": "Giro 26/12", "dettaglio": "2 esiti non valutabili, 1 nuova spinta: scaldasonno-coperta-elettrica"}
+{"t": "2026-12-26 07:27", "agente": "difensore", "stato": "in-corso", "cosa": "Rinforza costo-riscaldamento-casa-2026", "dettaglio": "pagina piu' letta, prima da rinforzare"}
+{"t": "2026-12-26 07:35", "agente": "difensore", "stato": "fatto", "cosa": "Rinforza costo-riscaldamento-casa-2026", "dettaglio": "prezzi dic 2026, nuove tabelle mq/ore; ora 2800 parole"}
+{"t": "2026-12-26 07:35", "agente": "revisore", "stato": "in-corso", "cosa": "Controlla costo-riscaldamento-casa-2026", "dettaglio": "verifica fatti, tono, lunghezza"}
+{"t": "2026-12-26 07:38", "agente": "revisore", "stato": "fatto", "cosa": "Controlla costo-riscaldamento-casa-2026", "dettaglio": "correzioni necessarie: 2 doppioni da tagliare, 1 fatto da correggere"}
+{"t": "2026-12-26 07:38", "agente": "difensore", "stato": "in-corso", "cosa": "2 giro costo-riscaldamento-casa-2026", "dettaglio": "taglia doppioni, correggi emendamento"}
+{"t": "2026-12-26 07:38", "agente": "difensore", "stato": "fatto", "cosa": "2 giro costo-riscaldamento-casa-2026", "dettaglio": "4 correzioni applicate, 2678 parole, nessun errore"}
+{"t": "2026-12-26 07:38", "agente": "revisore", "stato": "in-corso", "cosa": "2 giro costo-riscaldamento-casa-2026", "dettaglio": "verifica le 4 correzioni richieste"}

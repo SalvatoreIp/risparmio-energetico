@@ -1,0 +1,25 @@
+{
+  "data": "2026-12-26",
+  "ricerca": "quanto costa riscaldare 100 mq",
+  "volume": null,
+  "nostra_pagina": "/riscaldamento/costo-riscaldamento-casa-2026/ (fuori dai primi 10 su Google; su Bing pos 4.0)",
+  "nota": "primo snapshot di questa ricerca: nessuno precedente, serve da base",
+  "top10": [
+    {"pos": 1, "dominio": "gm-termoidraulica.it", "titolo": "Quanto costa riscaldare una casa di 100 mq? kW necessari e impianti a confronto", "tipo": "negozio, 17 mar 2026, 1120 parole: tabella kW per 100 mq, forbici generiche (metano 800-1.400, PdC 500-900), calcolatore proprio, nessun prezzo datato"},
+    {"pos": 2, "dominio": "iltermotecnico.it", "titolo": "Quanto costa riscaldare una casa di 100 mq con metano?", "tipo": "studio tecnico, 643 parole, metano a 1 €/m³ (vecchio), 800-1.000 €/anno, nessuna tabella"},
+    {"pos": 3, "dominio": "altroconsumo.it", "titolo": "Calcola i costi del riscaldamento", "tipo": "calcolatore (grande)"},
+    {"pos": 4, "dominio": "parodicondizionamentoriscaldamento.it", "titolo": "Quanto costa riscaldare un appartamento di 100 m³?", "tipo": "installatore, Genova"},
+    {"pos": 5, "dominio": "energy.ecoflow.com", "titolo": "Costo pompa di calore per 100 mq", "tipo": "produttore, 11 feb 2026"},
+    {"pos": 6, "dominio": "reddit.com", "titolo": "Quanto pagate di riscaldamento? r/ItaliaPersonalFinance", "tipo": "forum"},
+    {"pos": 7, "dominio": "isenergy.it", "titolo": "Costi di riscaldamento 2026: cosa conviene davvero?", "tipo": "25 ago 2026, costo per kWh di legna/pellet/metano"},
+    {"pos": 8, "dominio": "diluzioclima.it", "titolo": "Casa: quanto costa riscaldare con il gas e stufa a pellet", "tipo": "installatore"},
+    {"pos": 9, "dominio": "luce-gas.it", "titolo": "Impianto di riscaldamento: tipi, costi per 100 mq e obblighi", "tipo": "Selectra, 21 ott 2026"},
+    {"pos": 10, "dominio": "idealista.it", "titolo": "Rifare un impianto di riscaldamento: il costo per tipologia", "tipo": "grande, gen 2025"}
+  ],
+  "seconda_ricerca": {
+    "ricerca": "caldaia metano costo orario riscaldamento",
+    "top3": ["confrontatariffe.it (nov 2025, 0,57 €/h su 100 m²)", "immobiliare.it (ott 2025, 0,57 €/h)", "spazioewo.it (19 ott 2026, conto Smc al giorno)"],
+    "nota": "luce-gas.it pos 7 (14 ott 2026) ha la tabella ore di accensione metano/PdC e legna in tabella: formato copiato come idea, numeri ricalcolati da noi"
+  },
+  "cosa_hanno_in_piu": "tabella per ore di accensione, legna in tabella, kW per 100 mq; nessuno ha tabella per 80-150 m2 con prezzi di dicembre 2026 ne' la riga DOCET"
+}

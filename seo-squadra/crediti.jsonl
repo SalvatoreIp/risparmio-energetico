@@ -29,3 +29,5 @@
 {"data": "2026-12-24", "n": 400.0, "motivo": "analisi aranzulla.it chiesta da Salvatore: overview, link, parole (stima)"}
 {"data": "2026-12-25", "n": 55.0, "motivo": "Cacciatore 25/12: get_keyword_metrics 7 round (55 parole, domande forum + nuove candidate) - stima"}
 {"data": "2026-12-25", "n": 24.0, "motivo": "Cacciatore 25/12: get_serp_results 7 ricerche (3 domande forum + 4 nuove candidate) - creditsCharged reale"}
+{"data": "2026-12-26", "n": 14.0, "motivo": "difesa costo-riscaldamento-casa-2026: 2 SERP + 4 scrape"}
+{"data": "2026-12-26", "n": 1.0, "motivo": "correzione: scrape con query costa 3"}
