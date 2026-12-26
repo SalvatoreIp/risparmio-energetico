@@ -94,3 +94,6 @@
 {"t": "2026-12-26 07:38", "agente": "difensore", "stato": "in-corso", "cosa": "2 giro costo-riscaldamento-casa-2026", "dettaglio": "taglia doppioni, correggi emendamento"}
 {"t": "2026-12-26 07:38", "agente": "difensore", "stato": "fatto", "cosa": "2 giro costo-riscaldamento-casa-2026", "dettaglio": "4 correzioni applicate, 2678 parole, nessun errore"}
 {"t": "2026-12-26 07:38", "agente": "revisore", "stato": "in-corso", "cosa": "2 giro costo-riscaldamento-casa-2026", "dettaglio": "verifica le 4 correzioni richieste"}
+{"t": "2026-12-26 07:41", "agente": "difensore", "stato": "fatto", "cosa": "Rinforzo pubblicato", "dettaglio": "costo-riscaldamento-casa-2026 APPROVATA e pubblicata"}
+{"t": "2026-12-26 07:41", "agente": "cacciatore", "stato": "in-corso", "cosa": "Valuta 3 domande forum", "dettaglio": "fotovoltaico accumulo, batteria sodio, cloud condominio"}
+{"t": "2026-12-26 07:52", "agente": "cacciatore", "stato": "fatto", "cosa": "Valuta 3 domande forum", "dettaglio": "2 difese aggiunte (accumulo 10kWh, batteria sodio), cloud condominio sospesa"}

@@ -515,6 +515,24 @@
    "posizione_prima": "28gg (26/11-23/12): 0 clic, 193 impressioni, posizione media 7.1",
    "ricerca": "la somma delle query visibili nei dati GSC filtrati per questa pagina (27 impressioni) e' molto inferiore al totale della pagina (193): la maggior parte del traffico viene da varianti a bassissimo volume anonimizzate da Google, quindi non si puo' dire con certezza quale ricerca esatta pesi di piu'. Tra le query visibili, due cluster rankano peggio della media pagina (7.1) e hanno un intento chiaro: 'differenza tra scaldasonno e coperta elettrica/termocoperta' (pos 6-10.7, 6 impressioni totali) e 'quanto consuma uno/lo scaldasonno' (pos 10-11, 8 impressioni totali). Punto di partenza onesto: rendere piu' esplicita ed estratta in alto nella pagina la differenza scaldasonno/coperta elettrica/termocoperta e il consumo in euro, visto che sono le due domande con intento piu' chiaro viste nei dati",
    "stato": "trovata dalla sorveglianza GSC 26/12, da assegnare al Difensore: nessuna modifica fatta"
+  },
+  {
+   "pagina": "/fotovoltaico/fotovoltaico-pro-e-contro-accumulo/",
+   "ricerca": "fotovoltaico 6 kw accumulo 10 kwh conviene preventivo (domanda forum, forum.edilclima.it, raccolta 2026-12-22)",
+   "data_rilevazione": "2026-12-26",
+   "origine": "domanda forum (domande_forum.json, raccolta 2026-12-22): fotovoltaico 6 kW con accumulo 10 kWh e detrazione 50%, con tre preventivi diversi — conviene la batteria e quale installatore scegliere?",
+   "chi_ci_supera": "SERP sotto soglia per il mercato esterno (punteggio 4, vedi seo-squadra/serp_storia/2026-12-26_fotovoltaico-6-kw-accumulo-10-kwh-conviene-preventivo.json): dominata da negozi/installatori che vendono kit (duowatt.it, tgreen.it, innovasol.it, efficasa.it, sdenergia.it, tettosolare.it, ilportaledelsole.it, giustizieri.net), nessun grande marchio/utility; solo forum.edilclima.it (il thread fonte) in top5.",
+   "causa_probabile": "Non e' un buco di mercato urgente (il punteggio SERP e' sotto soglia), ma e' un buco nella NOSTRA pagina: /fotovoltaico/fotovoltaico-pro-e-contro-accumulo/ copre solo il caso 6 kW + 5 kWh (rientro 6 anni, 4-5 anni con consumi serali alti) e non cita mai '10 kWh' ne' il confronto tra piu' preventivi di installatori diversi. PRIORITA' BASSA: rinforzo minore, aggiungere un caso con accumulo 10 kWh (consumi piu' alti, es. pompa di calore/auto elettrica) e un paragrafo su come confrontare preventivi diversi (marca pannelli/inverter, prezzo a kWh installato, tempi di rientro dichiarati vs reali). Non inventare numeri: verificare prezzi aggiornati prima di scrivere.",
+   "stato": "trovata dal Cacciatore 26/12, da assegnare al Difensore (priorita' bassa): nessuna modifica fatta"
+  },
+  {
+   "pagina": "/fotovoltaico/batteria-accumulo-fotovoltaico/",
+   "ricerca": "batteria accumulo al sodio affidabile conviene (domanda forum, altroconsumo.it community, raccolta 2026-12-23)",
+   "data_rilevazione": "2026-12-26",
+   "origine": "domanda forum (domande_forum.json, raccolta 2026-12-23): le batterie di accumulo al sodio sono affidabili? Con 6 kWp e 9 kWh il risparmio in bolletta e' davvero quello che dicono (rientro 7-11 anni contestato)?",
+   "chi_ci_supera": "SERP sotto soglia per il mercato esterno (punteggio 3, vedi seo-squadra/serp_storia/2026-12-26_batteria-accumulo-al-sodio-affidabile-conviene.json): dominata da marchi/fornitori (Bluetti, NeN, Heiwit) che spiegano la chimica del sodio ma non il caso economico specifico, piu' un forum tecnico (energialternativa.info) in top5.",
+   "causa_probabile": "Non e' un buco di mercato urgente (il punteggio SERP e' sotto soglia), ma e' un buco nella NOSTRA pagina: /fotovoltaico/batteria-accumulo-fotovoltaico/ parla solo di chimica al litio LFP (Pylontech, Huawei, Tesla) e non cita mai il sodio. PRIORITA' BASSA: aggiungere un paragrafo sul sodio (vantaggi di sicurezza/durata dichiarati dai produttori, assenza di test indipendenti di terze parti, stima di rientro per un taglio 6 kWp + 9 kWh) confrontato con il litio gia' trattato. Non inventare numeri su durata/rientro: verificare fonti prima di scrivere, le uniche testimonianze trovate sono di produttori o utenti singoli, non test indipendenti.",
+   "stato": "trovata dal Cacciatore 26/12, da assegnare al Difensore (priorita' bassa): nessuna modifica fatta"
   }
  ]
 }

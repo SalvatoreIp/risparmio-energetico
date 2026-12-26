@@ -1,0 +1,22 @@
+{
+  "data": "2026-12-26",
+  "ricerca": "fotovoltaico in cloud condominio è affidabile",
+  "origine": "domanda forum (domande_forum.json, raccolta 2026-12-23, altroconsumo.it community)",
+  "volume": "non disponibile (get_keyword_metrics: nessun dato, long-tail da forum)",
+  "nostra_pagina": "nessuna",
+  "top10": [
+    {"pos": 1, "dominio": "altroconsumo.it", "titolo": "Fotovoltaico in cloud Esserenergia", "tipo": "FORUM/community (e' proprio il thread fonte della domanda): discussione tra utenti, non un editoriale di Altroconsumo, non risolve i dubbi su garanzie/chiusura societa'"},
+    {"pos": 2, "dominio": null, "titolo": "Dubbi? Fai luce con Esserenergia - Fotovoltaico in Cloud", "tipo": "contenuto promozionale del venditore stesso (Esserenergia)"},
+    {"pos": 3, "dominio": "techzensrl.it", "titolo": "Fotovoltaico in cloud cos'e': come funziona e quando conviene", "tipo": "piccolo installatore/editoriale, spiega il funzionamento ma non l'affidabilita' contrattuale"},
+    {"pos": 4, "dominio": "it.trustpilot.com", "titolo": "Esserenergia | Leggi le recensioni dei servizi", "tipo": "piattaforma recensioni generica (4,9/5, 1K recensioni) - non e' un'analisi indipendente dei rischi contrattuali"},
+    {"pos": 5, "dominio": "facebook.com", "titolo": "In condominio non poteva installare un fotovoltaico tradizionale...", "tipo": "FORUM/social, 21 mag 2026"},
+    {"pos": 6, "dominio": "esserenergia.it", "titolo": "Scopri il Fotovoltaico in Cloud di Esserenergia S.p.A.", "tipo": "sito del venditore stesso, 29 apr 2026"},
+    {"pos": 7, "dominio": "eon-energia.com", "titolo": "Fotovoltaico virtuale: cos'e', come funziona e a chi conviene", "tipo": "utility grande (E.ON), fuori dai primi 5"},
+    {"pos": 8, "dominio": "energy.ecoflow.com", "titolo": "Fotovoltaico in Cloud: come funziona senza pannelli?", "tipo": "marchio produttore (EcoFlow), 11 mar 2026, fuori dai primi 5, ammette che la sicurezza dipende dall'affidabilita' della societa' che gestisce l'impianto remoto"},
+    {"pos": 9, "dominio": null, "titolo": "Qualcuno ha esperienza con fotovoltaico in cloud di...", "tipo": "commento social/UGC, fuori dai primi 5"},
+    {"pos": 10, "dominio": "fotovoltaicoincloud.it", "titolo": "Fotovoltaico in Cloud®: il fotovoltaico senza pannelli sul tetto", "tipo": "dominio proprio del venditore Esserenergia"}
+  ],
+  "punteggio_calcolo": "La procedura classifica i RISULTATI (forum o domande/risposte), non i domini: il thread altroconsumo.it in 1a posizione e' una discussione tra utenti (stesso tipo di contenuto del thread fonte della domanda), non un editoriale di Altroconsumo, quindi conta come forum/Q&A come il post facebook.com in 5a. +2 (altroconsumo.it, thread community, forum in top5) +2 (facebook.com, post/social, forum in top5) +2 (primo risultato, il thread stesso, non risolve il dubbio sulle garanzie/chiusura societa'). Nessun -2 (nessun editoriale indipendente di un grande marchio/ente/comparatore nei primi 5: posizioni 2,3,6 sono il venditore stesso o un piccolo installatore; trustpilot.com in 4a e' una piattaforma recensioni generica, non specializzata in energia, non contata). Nessun +1 (nessuna pagina visibilmente oltre 18 mesi nei primi 10; nessun sito straniero/fuori tema). Totale = 6.",
+  "punteggio": 6,
+  "verdetto": "punteggio 6, sopra soglia (>=5): nei primi 10 non c'e' nessuna analisi indipendente sui rischi reali (canoni fatturati senza consumi, costi non scritti nel contratto, rinnovo a discrezione della societa', cosa succede se la societa' chiude) - solo il venditore stesso (Esserenergia, posizioni 2/6/10), una piattaforma di recensioni generica (Trustpilot) e due thread di discussione (Altroconsumo, Facebook). Nessuna nostra pagina esiste sul tema: per le istruzioni di oggi non si propone una pagina nuova (sospeso fino all'8/1), si annota solo il punteggio per rivalutare quando si tornera' a scrivere pagine nuove dopo l'8/1."
+}

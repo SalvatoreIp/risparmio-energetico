@@ -31,3 +31,5 @@
 {"data": "2026-12-25", "n": 24.0, "motivo": "Cacciatore 25/12: get_serp_results 7 ricerche (3 domande forum + 4 nuove candidate) - creditsCharged reale"}
 {"data": "2026-12-26", "n": 14.0, "motivo": "difesa costo-riscaldamento-casa-2026: 2 SERP + 4 scrape"}
 {"data": "2026-12-26", "n": 1.0, "motivo": "correzione: scrape con query costa 3"}
+{"data": "2026-12-26", "n": 15.0, "motivo": "Cacciatore 26/12: get_serp_results 3 domande forum (fotovoltaico 6kw+accumulo10kwh, batteria sodio, fotovoltaico cloud condominio); 6 crediti sprecati sul tentativo finalUrls mai completato, 9 sulla raccolta andata a buon fine"}
+{"data": "2026-12-26", "n": 3.0, "motivo": "Cacciatore 26/12: get_keyword_metrics 3 parole (domande forum fotovoltaico/sodio/cloud) - stima, nessun dato di volume tornato"}

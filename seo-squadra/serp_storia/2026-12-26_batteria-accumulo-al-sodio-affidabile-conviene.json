@@ -1,0 +1,22 @@
+{
+  "data": "2026-12-26",
+  "ricerca": "batteria accumulo al sodio affidabile conviene",
+  "origine": "domanda forum (domande_forum.json, raccolta 2026-12-23, altroconsumo.it community)",
+  "volume": "non disponibile (get_keyword_metrics: nessun dato, long-tail da forum)",
+  "nostra_pagina": "/fotovoltaico/batteria-accumulo-fotovoltaico/ (non cita mai il sodio, solo chimica al litio LFP)",
+  "top10": [
+    {"pos": 1, "dominio": "it.bluettipower.eu", "titolo": "Batterie Ioni di Sodio: Cosa Sono, Pro e Contro", "tipo": "marchio produttore (Bluetti), 7 mar 2025 (~21,7 mesi, oltre soglia 18 mesi), pro/contro generici sulla chimica, non parla di rientro economico"},
+    {"pos": 2, "dominio": "nen.it", "titolo": "Batterie al sodio: cosa sono, pro e contro", "tipo": "fornitore energia grande (NeN), 10 set 2026"},
+    {"pos": 3, "dominio": "heiwit.com", "titolo": "Batterie agli ioni di sodio: cosa sono e vantaggi", "tipo": "marchio produttore, 19 dic 2025"},
+    {"pos": 4, "dominio": "litio.store", "titolo": "Batterie al sodio: gamma NAIONICS completa", "tipo": "negozio/e-commerce"},
+    {"pos": 5, "dominio": "energialternativa.info", "titolo": "Batterie agli ioni di sodio HEIWIT - pagina 1", "tipo": "FORUM tecnico storico, 27 feb 2026"},
+    {"pos": 6, "dominio": "rinnovabili.it", "titolo": "Batterie agli ioni sodio: capacita', costi e mercato", "tipo": "testata di settore"},
+    {"pos": 7, "dominio": null, "titolo": "SODIUM BATTERIES: Are They REALLY a REVOLUTION?", "tipo": "video YouTube in inglese, fuori lingua/tema editoriale"},
+    {"pos": 8, "dominio": "energy-building.net", "titolo": "Batterie ioni di sodio: guida pratica a vantaggi e costi", "tipo": "editoriale, 7 giu 2026"},
+    {"pos": 9, "dominio": "bonnenbatteries.com", "titolo": "Batterie agli ioni di sodio vs batterie agli ioni di litio", "tipo": "produttore/rivenditore"},
+    {"pos": 10, "dominio": "rossinienergy.it", "titolo": "Batteria al Sale per Fotovoltaico: Prezzi e Convenienza", "tipo": "installatore, 13 giu 2025 (~18,5 mesi, oltre soglia), unico con prezzi 2026 (4.500-15.000€) e durata 15-20 anni"}
+  ],
+  "punteggio_calcolo": "+2 (energialternativa.info, forum in top5) +2 (primo risultato Bluetti: pro/contro generici di marketing, non affronta affidabilita' reale ne' il rientro 7-11 anni che la domanda contesta) +1 (bluettipower.eu, 7 mar 2025, oltre 18 mesi) +1 (rossinienergy.it, 13 giu 2025, oltre 18 mesi) +1 (video YouTube in inglese pos.7, straniero/fuori lingua) -2 (bluettipower.eu, marchio produttore grande, top5) -2 (nen.it, fornitore energia grande, top5) = 3.",
+  "punteggio": 3,
+  "verdetto": "sotto soglia (3 < 5) per il mercato esterno: la SERP e' presidiata da tre marchi/fornitori (Bluetti, NeN, Heiwit) che spiegano la chimica del sodio ma non il caso economico specifico (6 kWp + 9 kWh, rientro contestato). MA la nostra pagina /fotovoltaico/batteria-accumulo-fotovoltaico/ non cita mai il sodio (solo litio LFP): risposta mancante, difesa aggiunta in backlog.json (priorita' bassa, per lo standing rule 'nostra_pagina indicata -> coperta o difesa', indipendente dal punteggio SERP)."
+}

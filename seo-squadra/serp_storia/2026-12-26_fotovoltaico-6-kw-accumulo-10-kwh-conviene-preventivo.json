@@ -1,0 +1,22 @@
+{
+  "data": "2026-12-26",
+  "ricerca": "fotovoltaico 6 kw accumulo 10 kwh conviene preventivo",
+  "origine": "domanda forum (domande_forum.json, raccolta 2026-12-22, forum.edilclima.it)",
+  "volume": "non disponibile (get_keyword_metrics: nessun dato, long-tail da forum)",
+  "nostra_pagina": "/fotovoltaico/fotovoltaico-pro-e-contro-accumulo/",
+  "top10": [
+    {"pos": 1, "dominio": "duowatt.it", "titolo": "Kit Fotovoltaico 6kW con Accumulo 10kWh Huawei Monofase", "tipo": "negozio/kit, vende un prodotto preciso, non risponde se conviene"},
+    {"pos": 2, "dominio": "tgreen.it", "titolo": "Impianto fotovoltaico 6 kW: rendimento, prezzi e convenienza", "tipo": "installatore, prezzo da 11.800€+IVA con Tesla Powerwall 3"},
+    {"pos": 3, "dominio": "innovasol.it", "titolo": "Costo impianto fotovoltaico 6 kW 2026: prezzi, risparmio", "tipo": "installatore, 28 ago 2025 (~16 mesi, non oltre soglia 18 mesi)"},
+    {"pos": 4, "dominio": "efficasa.it", "titolo": "Kit Fotovoltaico 6 kWp con Accumulo Dyness 10 kWh", "tipo": "negozio/finanziamento rate"},
+    {"pos": 5, "dominio": "forum.edilclima.it", "titolo": "Consiglio impianto fotovoltaico 6 Kw + accumulo 10 kWh", "tipo": "FORUM (22 set 2025) - e' il thread fonte della domanda stessa"},
+    {"pos": 6, "dominio": "sdenergia.it", "titolo": "Costo impianto fotovoltaico 2026: 3, 6, 10 kW e accumulo", "tipo": "installatore/editoriale, 30 nov 2026 (aggiornato), da' prezzi per taglia batteria"},
+    {"pos": 7, "dominio": "tettosolare.it", "titolo": "Costo impianto fotovoltaico da 6KW-10KW", "tipo": "negozio/kit"},
+    {"pos": 8, "dominio": "ilportaledelsole.it", "titolo": "Impianto fotovoltaico 6kW con accumulo 10kWh", "tipo": "negozio/kit"},
+    {"pos": 9, "dominio": null, "titolo": "Impianto fotovoltaico da 6kW con 10kWh di accumulo a soli €8000", "tipo": "annuncio pubblicitario con numero di telefono, dominio non identificato"},
+    {"pos": 10, "dominio": "giustizieri.net", "titolo": "1 - Fotovoltaico 6 Kw HUAWEI con Accumulo da 10 Kw", "tipo": "negozio/installatore"}
+  ],
+  "punteggio_calcolo": "+2 (forum.edilclima.it in top5) +2 (primo risultato duowatt.it e' una vendita di kit, non risponde a 'conviene/confronto preventivi') = 4. Nessun -2: nessuno dei siti in top5 e' un grande marchio/utility/ente nazionale, sono tutti piccoli-medi negozi/installatori regionali. Nessun +1 (nessuna pagina oltre 18 mesi, nessun sito straniero/fuori tema).",
+  "punteggio": 4,
+  "verdetto": "sotto soglia (4 < 5) per il mercato esterno: SERP affollata di negozi/installatori che vendono kit, non e' un vero buco editoriale rispetto ai concorrenti. MA verificato con grep che /fotovoltaico/fotovoltaico-pro-e-contro-accumulo/ copre SOLO il caso 6kW+5kWh (rientro 6 anni, 4-5 con consumi serali alti): non cita mai '10 kWh' ne' il confronto tra piu' preventivi. Risposta mancante sulla nostra pagina: difesa aggiunta in backlog.json (priorita' bassa, per lo standing rule 'nostra_pagina indicata -> coperta o difesa', indipendente dal punteggio SERP)."
+}

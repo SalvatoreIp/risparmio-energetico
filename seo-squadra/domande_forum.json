@@ -141,7 +141,7 @@
    "anno": "2025",
    "perche_debole": "Alcuni sconsigliano la batteria per il rientro di circa 10 anni, altri la trovano utile. Le aziende danno giudizi opposti su pannelli e inverter. Il rientro in 5 anni non è verificato.",
    "nostra_pagina": "/fotovoltaico/fotovoltaico-pro-e-contro-accumulo/",
-   "stato": "da valutare"
+   "stato": "valutata 26/12 - SERP esterna sotto soglia (punteggio 4, vedi seo-squadra/serp_storia/2026-12-26_fotovoltaico-6-kw-accumulo-10-kwh-conviene-preventivo.json), ma /fotovoltaico/fotovoltaico-pro-e-contro-accumulo/ copre SOLO il caso 6kW+5kWh (rientro 6 anni) e non cita mai '10 kWh' ne' il confronto tra piu' preventivi: risposta mancante, difesa aggiunta in backlog.json (priorita' bassa)"
   },
   {
    "raccolta": "2026-12-23",
@@ -185,7 +185,7 @@
    "anno": "2026",
    "perche_debole": "Le lodi al sodio sono testimonianze senza test indipendenti. Sulla convenienza c'è chi stima un rientro di 7-11 anni e chi dice che le stime sono irrealistiche.",
    "nostra_pagina": "/fotovoltaico/batteria-accumulo-fotovoltaico/",
-   "stato": "da valutare"
+   "stato": "valutata 26/12 - SERP esterna sotto soglia (punteggio 3, vedi seo-squadra/serp_storia/2026-12-26_batteria-accumulo-al-sodio-affidabile-conviene.json), ma /fotovoltaico/batteria-accumulo-fotovoltaico/ non cita mai il sodio (solo litio LFP): risposta mancante, difesa aggiunta in backlog.json (priorita' bassa)"
   },
   {
    "raccolta": "2026-12-23",
@@ -196,7 +196,7 @@
    "anno": "2026",
    "perche_debole": "Alcuni utenti sono soddisfatti. Altri segnalano canoni fatturati senza consumi, costi non scritti nel contratto e rinnovo a discrezione della società. Nessuno chiarisce le garanzie.",
    "nostra_pagina": "nessuna",
-   "stato": "da valutare"
+   "stato": "valutata 26/12 - punteggio 6, >=5 (vedi seo-squadra/serp_storia/2026-12-26_fotovoltaico-in-cloud-condominio-e-affidabile.json): primo risultato e il quinto sono entrambi thread di discussione (altroconsumo.it community, facebook.com) che non risolvono i dubbi su garanzie/chiusura societa'; il resto e' il venditore stesso (Esserenergia) o Trustpilot (recensioni generiche). Nessuna analisi indipendente nei primi 10. Nessuna nostra pagina esiste: non si propone pagina nuova (sospeso fino all'8/1), nessuna voce aggiunta al backlog per ora, da rivalutare dopo l'8/1"
   }
  ]
 }
